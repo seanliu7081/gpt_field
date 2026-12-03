@@ -1,0 +1,426 @@
+{
+ "sent_vs_npz": {
+  "external": {
+   "identical": {
+    "exact_fraction": 1.0,
+    "mean_abs_diff": 0.0
+   },
+   "mirror_lr": {
+    "exact_fraction": 0.01074981689453125,
+    "mean_abs_diff": 30.06108856201172
+   },
+   "flip_ud": {
+    "exact_fraction": 0.0004119873046875,
+    "mean_abs_diff": 46.378334045410156
+   },
+   "rot180": {
+    "exact_fraction": 0.00030517578125,
+    "mean_abs_diff": 46.72124481201172
+   }
+  },
+  "wrist": {
+   "identical": {
+    "exact_fraction": 1.0,
+    "mean_abs_diff": 0.0
+   },
+   "mirror_lr": {
+    "exact_fraction": 0.0760498046875,
+    "mean_abs_diff": 14.061251322428385
+   },
+   "flip_ud": {
+    "exact_fraction": 0.00180816650390625,
+    "mean_abs_diff": 20.946271260579426
+   },
+   "rot180": {
+    "exact_fraction": 0.00064849853515625,
+    "mean_abs_diff": 23.23664093017578
+   }
+  }
+ },
+ "raw_observation_vs_npz": {
+  "external": {
+   "identical": {
+    "exact_fraction": 0.01074981689453125,
+    "mean_abs_diff": 30.06108856201172
+   },
+   "mirror_lr": {
+    "exact_fraction": 1.0,
+    "mean_abs_diff": 0.0
+   },
+   "flip_ud": {
+    "exact_fraction": 0.00030517578125,
+    "mean_abs_diff": 46.72124481201172
+   },
+   "rot180": {
+    "exact_fraction": 0.0004119873046875,
+    "mean_abs_diff": 46.378334045410156
+   }
+  },
+  "wrist": {
+   "identical": {
+    "exact_fraction": 0.0760498046875,
+    "mean_abs_diff": 14.061251322428385
+   },
+   "mirror_lr": {
+    "exact_fraction": 1.0,
+    "mean_abs_diff": 0.0
+   },
+   "flip_ud": {
+    "exact_fraction": 0.00064849853515625,
+    "mean_abs_diff": 23.23664093017578
+   },
+   "rot180": {
+    "exact_fraction": 0.00180816650390625,
+    "mean_abs_diff": 20.946271260579426
+   }
+  }
+ },
+ "image_text_labels": [
+  "External upright RGB, frame 0, observation step 0",
+  "Wrist upright RGB, frame 0, observation step 0"
+ ],
+ "request_json_pointer": "payload.input[0].content[2].image_url (external), [4] (wrist)",
+ "truth_projection": {
+  "external/white": {
+   "origin_uv": [
+    144.3719028365966,
+    311.8869672694155
+   ],
+   "origin_cam_z": 0.8670304161182978,
+   "mesh_silhouette_px": 6721,
+   "sam_mask_px": 6195,
+   "iou_mesh_vs_sam_identity": 0.9205947955390335,
+   "iou_mesh_vs_sam_mirror_lr": 0.0,
+   "iou_mesh_vs_sam_flip_ud": 0.44846921610407087,
+   "sam_centroid_uv": [
+    132.61178369652947,
+    269.56594027441486
+   ],
+   "mesh_centroid_uv": [
+    130.9000148787383,
+    271.2225859247136
+   ]
+  },
+  "external/yellow": {
+   "origin_uv": [
+    314.5844050685455,
+    337.9100447697221
+   ],
+   "origin_cam_z": 0.8148670886732844,
+   "mesh_silhouette_px": 7258,
+   "sam_mask_px": 7139,
+   "iou_mesh_vs_sam_identity": 0.981420313790256,
+   "iou_mesh_vs_sam_mirror_lr": 0.0,
+   "iou_mesh_vs_sam_flip_ud": 0.019762005949851252,
+   "sam_centroid_uv": [
+    326.42877153662977,
+    298.10505673063454
+   ],
+   "mesh_centroid_uv": [
+    325.9798842656379,
+    298.234499862221
+   ]
+  },
+  "wrist/white": {
+   "origin_uv": [
+    393.2144594301318,
+    322.19218591363045
+   ],
+   "origin_cam_z": 0.3509380951738911,
+   "mesh_silhouette_px": 16145,
+   "sam_mask_px": 14776,
+   "iou_mesh_vs_sam_identity": 0.9144944585474584,
+   "iou_mesh_vs_sam_mirror_lr": 0.0,
+   "iou_mesh_vs_sam_flip_ud": 0.0,
+   "sam_centroid_uv": [
+    445.93949648077967,
+    348.18367623172713
+   ],
+   "mesh_centroid_uv": [
+    446.3370703004026,
+    352.910436667699
+   ]
+  },
+  "wrist/yellow": {
+   "origin_uv": [
+    169.48774871894,
+    265.8168293702878
+   ],
+   "origin_cam_z": 0.34517206240598053,
+   "mesh_silhouette_px": 17186,
+   "sam_mask_px": 16946,
+   "iou_mesh_vs_sam_identity": 0.9860351448853718,
+   "iou_mesh_vs_sam_mirror_lr": 0.0,
+   "iou_mesh_vs_sam_flip_ud": 0.3844406587166383,
+   "sam_centroid_uv": [
+    117.99173846335418,
+    277.49055824383333
+   ],
+   "mesh_centroid_uv": [
+    118.21377865704643,
+    277.54887699290117
+   ]
+  }
+ },
+ "da3_minus_truth_frame0_external_all_table_and_objects_px": {
+  "n": 260100,
+  "median_m": -0.0075943901779553236,
+  "p10": -1.2035245892347615,
+  "p90": 0.025414806470323827,
+  "rms_m": 0.6004026744989891
+ },
+ "da3_minus_truth_frame0_wrist_all_table_and_objects_px": {
+  "n": 261121,
+  "median_m": 0.060167509048195456,
+  "p10": -0.2083056257968649,
+  "p90": 0.07987677569811452,
+  "rms_m": 0.10427417373270904
+ },
+ "table_region_world": {
+  "x": [
+   -0.6943200000000003,
+   0.19432000000000027
+  ],
+  "y": [
+   -0.6193200000000004,
+   0.7241000000000004
+  ],
+  "top_z": 0.43676000000000015
+ },
+ "layout_truth": {
+  "tomato_sauce_obstacle_1": {
+   "pos": [
+    -0.023259060974370107,
+    -0.2178493555674187,
+    0.47535
+   ],
+   "quat_wxyz": [
+    0.7071067811865476,
+    0.7071067811865476,
+    0.0,
+    0.0
+   ],
+   "z_source": "initial_state_xy + collision_geometry_rest_on_table_z",
+   "initial_pos": [
+    -0.023259060974370107,
+    -0.2178493555674187,
+    0.47555000000000014
+   ],
+   "mesh_bbox_world_min": [
+    -0.056493960018406966,
+    -0.25290761553140795,
+    0.4339264408111572
+   ],
+   "mesh_bbox_world_max": [
+    0.009975838069666756,
+    -0.18270940624567186,
+    0.5167731491088867
+   ],
+   "collision_bbox_world_min": [
+    -0.05447494909458363,
+    -0.2453693555674187,
+    0.43676
+   ],
+   "collision_bbox_world_max": [
+    0.007716827145843409,
+    -0.18373144547662518,
+    0.51295
+   ]
+  },
+  "porcelain_mug_1": {
+   "pos": [
+    -0.0875,
+    -0.1559,
+    0.4344
+   ],
+   "quat_wxyz": [
+    -0.7071067811865475,
+    0.0,
+    0.0,
+    0.7071067811865476
+   ],
+   "z_source": "truth_terminal origin (rest-z model predicted 0.4344)",
+   "initial_pos": [
+    -0.08749379526689854,
+    -0.15587967479928394,
+    0.48
+   ],
+   "mesh_bbox_world_min": [
+    -0.13748999834060668,
+    -0.22101300057172776,
+    0.4343950000001263
+   ],
+   "mesh_bbox_world_max": [
+    -0.040967998653650285,
+    -0.09027299877405168,
+    0.5490190017461777
+   ],
+   "collision_bbox_world_min": [
+    -0.1369364767489722,
+    -0.2158656859409088,
+    0.43679
+   ],
+   "collision_bbox_world_max": [
+    -0.04064244667856567,
+    -0.09122529835860793,
+    0.54286
+   ]
+  },
+  "red_coffee_mug_1": {
+   "pos": [
+    -0.20239484106729974,
+    0.01828094942676447,
+    0.43859921195272467
+   ],
+   "quat_wxyz": [
+    -0.7071067811865475,
+    0.0,
+    0.0,
+    0.7071067811865476
+   ],
+   "z_source": "initial_state_xy + collision_geometry_rest_on_table_z",
+   "initial_pos": [
+    -0.20239484106729974,
+    0.01828094942676447,
+    0.48
+   ],
+   "mesh_bbox_world_min": [
+    -0.24884884228538026,
+    -0.044972050951844235,
+    0.4385712119523406
+   ],
+   "mesh_bbox_world_max": [
+    -0.1582248414082383,
+    0.08134995026695155,
+    0.5735072175479319
+   ],
+   "collision_bbox_world_min": [
+    -0.2496114039459014,
+    -0.043886403942570144,
+    0.43676
+   ],
+   "collision_bbox_world_max": [
+    -0.1564160129714963,
+    0.07901883913072233,
+    0.5694384239054493
+   ]
+  },
+  "white_yellow_mug_1": {
+   "pos": [
+    -0.0276,
+    0.0779,
+    0.4369
+   ],
+   "quat_wxyz": [
+    -0.7071067811865475,
+    0.0,
+    0.0,
+    0.7071067811865476
+   ],
+   "z_source": "truth_terminal origin (rest-z model predicted 0.4369)",
+   "initial_pos": [
+    -0.027569912620858457,
+    0.07786369131226778,
+    0.48
+   ],
+   "mesh_bbox_world_min": [
+    -0.07977700079083441,
+    0.008769996547698972,
+    0.4368889999999141
+   ],
+   "mesh_bbox_world_max": [
+    0.022710999155044563,
+    0.1469999999642372,
+    0.5416829985618592
+   ],
+   "collision_bbox_world_min": [
+    -0.08055224615641338,
+    0.009451009972743452,
+    0.43680270672615923
+   ],
+   "collision_bbox_world_max": [
+    0.02550948336105642,
+    0.1491779845764288,
+    0.5400160492735161
+   ]
+  },
+  "plate_1": {
+   "pos": [
+    -0.004484096730218601,
+    -0.323196452271519,
+    0.43927318486543226
+   ],
+   "quat_wxyz": [
+    0.7071067811865475,
+    0.0,
+    0.0,
+    0.7071067811865476
+   ],
+   "z_source": "initial_state_xy + collision_geometry_rest_on_table_z",
+   "initial_pos": [
+    -0.004484096730218601,
+    -0.323196452271519,
+    0.48
+   ],
+   "mesh_bbox_world_min": [
+    -0.07298509981678553,
+    -0.39181795359807997,
+    0.4392551848647956
+   ],
+   "mesh_bbox_world_max": [
+    0.06400190088702612,
+    -0.25457195581155806,
+    0.4559041846093707
+   ],
+   "collision_bbox_world_min": [
+    -0.07356668584756187,
+    -0.3911896430514733,
+    0.43676
+   ],
+   "collision_bbox_world_max": [
+    0.06390322616896044,
+    -0.25356842101790045,
+    0.45570636973086454
+   ]
+  },
+  "plate_2": {
+   "pos": [
+    0.005436043152389564,
+    0.3109040526832313,
+    0.43927318486543226
+   ],
+   "quat_wxyz": [
+    0.7071067811865475,
+    0.0,
+    0.0,
+    0.7071067811865476
+   ],
+   "z_source": "initial_state_xy + collision_geometry_rest_on_table_z",
+   "initial_pos": [
+    0.005436043152389564,
+    0.3109040526832313,
+    0.48
+   ],
+   "mesh_bbox_world_min": [
+    -0.06306495993417736,
+    0.24228255135667032,
+    0.4392551848647956
+   ],
+   "mesh_bbox_world_max": [
+    0.07392204076963428,
+    0.37952854914319223,
+    0.4559041846093707
+   ],
+   "collision_bbox_world_min": [
+    -0.06364654596495371,
+    0.24291086190327696,
+    0.43676
+   ],
+   "collision_bbox_world_max": [
+    0.0738233660515686,
+    0.3805320839368499,
+    0.45570636973086454
+   ]
+  }
+ }
+}

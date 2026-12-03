@@ -1,0 +1,475 @@
+{
+ "red_mug_pose_check_frame60": {
+  "sam_candidate": "f60:6fb15eb84211f1d9",
+  "sam_px": 5604,
+  "truth_silhouette_px": 5793,
+  "iou": 0.9653388515261252,
+  "iou_mirror_lr": 0.16331530060222518
+ },
+ "can_truth_silhouette_bbox_xyxy_frame60": [
+  54,
+  276,
+  116,
+  357
+ ],
+ "can_model_region_box_request1": [
+  53,
+  274,
+  118,
+  361
+ ],
+ "model_points_harness_lifts_frame0": {
+  "external": {
+   "n_object_px": 29675,
+   "lift_3d_error_mm": {
+    "p50": 25.851049274998182,
+    "p90": 47.37756317081757,
+    "frac_le_10mm": 0.19349620893007582,
+    "frac_le_20mm": 0.35356360572872786,
+    "frac_le_30mm": 0.6013142375737153
+   },
+   "vertical_error_mm": {
+    "p50": -7.8138870198608545,
+    "p10": -23.950368186522564,
+    "p90": 19.190438475050588
+   }
+  },
+  "wrist": {
+   "n_object_px": 38908,
+   "lift_3d_error_mm": {
+    "p50": 32.36696787557084,
+    "p90": 81.87861248985203,
+    "frac_le_10mm": 0.17374318906137556,
+    "frac_le_20mm": 0.30695486789349236,
+    "frac_le_30mm": 0.44774853500565437
+   },
+   "vertical_error_mm": {
+    "p50": -2.754655888752983,
+    "p10": -49.4291353729323,
+    "p90": 63.83391523731927
+   }
+  }
+ },
+ "table_rows": [
+  [
+   "raster",
+   "model PNG vs NPZ camera_0_rgb / camera_1_rgb",
+   "exact fraction identical",
+   "1.000 / 1.000"
+  ],
+  [
+   "raster",
+   "raw observation vs NPZ raster",
+   "exact fraction mirror_lr",
+   "1.000 / 1.000"
+  ],
+  [
+   "raster",
+   "truth mesh silhouette vs SAM mask IoU (identity | mirror)",
+   "white ext, yellow ext, white wrist, yellow wrist",
+   "0.92|0.00 ; 0.98|0.00 ; 0.91|0.00 ; 0.99|0.00"
+  ],
+  [
+   "table",
+   "frame 0 external",
+   "median bias / RMS / |e| p90 [mm]; fit a,b; ratio; DA3 plane tilt",
+   "+16 / 29 / 49; a=0.864 b=+121 mm; 1.019; tilt 3.8 deg, height -3 mm"
+  ],
+  [
+   "table",
+   "frame 0 wrist",
+   "median bias / RMS / |e| p90 [mm]; fit a,b; ratio; DA3 plane tilt",
+   "+66 / 68 / 82; a=0.247 b=+326 mm; 1.192; tilt 4.1 deg, height -68 mm"
+  ],
+  [
+   "table",
+   "frame 4 external",
+   "median bias / RMS / |e| p90 [mm]; fit a,b; ratio; DA3 plane tilt",
+   "+13 / 34 / 62; a=0.842 b=+137 mm; 1.016; tilt 4.4 deg, height -0 mm"
+  ],
+  [
+   "table",
+   "frame 4 wrist",
+   "median bias / RMS / |e| p90 [mm]; fit a,b; ratio; DA3 plane tilt",
+   "+66 / 68 / 83; a=0.203 b=+341 mm; 1.192; tilt 4.2 deg, height -68 mm"
+  ],
+  [
+   "table",
+   "frame 46 external",
+   "median bias / RMS / |e| p90 [mm]; fit a,b; ratio; DA3 plane tilt",
+   "+17 / 19 / 24; a=0.923 b=+78 mm; 1.022; tilt 2.4 deg, height -7 mm"
+  ],
+  [
+   "table",
+   "frame 46 wrist",
+   "median bias / RMS / |e| p90 [mm]; fit a,b; ratio; DA3 plane tilt",
+   "+71 / 70 / 77; a=0.253 b=+325 mm; 1.208; tilt 3.0 deg, height -70 mm"
+  ],
+  [
+   "table",
+   "frame 47 external",
+   "median bias / RMS / |e| p90 [mm]; fit a,b; ratio; DA3 plane tilt",
+   "+15 / 20 / 27; a=0.910 b=+86 mm; 1.020; tilt 2.6 deg, height -5 mm"
+  ],
+  [
+   "table",
+   "frame 47 wrist",
+   "median bias / RMS / |e| p90 [mm]; fit a,b; ratio; DA3 plane tilt",
+   "+69 / 68 / 76; a=0.257 b=+322 mm; 1.202; tilt 3.0 deg, height -68 mm"
+  ],
+  [
+   "table",
+   "frame 60 external",
+   "median bias / RMS / |e| p90 [mm]; fit a,b; ratio; DA3 plane tilt",
+   "+13 / 25 / 41; a=0.884 b=+105 mm; 1.016; tilt 3.3 deg, height -3 mm"
+  ],
+  [
+   "table",
+   "frame 60 wrist",
+   "median bias / RMS / |e| p90 [mm]; fit a,b; ratio; DA3 plane tilt",
+   "+64 / 64 / 73; a=0.046 b=+390 mm; 1.189; tilt 3.6 deg, height -64 mm"
+  ],
+  [
+   "objects",
+   "frame 0 white_mug (1142 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(+14, +9, +11); 3.8/29.1; +8; +14"
+  ],
+  [
+   "objects",
+   "frame 0 white_handle (178 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-18, +18, -46); 2.4/102.2; -15; -20"
+  ],
+  [
+   "objects",
+   "frame 0 left_plate (469 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-30, -9, -21); 19.1/35.6; -14; -23"
+  ],
+  [
+   "objects",
+   "frame 0 yellow_white_mug (1269 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-9, +3, -21); 8.3/20.3; -1; -11"
+  ],
+  [
+   "objects",
+   "frame 0 right_plate (456 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-33, +8, -16); 15.8/35.8; -10; -21"
+  ],
+  [
+   "objects",
+   "frame 0 can (969 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-9, -14, -23); 4.8/47.1; -62; +11"
+  ],
+  [
+   "objects",
+   "frame 4 white_mug (1192 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(+13, +9, +9); 4.2/27.4; +4; +14"
+  ],
+  [
+   "objects",
+   "frame 4 white_handle (88 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(+5, +20, -33); 1.7/4.6; +14; -21"
+  ],
+  [
+   "objects",
+   "frame 4 left_plate (457 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-28, -10, -20); 18.0/34.5; -14; -22"
+  ],
+  [
+   "objects",
+   "frame 4 yellow_white_mug (1278 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-11, +4, -21); 8.3/20.4; -0; -11"
+  ],
+  [
+   "objects",
+   "frame 4 right_plate (445 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-32, +6, -14); 14.4/32.8; -9; -19"
+  ],
+  [
+   "objects",
+   "frame 4 can (1069 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-9, -15, -26); 5.5/41.9; -62; +9"
+  ],
+  [
+   "objects",
+   "frame 47 white_mug (891 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(+8, +10, -18); 6.2/20.7; +1; -18"
+  ],
+  [
+   "objects",
+   "frame 47 white_handle (60 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-4, +36, -64); 3.0/12.6; +5; -61"
+  ],
+  [
+   "objects",
+   "frame 47 left_plate (308 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-41, -11, -23); 22.5/42.8; -15; +33"
+  ],
+  [
+   "objects",
+   "frame 47 yellow_white_mug (1092 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-7, +6, -21); 5.4/19.9; -1; -8"
+  ],
+  [
+   "objects",
+   "frame 47 right_plate (499 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-30, +3, -16); 16.7/36.2; -11; -22"
+  ],
+  [
+   "objects",
+   "frame 47 can (855 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-9, -6, -48); 9.0/59.0; -68; -10"
+  ],
+  [
+   "objects",
+   "frame 47 red_mug (561 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(+36, +4, +43); 29.9/36.6; +46; +30"
+  ],
+  [
+   "objects",
+   "frame 60 white_mug (849 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(+10, +11, -6); 5.6/25.7; +10; -9"
+  ],
+  [
+   "objects",
+   "frame 60 white_handle (63 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-2, +33, -63); 2.3/10.4; +6; -64"
+  ],
+  [
+   "objects",
+   "frame 60 left_plate (289 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-38, -8, -21); 21.5/37.4; -14; +36"
+  ],
+  [
+   "objects",
+   "frame 60 yellow_white_mug (1071 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-5, +8, -17); 5.4/19.2; +2; -8"
+  ],
+  [
+   "objects",
+   "frame 60 right_plate (503 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-28, +2, -15); 15.0/32.7; -9; -19"
+  ],
+  [
+   "objects",
+   "frame 60 can (851 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(-8, -5, -45); 7.9/51.9; -62; -6"
+  ],
+  [
+   "objects",
+   "frame 60 red_mug (563 pts)",
+   "centroid err vs visible truth surface xyz [mm]; dist-to-surface p50/p90 [mm]; bottom-table [mm]; top err [mm]",
+   "(+39, +3, +44); 32.3/39.2; +42; +32"
+  ],
+  [
+   "handle",
+   "external ray [174,263]: DA3 vs true mesh hit",
+   "DA3 - true [mm]; lifted point to nearest handle vertex [mm]; on handle",
+   "-2.4; 2.9; True"
+  ],
+  [
+   "handle",
+   "wrist at reprojected pixel",
+   "true surface along ray; DA3 - true [mm]; predicted - true [mm]",
+   "table (0.350 m); -42.3; -86.5"
+  ],
+  [
+   "handle",
+   "wrist at TRUE handle hit pixel",
+   "DA3 - true [mm] (tolerance 26.1 mm)",
+   "+30.6"
+  ],
+  [
+   "handle",
+   "external DA3 vs porcelain mug mesh: handle_pixels",
+   "median / p10 / p90 [mm]; ratio",
+   "-7.9 / -32.9 / +29.1; 0.991"
+  ],
+  [
+   "handle",
+   "external DA3 vs porcelain mug mesh: body_pixels",
+   "median / p10 / p90 [mm]; ratio",
+   "+0.5 / -34.5 / +16.7; 1.001"
+  ],
+  [
+   "handle",
+   "wrist DA3 vs porcelain mug mesh: handle_pixels",
+   "median / p10 / p90 [mm]; ratio",
+   "+26.3 / +6.1 / +35.4; 1.098"
+  ],
+  [
+   "handle",
+   "wrist DA3 vs porcelain mug mesh: body_pixels",
+   "median / p10 / p90 [mm]; ratio",
+   "-37.4 / -74.1 / +14.2; 0.857"
+  ],
+  [
+   "objects",
+   "frame 0 DA3 - mesh depth on visible tomato_sauce_obstacle_1 pixels",
+   "external median/p10/p90 [mm] (ratio) | wrist",
+   "+3/-8/+16 (1.003) | +3/-4/+26 (1.010)"
+  ],
+  [
+   "objects",
+   "frame 0 DA3 - mesh depth on visible porcelain_mug_1 pixels",
+   "external median/p10/p90 [mm] (ratio) | wrist",
+   "+1/-34/+17 (1.001) | -34/-73/+18 (0.871)"
+  ],
+  [
+   "objects",
+   "frame 0 DA3 - mesh depth on visible red_coffee_mug_1 pixels",
+   "external median/p10/p90 [mm] (ratio) | wrist",
+   "-38/-80/-23 (0.958) | -127/-176/-85 (0.503)"
+  ],
+  [
+   "objects",
+   "frame 0 DA3 - mesh depth on visible white_yellow_mug_1 pixels",
+   "external median/p10/p90 [mm] (ratio) | wrist",
+   "+25/+14/+54 (1.032) | +29/-28/+66 (1.108)"
+  ],
+  [
+   "objects",
+   "frame 0 DA3 - mesh depth on visible plate_1 pixels",
+   "external median/p10/p90 [mm] (ratio) | wrist",
+   "+29/+25/+42 (1.037) | n/a"
+  ],
+  [
+   "objects",
+   "frame 0 DA3 - mesh depth on visible plate_2 pixels",
+   "external median/p10/p90 [mm] (ratio) | wrist",
+   "+23/+20/+34 (1.030) | n/a"
+  ],
+  [
+   "robot",
+   "frame 0 DA3 - FK hull entry on FK-silhouette pixels",
+   "median [q25,q75] [mm]; frac < -20 mm; frac within +-26 mm; frac > +26 mm",
+   "+111 [+99,+120]; 0.23; 0.003; 0.76"
+  ],
+  [
+   "robot",
+   "frame 4 DA3 - FK hull entry on FK-silhouette pixels",
+   "median [q25,q75] [mm]; frac < -20 mm; frac within +-26 mm; frac > +26 mm",
+   "+98 [+86,+106]; 0.24; 0.004; 0.76"
+  ],
+  [
+   "robot",
+   "frame 46 DA3 - FK hull entry on FK-silhouette pixels",
+   "median [q25,q75] [mm]; frac < -20 mm; frac within +-26 mm; frac > +26 mm",
+   "+95 [-261,+118]; 0.27; 0.002; 0.73"
+  ],
+  [
+   "robot",
+   "frame 47 DA3 - FK hull entry on FK-silhouette pixels",
+   "median [q25,q75] [mm]; frac < -20 mm; frac within +-26 mm; frac > +26 mm",
+   "+94 [-265,+118]; 0.27; 0.002; 0.73"
+  ],
+  [
+   "robot",
+   "frame 49 DA3 - FK hull entry on FK-silhouette pixels",
+   "median [q25,q75] [mm]; frac < -20 mm; frac within +-26 mm; frac > +26 mm",
+   "+87 [-255,+111]; 0.27; 0.003; 0.73"
+  ],
+  [
+   "robot",
+   "frame 60 DA3 - FK hull entry on FK-silhouette pixels",
+   "median [q25,q75] [mm]; frac < -20 mm; frac within +-26 mm; frac > +26 mm",
+   "+85 [-271,+109]; 0.27; 0.003; 0.73"
+  ],
+  [
+   "robot",
+   "frame 0 external DA3 - EXACT truth depth",
+   "robot | object | table | all: median [q25,q75] mm",
+   "+103 [+94,+114] (n=27228) | +14 [-13,+26] (n=29675) | +17 [-21,+22] (n=136621) | +19 [-19,+24] (n=193524)"
+  ],
+  [
+   "robot",
+   "frame 0 wrist DA3 - EXACT truth depth",
+   "robot | object | table | all: median [q25,q75] mm",
+   "+80 [+72,+92] (n=48516) | +3 [-30,+29] (n=38908) | +65 [+60,+74] (n=151083) | +66 [+58,+77] (n=238507)"
+  ],
+  [
+   "robot",
+   "frame 0 hull entry - exact mesh depth (hull approximation)",
+   "median [q25,q75] p90 [mm]",
+   "+7 [+2,+14] +17"
+  ],
+  [
+   "robot",
+   "frame 4 external DA3 - EXACT truth depth",
+   "robot | object | table | all: median [q25,q75] mm",
+   "+90 [+82,+100] (n=27231) | +15 [-11,+25] (n=29675) | +16 [-28,+22] (n=136619) | +18 [-25,+23] (n=193525)"
+  ],
+  [
+   "robot",
+   "frame 4 wrist DA3 - EXACT truth depth",
+   "robot | object | table | all: median [q25,q75] mm",
+   "+76 [+68,+90] (n=48525) | +6 [-29,+29] (n=38905) | +65 [+60,+75] (n=151108) | +65 [+58,+76] (n=238538)"
+  ],
+  [
+   "robot",
+   "frame 4 hull entry - exact mesh depth (hull approximation)",
+   "median [q25,q75] p90 [mm]",
+   "+7 [+2,+14] +17"
+  ],
+  [
+   "robot",
+   "frame 46 external DA3 - EXACT truth depth",
+   "robot | object | table | all: median [q25,q75] mm",
+   "+86 [+61,+107] (n=28760) | +13 [-4,+26] (n=29675) | +18 [-2,+22] (n=136616) | +19 [-2,+23] (n=195051)"
+  ],
+  [
+   "robot",
+   "frame 46 wrist DA3 - EXACT truth depth",
+   "robot | object | table | all: median [q25,q75] mm",
+   "+58 [+50,+69] (n=48567) | +32 [+3,+49] (n=44504) | +71 [+66,+74] (n=145748) | +67 [+52,+72] (n=238819)"
+  ],
+  [
+   "robot",
+   "frame 46 hull entry - exact mesh depth (hull approximation)",
+   "median [q25,q75] p90 [mm]",
+   "+6 [+2,+14] +17"
+  ],
+  [
+   "robot",
+   "frame 60 external DA3 - EXACT truth depth",
+   "robot | object | table | all: median [q25,q75] mm",
+   "+76 [+57,+99] (n=28878) | +9 [-13,+22] (n=29675) | +15 [-17,+20] (n=136614) | +16 [-16,+21] (n=195167)"
+  ],
+  [
+   "robot",
+   "frame 60 wrist DA3 - EXACT truth depth",
+   "robot | object | table | all: median [q25,q75] mm",
+   "+51 [+44,+61] (n=48562) | +27 [-4,+43] (n=44424) | +64 [+60,+68] (n=145303) | +61 [+46,+66] (n=238289)"
+  ],
+  [
+   "robot",
+   "frame 60 hull entry - exact mesh depth (hull approximation)",
+   "median [q25,q75] p90 [mm]",
+   "+6 [+2,+14] +17"
+  ]
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "requested_task": "Libero10-Collision t09 ep000",
+  "framework": "astranomy_codex_agentic",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "user_request": "run the astranomy in t09 ep00 control time limits 2000s model calls 200 (2026-11-23)",
+  "stop_when_attempted_model_calls": ">200",
+  "control_seconds": 2000,
+  "control_clock": "from the runner's reset event (its control_started) minus video render time, as summary.control_without_video_s",
+  "launch_wall_backstop_seconds": 3000,
+  "cleanup_grace_seconds": 60,
+  "automatic_episode_retry": false,
+  "render_gpu": "nvidia-smi 0 (EGL device 3), user: only GPUs 0 and 1",
+  "actual_inference_requests_distinct_from_codex_turns": true
+}

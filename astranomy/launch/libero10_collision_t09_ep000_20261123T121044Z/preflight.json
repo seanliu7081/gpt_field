@@ -1,0 +1,44 @@
+{
+  "model_calls": 0,
+  "framework": "astranomy_codex_agentic",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "high",
+  "task": "libero_10_t9",
+  "episode": 0,
+  "simulator": {
+    "suite": "libero_10",
+    "seed": 7,
+    "image_size": 512,
+    "render_size": 512,
+    "max_steps": null,
+    "settle_steps": 10,
+    "libero_root": "/workspace/gpt_field/astranomy/launch/libero10_collision_t09_ep000_20261123T121044Z/LIBERO",
+    "python_executable": "/workspace/gpt_field/astranomy/launch/libero10_collision_t09_ep000_20261123T121044Z/sim_python.py",
+    "response_timeout_s": 120.0,
+    "stop_on_success": true,
+    "initial_state_override": "/workspace/gpt_field/astranomy/launch/libero10_collision_t09_ep000_20261123T121044Z/benchmark/tasks/t09/episodes/ep000/initial_state.npy",
+    "task_bddl_override": "/workspace/gpt_field/astranomy/launch/libero10_collision_t09_ep000_20261123T121044Z/benchmark/tasks/t09/episodes/ep000/task.bddl",
+    "collision_check_mode": "none",
+    "include_arm_joints": true,
+    "stop_on_collision": false
+  },
+  "source_audit": {
+    "unchanged": true,
+    "source_count": 353,
+    "changed_sources": []
+  },
+  "reset": {
+    "task": "t09",
+    "episode": 0,
+    "model_requests": 0,
+    "post_settle_actions": 0,
+    "astranomy_initial_observation_sha256": "feb7d231bf32782f173610b22dfe0fd8c27d3620aa1e789926675e40496b9330",
+    "published_raw_reset_matched": true
+  },
+  "success_rule": "stop on first raw LIBERO success",
+  "external_caps": {
+    "attempted_model_calls_exceed": 200,
+    "control_seconds": 2000,
+    "launch_wall_backstop_seconds": 3000
+  }
+}

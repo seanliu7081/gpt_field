@@ -1,0 +1,125 @@
+{
+ "reason": "candidates_unavailable",
+ "evidence": {
+  "candidate_count": 1,
+  "candidates": [
+   {
+    "reason": "contact_depth_crossview_conflict",
+    "candidate": 0,
+    "evidence": {
+     "orientation_owner": "astra",
+     "whole_object_centroid_used": false,
+     "initial_contact_position_correction": true,
+     "view": "external"
+    }
+   }
+  ]
+ },
+ "segment": {
+  "object": null,
+  "anchor": "white_handle",
+  "contact_mode": "free",
+  "keep_upright": false,
+  "checkpoint": "none",
+  "grounding": {
+   "region": "white_handle",
+   "view": "external",
+   "pixel": [
+    174,
+    263
+   ],
+   "offset_hand_m": [
+    0,
+    0,
+    -0.0036
+   ],
+   "standoff_m": 0.14,
+   "reference": "tool",
+   "frame_id": 0
+  },
+  "candidates": [
+   {
+    "skill": "move_to_pose",
+    "xyz_m": null,
+    "quaternion_wxyz": [
+     0.0,
+     0.923880814493685,
+     0.3826803373711341,
+     0.0
+    ],
+    "profile": "transit",
+    "gripper": "keep",
+    "max_steps": 120
+   }
+  ],
+  "id": "segment_01",
+  "checkpoint_object": null,
+  "contact_parts": []
+ },
+ "remaining_segments": [
+  {
+   "id": "segment_02",
+   "object": null,
+   "anchor": "white_handle",
+   "contact_mode": "free",
+   "checkpoint": "none",
+   "checkpoint_object": null,
+   "primary": {
+    "skill": "move_to_pose",
+    "gripper": "keep"
+   },
+   "candidate_count": 1
+  },
+  {
+   "id": "segment_03",
+   "object": "white_mug",
+   "anchor": "white_handle",
+   "contact_mode": "grasp",
+   "checkpoint": "none",
+   "checkpoint_object": null,
+   "primary": {
+    "skill": "move_to_pose",
+    "gripper": "keep"
+   },
+   "candidate_count": 1
+  },
+  {
+   "id": "segment_04",
+   "object": "white_mug",
+   "anchor": "white_handle",
+   "contact_mode": "grasp",
+   "checkpoint": "none",
+   "checkpoint_object": null,
+   "primary": {
+    "skill": "set_gripper",
+    "gripper": "close"
+   },
+   "candidate_count": 1
+  },
+  {
+   "id": "segment_05",
+   "object": "white_mug",
+   "anchor": null,
+   "contact_mode": "grasp",
+   "checkpoint": "held",
+   "checkpoint_object": "white_mug",
+   "primary": {
+    "skill": "move_relative",
+    "gripper": "keep"
+   },
+   "candidate_count": 1
+  }
+ ],
+ "payload": {
+  "held": null,
+  "feedback": {
+   "state": "free"
+  }
+ },
+ "blocker_fingerprints": [
+  "df839aaa601368743852f8b1028228b447708b792a112c986dfab23d3a403787"
+ ],
+ "interaction": {
+  "state": "free"
+ }
+}

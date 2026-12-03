@@ -1,0 +1,94 @@
+{
+  "attempted_model_calls": 51,
+  "call_comparison": "strictly_greater_than",
+  "cap_trigger": {
+    "attempted_model_calls": 51,
+    "call_comparison": "strictly_greater_than",
+    "launch_elapsed_s": 503.6736998241395,
+    "max_calls": 50,
+    "max_wall_seconds": 1800.0,
+    "reason": "attempted_model_calls_exceeded",
+    "reasons": [
+      "attempted_model_calls_exceeded"
+    ],
+    "requested_at_unix_s": 1794533869.9399135,
+    "runner_pid": 685258,
+    "runner_starttime": 220711444,
+    "source": "external_cap_watchdog",
+    "time_comparison": "greater_than_or_equal"
+  },
+  "launch_anchor": {
+    "launched_at_unix_s": 1794533366.2642553,
+    "launched_monotonic": 2207114.476374826,
+    "source": "process.json"
+  },
+  "launch_elapsed_s": 505.1309229522012,
+  "max_calls": 50,
+  "max_wall_seconds": 1800.0,
+  "model_request_in_flight": true,
+  "poll_seconds": 0.05,
+  "runner": {
+    "pgid": 685258,
+    "pid": 685258,
+    "session_id": 685249,
+    "starttime": 220711444,
+    "state": "R"
+  },
+  "signals": [
+    {
+      "at_unix_s": 1794533869.9417934,
+      "sent": true,
+      "signal": "SIGINT",
+      "target": 685258,
+      "target_kind": "runner_pid",
+      "verified_starttime": 220711444
+    }
+  ],
+  "status": "result_complete",
+  "terminal_observed": {
+    "event": "user_stop",
+    "online_wall_s": null,
+    "step": 125
+  },
+  "time_comparison": "greater_than_or_equal",
+  "tracked_descendants": [
+    {
+      "pgid": 685258,
+      "pid": 685261,
+      "session_id": 685249,
+      "starttime": 220711445,
+      "state": "S"
+    },
+    {
+      "pgid": 685272,
+      "pid": 685272,
+      "session_id": 685272,
+      "starttime": 220711484,
+      "state": "R"
+    },
+    {
+      "pgid": 685258,
+      "pid": 687419,
+      "session_id": 685249,
+      "starttime": 220712464,
+      "state": "R"
+    },
+    {
+      "pgid": 687666,
+      "pid": 687666,
+      "session_id": 687666,
+      "starttime": 220712595,
+      "state": "Z"
+    },
+    {
+      "pgid": 687666,
+      "pid": 687689,
+      "session_id": 687666,
+      "starttime": 220712607,
+      "state": "S"
+    }
+  ],
+  "updated_at_unix_s": 1794533871.3977559,
+  "version": "astranomy-external-caps-v1-launch-wall",
+  "watchdog_elapsed_s": 505.3296917742118
+}

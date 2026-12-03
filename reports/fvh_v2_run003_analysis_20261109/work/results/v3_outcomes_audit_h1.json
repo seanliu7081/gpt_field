@@ -1,0 +1,684 @@
+{
+ "run": "/workspace/gpt_field/runs/agent_speedup_v2_uc71_can_obstacle_transit100_t04_20261103_001",
+ "actions": 549,
+ "executed_rows": 549,
+ "first_raw_success_step_index": 548,
+ "first_raw_success_action_ordinal": 549,
+ "success_at_last_executed": true,
+ "raw_true_rows": 1,
+ "decision_latency_sum_s": 200.9826436219737,
+ "execution_calls_from_trace": 13,
+ "execution_call_latency_sum_s": 200.3325301168952,
+ "execution_call_latencies_s": [
+  32.407757406821474,
+  7.715038327034563,
+  22.072421897901222,
+  9.731657166965306,
+  19.661159170093015,
+  10.737334109144285,
+  17.712419766932726,
+  10.731685185106471,
+  15.682664537103847,
+  16.31815738300793,
+  13.556653992971405,
+  12.785338192945346,
+  11.220242980867624
+ ],
+ "execution_call_steps": [
+  0,
+  1,
+  70,
+  124,
+  162,
+  163,
+  196,
+  253,
+  347,
+  369,
+  433,
+  472,
+  507
+ ],
+ "call_types": {
+  "execute": 13
+ },
+ "actions_by_macro": {
+  "agent_direct": 2,
+  "framework_fragment": 547
+ },
+ "gripper_close_edges": 2,
+ "gripper_open_edges": 1,
+ "gripper_close_edge_steps": [
+  124,
+  433
+ ],
+ "gripper_closed_at_end": true,
+ "forbidden_points_final": 3372,
+ "points_by_class_final": {
+  "robot_scene": 0,
+  "robot_nonfinger_manipulated_object": 3372,
+  "robot_object": 0,
+  "manipulated_object_scene": 0,
+  "finger_object": 77166,
+  "finger_articulated_part": 0,
+  "manipulated_object_support": 1266,
+  "robot_internal": 0,
+  "passive_scene": 545405
+ },
+ "forbidden_contact_runs": [
+  [
+   114,
+   132,
+   473
+  ],
+  [
+   261,
+   300,
+   865
+  ],
+  [
+   420,
+   466,
+   2034
+  ]
+ ],
+ "forbidden_contact_runs_merged_gap5": [
+  [
+   114,
+   132,
+   473
+  ],
+  [
+   261,
+   300,
+   865
+  ],
+  [
+   420,
+   466,
+   2034
+  ]
+ ],
+ "forbidden_points_by_class_and_owner_pair": {
+  "robot_nonfinger_manipulated_object | porcelain_mug_1 ~ robot0_gripper": 1338,
+  "robot_nonfinger_manipulated_object | robot0_gripper ~ white_yellow_mug_1": 2034
+ },
+ "actions_by_profile": {
+  "other:None:local_motion": 2,
+  "transit_motion": 192,
+  "contact_motion": 311,
+  "gripper": 44
+ },
+ "actions_by_skill_profile": {
+  "(None, None)": 2,
+  "('move_to_pose', 'transit')": 192,
+  "('approach', 'contact')": 311,
+  "('set_gripper', 'contact')": 44
+ },
+ "fragments_terminal_rows": 10,
+ "fragment_outcomes": {
+  "('succeeded', 'fragment_complete')": 7,
+  "('failed', 'segment_stall')": 3
+ },
+ "segments_total": 20,
+ "segment_outcomes": {
+  "('move_to_pose', 'transit', 'succeeded', 'pose_arrived')": 8,
+  "('approach', 'contact', 'succeeded', 'pose_arrived')": 6,
+  "('set_gripper', 'contact', 'succeeded', 'gap_stable')": 3,
+  "('move_to_pose', 'transit', 'failed', 'segment_stall')": 2,
+  "('approach', 'contact', 'failed', 'segment_stall')": 1
+ },
+ "transit": {
+  "segments": 10,
+  "with_routing": 10,
+  "boxes_min": 3,
+  "boxes_median": 3.0,
+  "boxes_max": 3,
+  "hist": {
+   "3": 10
+  },
+  "straight_true": 10,
+  "straight_false": 0,
+  "planner_calls": 0,
+  "planning_s": 0.08482486358843744,
+  "grid": {
+   "0.02": 10
+  },
+  "clearance": {
+   "0.025": 3,
+   "0.04": 3,
+   "0.03": 4
+  },
+  "routing_status": {
+   "None/None": 10
+  },
+  "max_steps": {
+   "70": 3,
+   "60": 4,
+   "80": 1,
+   "100": 1,
+   "90": 1
+  }
+ },
+ "other_trace_events": [
+  {
+   "event": "reset",
+   "task_id": 4,
+   "episode_index": 0,
+   "observation": null,
+   "sim_status": null,
+   "mode": "live_chatgpt_subscription_agent_speedup_v2"
+  },
+  {
+   "event": "threshold_set",
+   "constants_sha256": "50b44c0a7c0f79fcc3aa580068e5a7cef4511a967f93573850592a9452e4d265",
+   "constant_labels": null,
+   "robot_thresholds": null,
+   "mount_decision": null,
+   "rulings": null
+  },
+  {
+   "event": "recorded_collision",
+   "step": 114,
+   "class": "robot_nonfinger_manipulated_object",
+   "first": null,
+   "first_detection": true,
+   "collision_policy": "record_only",
+   "libero_success": false,
+   "affects_completion": false
+  },
+  {
+   "event": "direction_review",
+   "view_frame": null,
+   "region_directions": null,
+   "region_direction_lines": null,
+   "display_diagnostics": null
+  },
+  {
+   "event": "user_check_terminal",
+   "method": "agent_speedup_v2_user_check",
+   "status": "success",
+   "step": 549,
+   "review_id": "4b383096-a902-4892-8b33-bf7a636b3b3e",
+   "plan_conflict": null,
+   "automatic_model_replanning": true,
+   "plan_revision_count": 0,
+   "plan_history_file": "user_check_plan_history.json",
+   "framework_version": "user-check-agent-fragments-framework-2",
+   "framework_file": "user_check_framework.json",
+   "base_terminal_status": "success"
+  }
+ ],
+ "summary_stored": {
+  "status": "success",
+  "steps": 549,
+  "api_calls": 13,
+  "control_elapsed_s": 355.3042785918806,
+  "control_without_video_s": 287.3210143290926,
+  "elapsed_s": 367.2346325938124,
+  "startup_to_initial_observation_s": 8.91022213594988,
+  "libero_success": true,
+  "task_success": true,
+  "v2_success": true,
+  "completion_time_eligible": true,
+  "gripper_close_actions": 264,
+  "gripper_open_actions": 285,
+  "path_length_m": 1.7619225899790414,
+  "timing_components": {
+   "decision_s": 200.9826436219737,
+   "model_pipeline_s": 200.3325301168952,
+   "model_pipeline_s_by_kind": {
+    "agent": 200.33253
+   },
+   "observe_transition_s": 3.981224140152335,
+   "policy_compute_s": 0.6501135050784796,
+   "run_state_s": 13.029169287066907,
+   "simulator_step_s": 68.42686153552495,
+   "video_render_s": 67.983264262788
+  },
+  "physical_truth": {
+   "affects_completion": false,
+   "after_release_settle": true,
+   "at_terminal": false,
+   "diagnosis_only": true,
+   "physical_success": true,
+   "physical_success_after_settle": true,
+   "physical_success_at_terminal": false,
+   "raw_libero_success": true,
+   "raw_libero_success_after_settle": true,
+   "terminal_failing_checks": {
+    "on white_yellow_mug_1 plate_2": [
+     "not_held",
+     "at_rest"
+    ]
+   },
+   "terminal_failure_is_hold_only": true,
+   "truth_version": "agent-speedup-v2-truth-v3",
+   "v2_success": true,
+   "verdict": "physical_success"
+  },
+  "v2_success_rule": "raw LIBERO success AND strict physical truth (release-and-settle counterfactual when only hold checks fail); the same rule in live and smoke mode (lead decision L5)",
+  "seed": 7,
+  "task_key": "libero_10_t4"
+ },
+ "summary_budget": {
+  "api_calls": 13,
+  "input_tokens": 641669,
+  "output_tokens": 5030,
+  "reasoning_tokens": 1604,
+  "cached_input_tokens": 16000,
+  "elapsed_s": 357.5232330970466
+ },
+ "recomputed_control_without_video_s": 287.3210143290926,
+ "sum_components_without_video_s": 286.4198985847179,
+ "events_rows": 1100,
+ "events_first_success_row": {
+  "event": "executed",
+  "step": 548,
+  "wall_elapsed_s": 355.43000561208464,
+  "video_time_s": 116.8,
+  "success": true,
+  "status": "running",
+  "model_calls": 13
+ },
+ "events_last_row": {
+  "event": "terminal",
+  "step": 548,
+  "wall_elapsed_s": 358.3211484090425,
+  "video_time_s": 116.9,
+  "success": true,
+  "status": "success",
+  "model_calls": 13
+ },
+ "execution_requests": [
+  {
+   "ordinal": 1,
+   "input_tokens": 7945,
+   "cached_tokens": 0,
+   "output_tokens": 834,
+   "reasoning_tokens": 495,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:40:02.465158+00:00",
+   "st_elapsed_s": 32.33395,
+   "st_headers_received_s": 2.430148,
+   "st_first_event_s": 2.440151,
+   "st_first_visible_output_s": 25.90143,
+   "st_last_visible_output_s": 32.232468,
+   "st_completion_s": 32.331191,
+   "st_visible_characters": 1105
+  },
+  {
+   "ordinal": 2,
+   "input_tokens": 16124,
+   "cached_tokens": 0,
+   "output_tokens": 226,
+   "reasoning_tokens": 0,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:40:35.327415+00:00",
+   "st_elapsed_s": 7.637615,
+   "st_headers_received_s": 2.111667,
+   "st_first_event_s": 2.11344,
+   "st_first_visible_output_s": 4.013077,
+   "st_last_visible_output_s": 7.460045,
+   "st_completion_s": 7.635621,
+   "st_visible_characters": 789
+  },
+  {
+   "ordinal": 3,
+   "input_tokens": 22521,
+   "cached_tokens": 16000,
+   "output_tokens": 471,
+   "reasoning_tokens": 230,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:41:01.273847+00:00",
+   "st_elapsed_s": 21.954203,
+   "st_headers_received_s": 4.168254,
+   "st_first_event_s": 4.180227,
+   "st_first_visible_output_s": 17.235471,
+   "st_last_visible_output_s": 21.845334,
+   "st_completion_s": 21.949812,
+   "st_visible_characters": 850
+  },
+  {
+   "ordinal": 4,
+   "input_tokens": 29429,
+   "cached_tokens": 0,
+   "output_tokens": 194,
+   "reasoning_tokens": 0,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:41:37.954351+00:00",
+   "st_elapsed_s": 9.603286,
+   "st_headers_received_s": 3.137683,
+   "st_first_event_s": 3.155109,
+   "st_first_visible_output_s": 5.51879,
+   "st_last_visible_output_s": 9.507334,
+   "st_completion_s": 9.602095,
+   "st_visible_characters": 761
+  },
+  {
+   "ordinal": 5,
+   "input_tokens": 35953,
+   "cached_tokens": 0,
+   "output_tokens": 593,
+   "reasoning_tokens": 226,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:41:58.056720+00:00",
+   "st_elapsed_s": 19.519039,
+   "st_headers_received_s": 1.59331,
+   "st_first_event_s": 1.605189,
+   "st_first_visible_output_s": 13.513105,
+   "st_last_visible_output_s": 19.427434,
+   "st_completion_s": 19.516995,
+   "st_visible_characters": 1157
+  },
+  {
+   "ordinal": 6,
+   "input_tokens": 44842,
+   "cached_tokens": 0,
+   "output_tokens": 363,
+   "reasoning_tokens": 16,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:42:18.196862+00:00",
+   "st_elapsed_s": 10.588481,
+   "st_headers_received_s": 2.618965,
+   "st_first_event_s": 2.627224,
+   "st_first_visible_output_s": 5.171984,
+   "st_last_visible_output_s": 10.488556,
+   "st_completion_s": 10.587249,
+   "st_visible_characters": 1142
+  },
+  {
+   "ordinal": 7,
+   "input_tokens": 51044,
+   "cached_tokens": 0,
+   "output_tokens": 392,
+   "reasoning_tokens": 152,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:42:37.905528+00:00",
+   "st_elapsed_s": 17.567449,
+   "st_headers_received_s": 2.404978,
+   "st_first_event_s": 2.417972,
+   "st_first_visible_output_s": 12.348662,
+   "st_last_visible_output_s": 17.348209,
+   "st_completion_s": 17.565105,
+   "st_visible_characters": 914
+  },
+  {
+   "ordinal": 8,
+   "input_tokens": 57137,
+   "cached_tokens": 0,
+   "output_tokens": 278,
+   "reasoning_tokens": 29,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:43:11.464444+00:00",
+   "st_elapsed_s": 10.574538,
+   "st_headers_received_s": 3.238165,
+   "st_first_event_s": 3.239873,
+   "st_first_visible_output_s": 6.953367,
+   "st_last_visible_output_s": 10.453522,
+   "st_completion_s": 10.572125,
+   "st_visible_characters": 931
+  },
+  {
+   "ordinal": 9,
+   "input_tokens": 63137,
+   "cached_tokens": 0,
+   "output_tokens": 406,
+   "reasoning_tokens": 101,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:43:48.723230+00:00",
+   "st_elapsed_s": 15.518644,
+   "st_headers_received_s": 3.549223,
+   "st_first_event_s": 3.556568,
+   "st_first_visible_output_s": 11.087769,
+   "st_last_visible_output_s": 15.390296,
+   "st_completion_s": 15.516713,
+   "st_visible_characters": 978
+  },
+  {
+   "ordinal": 10,
+   "input_tokens": 69304,
+   "cached_tokens": 0,
+   "output_tokens": 419,
+   "reasoning_tokens": 198,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:44:11.260519+00:00",
+   "st_elapsed_s": 16.161221,
+   "st_headers_received_s": 3.812351,
+   "st_first_event_s": 3.823783,
+   "st_first_visible_output_s": 12.637531,
+   "st_last_visible_output_s": 16.03443,
+   "st_completion_s": 16.15907,
+   "st_visible_characters": 794
+  },
+  {
+   "ordinal": 11,
+   "input_tokens": 75454,
+   "cached_tokens": 0,
+   "output_tokens": 277,
+   "reasoning_tokens": 52,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:44:46.088131+00:00",
+   "st_elapsed_s": 13.384641,
+   "st_headers_received_s": 4.082842,
+   "st_first_event_s": 4.094151,
+   "st_first_visible_output_s": 8.023894,
+   "st_last_visible_output_s": 13.199058,
+   "st_completion_s": 13.380498,
+   "st_visible_characters": 916
+  },
+  {
+   "ordinal": 12,
+   "input_tokens": 81354,
+   "cached_tokens": 0,
+   "output_tokens": 294,
+   "reasoning_tokens": 50,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:45:11.155428+00:00",
+   "st_elapsed_s": 12.634553,
+   "st_headers_received_s": 3.407655,
+   "st_first_event_s": 3.417278,
+   "st_first_visible_output_s": 8.268516,
+   "st_last_visible_output_s": 12.283255,
+   "st_completion_s": 12.632147,
+   "st_visible_characters": 896
+  },
+  {
+   "ordinal": 13,
+   "input_tokens": 87425,
+   "cached_tokens": 0,
+   "output_tokens": 283,
+   "reasoning_tokens": 55,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "agent",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:45:34.218478+00:00",
+   "st_elapsed_s": 11.062191,
+   "st_headers_received_s": 2.520754,
+   "st_first_event_s": 2.535878,
+   "st_first_visible_output_s": 7.693647,
+   "st_last_visible_output_s": 10.947003,
+   "st_completion_s": 11.060341,
+   "st_visible_characters": 916
+  }
+ ],
+ "review_requests": [
+  {
+   "ordinal": 1,
+   "input_tokens": 4368,
+   "cached_tokens": 0,
+   "output_tokens": 514,
+   "reasoning_tokens": 219,
+   "effort": "high",
+   "model": "gpt-6-astra",
+   "request_kind": "plan",
+   "result_status": "valid",
+   "st_started_at": "2026-11-02T23:39:34.652850+00:00",
+   "st_elapsed_s": 17.385373,
+   "st_headers_received_s": 2.80656,
+   "st_first_event_s": 2.810544,
+   "st_first_visible_output_s": 14.095404,
+   "st_last_visible_output_s": 17.311501,
+   "st_completion_s": 17.382685,
+   "st_visible_characters": 904
+  }
+ ],
+ "execution_requests_summary": {
+  "n": 13,
+  "elapsed_sum_s": 198.53981100000001,
+  "input_tokens": 641669,
+  "output_tokens": 5030,
+  "reasoning_tokens": 1604,
+  "kinds": {
+   "agent": 13
+  }
+ },
+ "review_requests_summary": {
+  "n": 1,
+  "elapsed_sum_s": 17.385373,
+  "input_tokens": 4368,
+  "output_tokens": 514,
+  "reasoning_tokens": 219,
+  "kinds": {
+   "plan": 1
+  }
+ },
+ "execution_stream_speed": {
+  "visible_tokens": 3426,
+  "visible_window_s": 58.249701,
+  "visible_tokens_per_s_visible_window": 58.81575254781136,
+  "output_tokens_per_s_generation": 31.575223428132805
+ },
+ "physical_truth_keys": [
+  "affects_completion",
+  "after_release_settle",
+  "diagnosis_only",
+  "summary",
+  "terminal"
+ ],
+ "physical_truth_after_release_settle": {
+  "state": "after_release_settle",
+  "steps": null,
+  "raw_conjunction": true,
+  "strict_conjunction": true,
+  "check_success": true,
+  "libero_success_status": null,
+  "atoms": [
+   {
+    "atom": [
+     "on",
+     "porcelain_mug_1",
+     "plate_1"
+    ],
+    "raw": true,
+    "strict": true,
+    "why_not": [],
+    "xy_dist_mm": 15.04,
+    "robot_contacts": [],
+    "tilt_deg": 3.4
+   },
+   {
+    "atom": [
+     "on",
+     "white_yellow_mug_1",
+     "plate_2"
+    ],
+    "raw": true,
+    "strict": true,
+    "why_not": [],
+    "xy_dist_mm": 15.46,
+    "robot_contacts": [],
+    "tilt_deg": 9.03
+   }
+  ]
+ },
+ "physical_truth_terminal": {
+  "state": "terminal",
+  "steps": 549,
+  "raw_conjunction": true,
+  "strict_conjunction": false,
+  "check_success": true,
+  "libero_success_status": true,
+  "atoms": [
+   {
+    "atom": [
+     "on",
+     "porcelain_mug_1",
+     "plate_1"
+    ],
+    "raw": true,
+    "strict": true,
+    "why_not": [],
+    "xy_dist_mm": 15.04,
+    "robot_contacts": [],
+    "tilt_deg": 3.4
+   },
+   {
+    "atom": [
+     "on",
+     "white_yellow_mug_1",
+     "plate_2"
+    ],
+    "raw": true,
+    "strict": false,
+    "why_not": [
+     "not_held",
+     "at_rest"
+    ],
+    "xy_dist_mm": 15.98,
+    "robot_contacts": [
+     "gripper0_finger1_pad_collision",
+     "gripper0_finger2_pad_collision"
+    ],
+    "tilt_deg": 1.37
+   }
+  ]
+ },
+ "run_state": {
+  "started_at_utc": "2026-11-02T23:39:20.652034+00:00",
+  "finished_at_utc": "2026-11-02T23:46:02.707782+00:00",
+  "transit_command_limit_m": 0.1,
+  "contact_command_limit_m": 0.005,
+  "routing": "default_transit_planner_with_reusable_obstacle_map",
+  "layout": "custom_scene_can_between_left_mug_and_left_plate",
+  "expected_initial_observation_sha256": "06f623f31ee2ea2e8ef600ce29d299413d81a8647d8f59663f3aff2e660da187",
+  "seed": 7
+ }
+}

@@ -1,0 +1,2960 @@
+{
+ "t04_001": {
+  "run": "t04_001",
+  "rev": "r1",
+  "task": "T04",
+  "episodes": [],
+  "samples_by_kind": {},
+  "samples_by_phase": {},
+  "transit_samples_by_boxes": {},
+  "forbidden_total": 0
+ },
+ "t04_006": {
+  "run": "t04_006",
+  "rev": "r1",
+  "task": "T04",
+  "episodes": [
+   {
+    "run": "t04_006",
+    "rev": "r1",
+    "task": "T04",
+    "key": [
+     "robot_nonfinger_manipulated_object",
+     "palm",
+     "white_yellow_mug_1"
+    ],
+    "label": "palm on white_yellow_mug_1",
+    "generic": "palm on manipulated/goal object",
+    "first_step": 385,
+    "last_step": 405,
+    "span_steps": 21,
+    "active_steps": 20,
+    "strict_runs": 2,
+    "samples": 1040,
+    "onset_phase": "descent to grasp",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "open",
+    "onset_gap_mm": 80.0,
+    "onset_speed_mm_s": 26.0,
+    "onset_map_boxes": 0,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [],
+    "onset_segment": {
+     "index": 13,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "yellow and white mug",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      363,
+      396
+     ]
+    },
+    "phase_samples": {
+     "descent to grasp": 787,
+     "close (grasp)": 253
+    },
+    "kind_samples": {
+     "contact_motion": 787,
+     "gripper": 253
+    },
+    "cmd_samples": {
+     "open": 787,
+     "close": 253
+    },
+    "boxes_samples": {
+     "no boxes": 1040
+    },
+    "held_samples": {
+     "-": 993,
+     "white_yellow_mug_1": 47
+    },
+    "segments": [
+     13,
+     14
+    ],
+    "gap_range_mm": [
+     26.9,
+     80.0
+    ],
+    "top_geoms": [
+     [
+      [
+       "robot0_gripper:gripper0_hand_collision",
+       "white_yellow_mug_1:white_yellow_mug_1_g4"
+      ],
+      382
+     ],
+     [
+      [
+       "robot0_gripper:gripper0_hand_collision",
+       "white_yellow_mug_1:white_yellow_mug_1_g22"
+      ],
+      368
+     ],
+     [
+      [
+       "robot0_gripper:gripper0_hand_collision",
+       "white_yellow_mug_1:white_yellow_mug_1_g5"
+      ],
+      290
+     ]
+    ]
+   },
+   {
+    "run": "t04_006",
+    "rev": "r1",
+    "task": "T04",
+    "key": [
+     "manipulated_object_scene",
+     "white_yellow_mug_1",
+     "plate_2"
+    ],
+    "label": "white_yellow_mug_1 vs plate_2",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 523,
+    "last_step": 524,
+    "span_steps": 2,
+    "active_steps": 2,
+    "strict_runs": 1,
+    "samples": 24,
+    "onset_phase": "placement descent",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "close",
+    "onset_gap_mm": 18.5,
+    "onset_speed_mm_s": 26.1,
+    "onset_map_boxes": 0,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [
+     "white_yellow_mug_1"
+    ],
+    "onset_touch": [
+     "white_yellow_mug_1"
+    ],
+    "onset_segment": {
+     "index": 18,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "yellow and white mug",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      493,
+      536
+     ]
+    },
+    "phase_samples": {
+     "placement descent": 24
+    },
+    "kind_samples": {
+     "contact_motion": 24
+    },
+    "cmd_samples": {
+     "close": 24
+    },
+    "boxes_samples": {
+     "no boxes": 24
+    },
+    "held_samples": {
+     "white_yellow_mug_1": 24
+    },
+    "segments": [
+     18
+    ],
+    "gap_range_mm": [
+     18.5,
+     18.5
+    ],
+    "top_geoms": [
+     [
+      [
+       "plate_2:plate_2_g4",
+       "white_yellow_mug_1:white_yellow_mug_1_g29"
+      ],
+      24
+     ]
+    ]
+   }
+  ],
+  "samples_by_kind": {
+   "contact_motion": 811,
+   "gripper": 253
+  },
+  "samples_by_phase": {
+   "descent to grasp": 787,
+   "close (grasp)": 253,
+   "placement descent": 24
+  },
+  "transit_samples_by_boxes": {},
+  "forbidden_total": 1064
+ },
+ "t04_008": {
+  "run": "t04_008",
+  "rev": "r1",
+  "task": "T04",
+  "episodes": [
+   {
+    "run": "t04_008",
+    "rev": "r1",
+    "task": "T04",
+    "key": [
+     "manipulated_object_scene",
+     "porcelain_mug_1",
+     "tomato_sauce_obstacle_1"
+    ],
+    "label": "porcelain_mug_1 vs tomato_sauce_obstacle_1",
+    "generic": "held object vs added obstacle",
+    "first_step": 112,
+    "last_step": 113,
+    "span_steps": 2,
+    "active_steps": 2,
+    "strict_runs": 1,
+    "samples": 4,
+    "onset_phase": "lift",
+    "onset_kind": "transit",
+    "onset_cmd": "close",
+    "onset_gap_mm": 5.7,
+    "onset_speed_mm_s": 120.8,
+    "onset_map_boxes": 0,
+    "onset_route_obstacles": 0,
+    "onset_route_intersecting": 0,
+    "onset_held": [
+     "porcelain_mug_1"
+    ],
+    "onset_touch": [
+     "porcelain_mug_1"
+    ],
+    "onset_segment": {
+     "index": 4,
+     "skill": "move_to_pose",
+     "profile": "transit",
+     "object": "white textured mug",
+     "status": "succeeded",
+     "reason": "fragment_complete",
+     "steps": [
+      112,
+      121
+     ]
+    },
+    "phase_samples": {
+     "lift": 4
+    },
+    "kind_samples": {
+     "transit": 4
+    },
+    "cmd_samples": {
+     "close": 4
+    },
+    "boxes_samples": {
+     "no boxes": 4
+    },
+    "held_samples": {
+     "porcelain_mug_1": 4
+    },
+    "segments": [
+     4
+    ],
+    "gap_range_mm": [
+     5.7,
+     5.7
+    ],
+    "top_geoms": [
+     [
+      [
+       "porcelain_mug_1:porcelain_mug_1_g8",
+       "tomato_sauce_obstacle_1:tomato_sauce_obstacle_1_g11"
+      ],
+      2
+     ],
+     [
+      [
+       "porcelain_mug_1:porcelain_mug_1_g9",
+       "tomato_sauce_obstacle_1:tomato_sauce_obstacle_1_g4"
+      ],
+      2
+     ]
+    ]
+   }
+  ],
+  "samples_by_kind": {
+   "transit": 4
+  },
+  "samples_by_phase": {
+   "lift": 4
+  },
+  "transit_samples_by_boxes": {
+   "transit, no boxes": 4
+  },
+  "forbidden_total": 4
+ },
+ "t08_001": {
+  "run": "t08_001",
+  "rev": "r1",
+  "task": "T08",
+  "episodes": [
+   {
+    "run": "t08_001",
+    "rev": "r1",
+    "task": "T08",
+    "key": [
+     "manipulated_object_scene",
+     "moka_pot_1",
+     "flat_stove_1"
+    ],
+    "label": "moka_pot_1 vs flat_stove_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 468,
+    "last_step": 469,
+    "span_steps": 2,
+    "active_steps": 2,
+    "strict_runs": 1,
+    "samples": 53,
+    "onset_phase": "retreat",
+    "onset_kind": "transit",
+    "onset_cmd": "open",
+    "onset_gap_mm": 77.9,
+    "onset_speed_mm_s": 394.8,
+    "onset_map_boxes": 0,
+    "onset_route_obstacles": 0,
+    "onset_route_intersecting": 0,
+    "onset_held": [],
+    "onset_touch": [],
+    "onset_segment": {
+     "index": 21,
+     "skill": "move_to_pose",
+     "profile": "transit",
+     "object": "far moka pot",
+     "status": "succeeded",
+     "reason": "fragment_complete",
+     "steps": [
+      467,
+      476
+     ]
+    },
+    "phase_samples": {
+     "retreat": 53
+    },
+    "kind_samples": {
+     "transit": 53
+    },
+    "cmd_samples": {
+     "open": 53
+    },
+    "boxes_samples": {
+     "no boxes": 53
+    },
+    "held_samples": {
+     "-": 53
+    },
+    "segments": [
+     21
+    ],
+    "gap_range_mm": [
+     78.0,
+     78.1
+    ],
+    "top_geoms": [
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g5"
+      ],
+      27
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g7"
+      ],
+      26
+     ]
+    ]
+   }
+  ],
+  "samples_by_kind": {
+   "transit": 53
+  },
+  "samples_by_phase": {
+   "retreat": 53
+  },
+  "transit_samples_by_boxes": {
+   "transit, no boxes": 53
+  },
+  "forbidden_total": 53
+ },
+ "t08_004": {
+  "run": "t08_004",
+  "rev": "r1",
+  "task": "T08",
+  "episodes": [
+   {
+    "run": "t08_004",
+    "rev": "r1",
+    "task": "T08",
+    "key": [
+     "manipulated_object_scene",
+     "moka_pot_2",
+     "flat_stove_1"
+    ],
+    "label": "moka_pot_2 vs flat_stove_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 219,
+    "last_step": 230,
+    "span_steps": 12,
+    "active_steps": 12,
+    "strict_runs": 1,
+    "samples": 492,
+    "onset_phase": "placement descent",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "close",
+    "onset_gap_mm": 14.1,
+    "onset_speed_mm_s": 23.3,
+    "onset_map_boxes": 1,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [
+     "moka_pot_2"
+    ],
+    "onset_touch": [
+     "moka_pot_2"
+    ],
+    "onset_segment": {
+     "index": 8,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "near moka pot",
+     "status": "succeeded",
+     "reason": "fragment_complete",
+     "steps": [
+      201,
+      224
+     ]
+    },
+    "phase_samples": {
+     "placement descent": 304,
+     "release": 188
+    },
+    "kind_samples": {
+     "contact_motion": 304,
+     "gripper": 188
+    },
+    "cmd_samples": {
+     "close": 304,
+     "open": 188
+    },
+    "boxes_samples": {
+     "boxes>0": 492
+    },
+    "held_samples": {
+     "moka_pot_2": 375,
+     "-": 117
+    },
+    "segments": [
+     8,
+     9
+    ],
+    "gap_range_mm": [
+     14.1,
+     39.6
+    ],
+    "top_geoms": [
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_2:moka_pot_2_g6"
+      ],
+      255
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_2:moka_pot_2_g3"
+      ],
+      184
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_2:moka_pot_2_g4"
+      ],
+      22
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_2:moka_pot_2_g8"
+      ],
+      19
+     ]
+    ]
+   },
+   {
+    "run": "t08_004",
+    "rev": "r1",
+    "task": "T08",
+    "key": [
+     "manipulated_object_scene",
+     "moka_pot_1",
+     "flat_stove_1"
+    ],
+    "label": "moka_pot_1 vs flat_stove_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 483,
+    "last_step": 484,
+    "span_steps": 2,
+    "active_steps": 2,
+    "strict_runs": 1,
+    "samples": 73,
+    "onset_phase": "release",
+    "onset_kind": "gripper",
+    "onset_cmd": "open",
+    "onset_gap_mm": 23.2,
+    "onset_speed_mm_s": 0.6,
+    "onset_map_boxes": 1,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [],
+    "onset_segment": {
+     "index": 21,
+     "skill": "set_gripper",
+     "profile": "contact",
+     "object": "far moka pot",
+     "status": "failed",
+     "reason": "segment_budget_exhausted",
+     "steps": [
+      479,
+      494
+     ]
+    },
+    "phase_samples": {
+     "release": 73
+    },
+    "kind_samples": {
+     "gripper": 73
+    },
+    "cmd_samples": {
+     "open": 73
+    },
+    "boxes_samples": {
+     "boxes>0": 73
+    },
+    "held_samples": {
+     "-": 73
+    },
+    "segments": [
+     21
+    ],
+    "gap_range_mm": [
+     30.9,
+     39.6
+    ],
+    "top_geoms": [
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g7"
+      ],
+      37
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g3"
+      ],
+      36
+     ]
+    ]
+   }
+  ],
+  "samples_by_kind": {
+   "contact_motion": 304,
+   "gripper": 261
+  },
+  "samples_by_phase": {
+   "placement descent": 304,
+   "release": 261
+  },
+  "transit_samples_by_boxes": {},
+  "forbidden_total": 565
+ },
+ "t07_001": {
+  "run": "t07_001",
+  "rev": "r1",
+  "task": "T07",
+  "episodes": [
+   {
+    "run": "t07_001",
+    "rev": "r1",
+    "task": "T07",
+    "key": [
+     "robot_nonfinger_manipulated_object",
+     "palm",
+     "basket_1"
+    ],
+    "label": "palm on basket_1",
+    "generic": "palm on manipulated/goal object",
+    "first_step": 176,
+    "last_step": 203,
+    "span_steps": 28,
+    "active_steps": 28,
+    "strict_runs": 1,
+    "samples": 845,
+    "onset_phase": "placement descent",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "close",
+    "onset_gap_mm": 62.9,
+    "onset_speed_mm_s": 14.5,
+    "onset_map_boxes": 0,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [
+     "alphabet_soup_1"
+    ],
+    "onset_touch": [
+     "alphabet_soup_1"
+    ],
+    "onset_segment": {
+     "index": 8,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "alphabet soup can",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      156,
+      186
+     ]
+    },
+    "phase_samples": {
+     "placement descent": 418,
+     "release": 424,
+     "retreat": 3
+    },
+    "kind_samples": {
+     "contact_motion": 418,
+     "gripper": 424,
+     "transit": 3
+    },
+    "cmd_samples": {
+     "close": 418,
+     "open": 427
+    },
+    "boxes_samples": {
+     "no boxes": 845
+    },
+    "held_samples": {
+     "alphabet_soup_1": 634,
+     "-": 211
+    },
+    "segments": [
+     8,
+     9,
+     10
+    ],
+    "gap_range_mm": [
+     62.9,
+     76.7
+    ],
+    "top_geoms": [
+     [
+      [
+       "basket_1:basket_1_g2",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      1423
+     ],
+     [
+      [
+       "basket_1:basket_1_g5",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      355
+     ]
+    ]
+   },
+   {
+    "run": "t07_001",
+    "rev": "r1",
+    "task": "T07",
+    "key": [
+     "manipulated_object_scene",
+     "basket_1",
+     "alphabet_soup_1"
+    ],
+    "label": "basket_1 vs alphabet_soup_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 197,
+    "last_step": 203,
+    "span_steps": 7,
+    "active_steps": 7,
+    "strict_runs": 1,
+    "samples": 588,
+    "onset_phase": "release",
+    "onset_kind": "gripper",
+    "onset_cmd": "open",
+    "onset_gap_mm": 74.4,
+    "onset_speed_mm_s": 0.6,
+    "onset_map_boxes": 0,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [
+     "basket_1"
+    ],
+    "onset_segment": {
+     "index": 9,
+     "skill": "set_gripper",
+     "profile": "contact",
+     "object": "alphabet soup can",
+     "status": "succeeded",
+     "reason": "fragment_complete",
+     "steps": [
+      187,
+      202
+     ]
+    },
+    "phase_samples": {
+     "release": 470,
+     "retreat": 118
+    },
+    "kind_samples": {
+     "gripper": 470,
+     "transit": 118
+    },
+    "cmd_samples": {
+     "open": 588
+    },
+    "boxes_samples": {
+     "no boxes": 588
+    },
+    "held_samples": {
+     "-": 588
+    },
+    "segments": [
+     9,
+     10
+    ],
+    "gap_range_mm": [
+     75.4,
+     76.7
+    ],
+    "top_geoms": [
+     [
+      [
+       "alphabet_soup_1:alphabet_soup_1_g17",
+       "basket_1:basket_1_g1"
+      ],
+      235
+     ],
+     [
+      [
+       "alphabet_soup_1:alphabet_soup_1_g8",
+       "basket_1:basket_1_g1"
+      ],
+      173
+     ],
+     [
+      [
+       "alphabet_soup_1:alphabet_soup_1_g18",
+       "basket_1:basket_1_g1"
+      ],
+      64
+     ],
+     [
+      [
+       "alphabet_soup_1:alphabet_soup_1_g11",
+       "basket_1:basket_1_g1"
+      ],
+      50
+     ]
+    ]
+   },
+   {
+    "run": "t07_001",
+    "rev": "r1",
+    "task": "T07",
+    "key": [
+     "manipulated_object_scene",
+     "alphabet_soup_1",
+     "basket_1"
+    ],
+    "label": "alphabet_soup_1 vs basket_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 204,
+    "last_step": 205,
+    "span_steps": 2,
+    "active_steps": 2,
+    "strict_runs": 1,
+    "samples": 112,
+    "onset_phase": "retreat",
+    "onset_kind": "transit",
+    "onset_cmd": "open",
+    "onset_gap_mm": 76.7,
+    "onset_speed_mm_s": 372.5,
+    "onset_map_boxes": 0,
+    "onset_route_obstacles": 0,
+    "onset_route_intersecting": 0,
+    "onset_held": [],
+    "onset_touch": [],
+    "onset_segment": {
+     "index": 10,
+     "skill": "move_to_pose",
+     "profile": "transit",
+     "object": "alphabet soup can",
+     "status": "succeeded",
+     "reason": "fragment_complete",
+     "steps": [
+      203,
+      217
+     ]
+    },
+    "phase_samples": {
+     "retreat": 112
+    },
+    "kind_samples": {
+     "transit": 112
+    },
+    "cmd_samples": {
+     "open": 112
+    },
+    "boxes_samples": {
+     "no boxes": 112
+    },
+    "held_samples": {
+     "-": 112
+    },
+    "segments": [
+     10
+    ],
+    "gap_range_mm": [
+     77.3,
+     77.7
+    ],
+    "top_geoms": [
+     [
+      [
+       "alphabet_soup_1:alphabet_soup_1_g17",
+       "basket_1:basket_1_g1"
+      ],
+      43
+     ],
+     [
+      [
+       "alphabet_soup_1:alphabet_soup_1_g18",
+       "basket_1:basket_1_g1"
+      ],
+      21
+     ],
+     [
+      [
+       "alphabet_soup_1:alphabet_soup_1_g8",
+       "basket_1:basket_1_g1"
+      ],
+      14
+     ],
+     [
+      [
+       "alphabet_soup_1:alphabet_soup_1_g11",
+       "basket_1:basket_1_g1"
+      ],
+      12
+     ]
+    ]
+   },
+   {
+    "run": "t07_001",
+    "rev": "r1",
+    "task": "T07",
+    "key": [
+     "robot_scene",
+     "finger_body",
+     "arena"
+    ],
+    "label": "finger_body on arena",
+    "generic": "robot (fingers) on table/scene",
+    "first_step": 307,
+    "last_step": 318,
+    "span_steps": 12,
+    "active_steps": 12,
+    "strict_runs": 1,
+    "samples": 583,
+    "onset_phase": "descent to grasp",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "open",
+    "onset_gap_mm": 80.0,
+    "onset_speed_mm_s": 4.9,
+    "onset_map_boxes": 0,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [],
+    "onset_segment": {
+     "index": 13,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "cream cheese box",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      264,
+      317
+     ]
+    },
+    "phase_samples": {
+     "descent to grasp": 553,
+     "close (grasp)": 30
+    },
+    "kind_samples": {
+     "contact_motion": 553,
+     "gripper": 30
+    },
+    "cmd_samples": {
+     "open": 553,
+     "close": 30
+    },
+    "boxes_samples": {
+     "no boxes": 583
+    },
+    "held_samples": {
+     "-": 583
+    },
+    "segments": [
+     13,
+     14
+    ],
+    "gap_range_mm": [
+     79.5,
+     80.0
+    ],
+    "top_geoms": [
+     [
+      [
+       "arena:geom_10",
+       "robot0_gripper:gripper0_finger1_collision"
+      ],
+      309
+     ],
+     [
+      [
+       "arena:geom_10",
+       "robot0_gripper:gripper0_finger2_collision"
+      ],
+      278
+     ]
+    ]
+   },
+   {
+    "run": "t07_001",
+    "rev": "r1",
+    "task": "T07",
+    "key": [
+     "robot_scene",
+     "finger_body",
+     "arena"
+    ],
+    "label": "finger_body on arena",
+    "generic": "robot (fingers) on table/scene",
+    "first_step": 329,
+    "last_step": 330,
+    "span_steps": 2,
+    "active_steps": 2,
+    "strict_runs": 1,
+    "samples": 4,
+    "onset_phase": "close (grasp)",
+    "onset_kind": "gripper",
+    "onset_cmd": "close",
+    "onset_gap_mm": 42.0,
+    "onset_speed_mm_s": 0.2,
+    "onset_map_boxes": 0,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [
+     "cream_cheese_1"
+    ],
+    "onset_touch": [
+     "cream_cheese_1"
+    ],
+    "onset_segment": {
+     "index": 14,
+     "skill": "set_gripper",
+     "profile": "contact",
+     "object": "cream cheese box",
+     "status": "succeeded",
+     "reason": "fragment_complete",
+     "steps": [
+      318,
+      329
+     ]
+    },
+    "phase_samples": {
+     "close (grasp)": 3,
+     "lift": 1
+    },
+    "kind_samples": {
+     "gripper": 3,
+     "transit": 1
+    },
+    "cmd_samples": {
+     "close": 4
+    },
+    "boxes_samples": {
+     "no boxes": 4
+    },
+    "held_samples": {
+     "cream_cheese_1": 4
+    },
+    "segments": [
+     14,
+     15
+    ],
+    "gap_range_mm": [
+     42.0,
+     42.0
+    ],
+    "top_geoms": [
+     [
+      [
+       "arena:geom_10",
+       "robot0_gripper:gripper0_finger1_collision"
+      ],
+      309
+     ],
+     [
+      [
+       "arena:geom_10",
+       "robot0_gripper:gripper0_finger2_collision"
+      ],
+      278
+     ]
+    ]
+   },
+   {
+    "run": "t07_001",
+    "rev": "r1",
+    "task": "T07",
+    "key": [
+     "robot_nonfinger_manipulated_object",
+     "palm",
+     "basket_1"
+    ],
+    "label": "palm on basket_1",
+    "generic": "palm on manipulated/goal object",
+    "first_step": 469,
+    "last_step": 497,
+    "span_steps": 29,
+    "active_steps": 29,
+    "strict_runs": 1,
+    "samples": 933,
+    "onset_phase": "placement descent",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "close",
+    "onset_gap_mm": 42.2,
+    "onset_speed_mm_s": 23.0,
+    "onset_map_boxes": 0,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [
+     "cream_cheese_1"
+    ],
+    "onset_touch": [
+     "cream_cheese_1"
+    ],
+    "onset_segment": {
+     "index": 21,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "cream cheese box",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      433,
+      480
+     ]
+    },
+    "phase_samples": {
+     "placement descent": 505,
+     "release": 426,
+     "retreat": 2
+    },
+    "kind_samples": {
+     "contact_motion": 505,
+     "gripper": 426,
+     "transit": 2
+    },
+    "cmd_samples": {
+     "close": 505,
+     "open": 428
+    },
+    "boxes_samples": {
+     "no boxes": 933
+    },
+    "held_samples": {
+     "cream_cheese_1": 645,
+     "-": 288
+    },
+    "segments": [
+     21,
+     22,
+     23
+    ],
+    "gap_range_mm": [
+     42.2,
+     78.0
+    ],
+    "top_geoms": [
+     [
+      [
+       "basket_1:basket_1_g2",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      1423
+     ],
+     [
+      [
+       "basket_1:basket_1_g5",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      355
+     ]
+    ]
+   }
+  ],
+  "samples_by_kind": {
+   "contact_motion": 1476,
+   "gripper": 1353,
+   "transit": 236
+  },
+  "samples_by_phase": {
+   "placement descent": 923,
+   "release": 1320,
+   "retreat": 235,
+   "descent to grasp": 553,
+   "close (grasp)": 33,
+   "lift": 1
+  },
+  "transit_samples_by_boxes": {
+   "transit, no boxes": 236
+  },
+  "forbidden_total": 3065
+ },
+ "t04_002": {
+  "run": "t04_002",
+  "rev": "r2",
+  "task": "T04",
+  "episodes": [],
+  "samples_by_kind": {},
+  "samples_by_phase": {},
+  "transit_samples_by_boxes": {},
+  "forbidden_total": 0
+ },
+ "t04_009": {
+  "run": "t04_009",
+  "rev": "r2",
+  "task": "T04",
+  "episodes": [
+   {
+    "run": "t04_009",
+    "rev": "r2",
+    "task": "T04",
+    "key": [
+     "manipulated_object_scene",
+     "white_yellow_mug_1",
+     "plate_2"
+    ],
+    "label": "white_yellow_mug_1 vs plate_2",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 610,
+    "last_step": 611,
+    "span_steps": 2,
+    "active_steps": 2,
+    "strict_runs": 1,
+    "samples": 18,
+    "onset_phase": "placement descent",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "close",
+    "onset_gap_mm": 9.8,
+    "onset_speed_mm_s": 26.5,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [
+     "white_yellow_mug_1"
+    ],
+    "onset_touch": [
+     "white_yellow_mug_1"
+    ],
+    "onset_segment": {
+     "index": 19,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "yellow-and-white mug",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      572,
+      626
+     ]
+    },
+    "phase_samples": {
+     "placement descent": 18
+    },
+    "kind_samples": {
+     "contact_motion": 18
+    },
+    "cmd_samples": {
+     "close": 18
+    },
+    "boxes_samples": {
+     "boxes>0": 18
+    },
+    "held_samples": {
+     "white_yellow_mug_1": 18
+    },
+    "segments": [
+     19
+    ],
+    "gap_range_mm": [
+     9.8,
+     9.9
+    ],
+    "top_geoms": [
+     [
+      [
+       "plate_2:plate_2_g4",
+       "white_yellow_mug_1:white_yellow_mug_1_g32"
+      ],
+      18
+     ]
+    ]
+   }
+  ],
+  "samples_by_kind": {
+   "contact_motion": 18
+  },
+  "samples_by_phase": {
+   "placement descent": 18
+  },
+  "transit_samples_by_boxes": {},
+  "forbidden_total": 18
+ },
+ "t08_005": {
+  "run": "t08_005",
+  "rev": "r2",
+  "task": "T08",
+  "episodes": [
+   {
+    "run": "t08_005",
+    "rev": "r2",
+    "task": "T08",
+    "key": [
+     "manipulated_object_scene",
+     "moka_pot_2",
+     "flat_stove_1"
+    ],
+    "label": "moka_pot_2 vs flat_stove_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 440,
+    "last_step": 448,
+    "span_steps": 9,
+    "active_steps": 9,
+    "strict_runs": 1,
+    "samples": 655,
+    "onset_phase": "placement descent",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "close",
+    "onset_gap_mm": 14.1,
+    "onset_speed_mm_s": 14.5,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [
+     "moka_pot_2"
+    ],
+    "onset_touch": [
+     "moka_pot_2"
+    ],
+    "onset_segment": {
+     "index": 14,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "near moka pot",
+     "status": "succeeded",
+     "reason": "fragment_complete",
+     "steps": [
+      407,
+      440
+     ]
+    },
+    "phase_samples": {
+     "placement descent": 21,
+     "release": 634
+    },
+    "kind_samples": {
+     "contact_motion": 21,
+     "gripper": 634
+    },
+    "cmd_samples": {
+     "close": 21,
+     "open": 634
+    },
+    "boxes_samples": {
+     "boxes>0": 655
+    },
+    "held_samples": {
+     "moka_pot_2": 161,
+     "-": 494
+    },
+    "segments": [
+     14,
+     15
+    ],
+    "gap_range_mm": [
+     14.1,
+     58.4
+    ],
+    "top_geoms": [
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_2:moka_pot_2_g6"
+      ],
+      244
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_2:moka_pot_2_g3"
+      ],
+      176
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_2:moka_pot_2_g8"
+      ],
+      124
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_2:moka_pot_2_g4"
+      ],
+      58
+     ]
+    ]
+   },
+   {
+    "run": "t08_005",
+    "rev": "r2",
+    "task": "T08",
+    "key": [
+     "manipulated_object_scene",
+     "moka_pot_1",
+     "flat_stove_1"
+    ],
+    "label": "moka_pot_1 vs flat_stove_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 861,
+    "last_step": 872,
+    "span_steps": 12,
+    "active_steps": 5,
+    "strict_runs": 3,
+    "samples": 219,
+    "onset_phase": "release",
+    "onset_kind": "gripper",
+    "onset_cmd": "open",
+    "onset_gap_mm": 14.3,
+    "onset_speed_mm_s": 1.3,
+    "onset_map_boxes": 4,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [
+     "moka_pot_1"
+    ],
+    "onset_segment": {
+     "index": 28,
+     "skill": "set_gripper",
+     "profile": "contact",
+     "object": "far moka pot",
+     "status": "failed",
+     "reason": "segment_budget_exhausted",
+     "steps": [
+      859,
+      874
+     ]
+    },
+    "phase_samples": {
+     "release": 219
+    },
+    "kind_samples": {
+     "gripper": 219
+    },
+    "cmd_samples": {
+     "open": 219
+    },
+    "boxes_samples": {
+     "boxes>0": 219
+    },
+    "held_samples": {
+     "-": 156,
+     "moka_pot_1": 63
+    },
+    "segments": [
+     28
+    ],
+    "gap_range_mm": [
+     17.2,
+     77.3
+    ],
+    "top_geoms": [
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g7"
+      ],
+      115
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g3"
+      ],
+      59
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g2"
+      ],
+      27
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g5"
+      ],
+      18
+     ]
+    ]
+   }
+  ],
+  "samples_by_kind": {
+   "contact_motion": 21,
+   "gripper": 853
+  },
+  "samples_by_phase": {
+   "placement descent": 21,
+   "release": 853
+  },
+  "transit_samples_by_boxes": {},
+  "forbidden_total": 874
+ },
+ "t04_003": {
+  "run": "t04_003",
+  "rev": "r3",
+  "task": "T04",
+  "episodes": [
+   {
+    "run": "t04_003",
+    "rev": "r3",
+    "task": "T04",
+    "key": [
+     "manipulated_object_scene",
+     "porcelain_mug_1",
+     "tomato_sauce_obstacle_1"
+    ],
+    "label": "porcelain_mug_1 vs tomato_sauce_obstacle_1",
+    "generic": "held object vs added obstacle",
+    "first_step": 136,
+    "last_step": 144,
+    "span_steps": 9,
+    "active_steps": 5,
+    "strict_runs": 2,
+    "samples": 13,
+    "onset_phase": "close (grasp)",
+    "onset_kind": "gripper",
+    "onset_cmd": "close",
+    "onset_gap_mm": 31.7,
+    "onset_speed_mm_s": 0.3,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [
+     "porcelain_mug_1"
+    ],
+    "onset_segment": {
+     "index": 3,
+     "skill": "set_gripper",
+     "profile": "contact",
+     "object": "white textured mug",
+     "status": "succeeded",
+     "reason": "fragment_complete",
+     "steps": [
+      129,
+      141
+     ]
+    },
+    "phase_samples": {
+     "close (grasp)": 8,
+     "lift": 5
+    },
+    "kind_samples": {
+     "gripper": 8,
+     "transit": 5
+    },
+    "cmd_samples": {
+     "close": 13
+    },
+    "boxes_samples": {
+     "boxes>0": 13
+    },
+    "held_samples": {
+     "-": 6,
+     "porcelain_mug_1": 7
+    },
+    "segments": [
+     3,
+     4
+    ],
+    "gap_range_mm": [
+     16.5,
+     21.9
+    ],
+    "top_geoms": [
+     [
+      [
+       "porcelain_mug_1:porcelain_mug_1_g8",
+       "tomato_sauce_obstacle_1:tomato_sauce_obstacle_1_g11"
+      ],
+      13
+     ]
+    ]
+   }
+  ],
+  "samples_by_kind": {
+   "gripper": 8,
+   "transit": 5
+  },
+  "samples_by_phase": {
+   "close (grasp)": 8,
+   "lift": 5
+  },
+  "transit_samples_by_boxes": {
+   "transit, boxes>0": 5
+  },
+  "forbidden_total": 13
+ },
+ "t04_005": {
+  "run": "t04_005",
+  "rev": "r3",
+  "task": "T04",
+  "episodes": [
+   {
+    "run": "t04_005",
+    "rev": "r3",
+    "task": "T04",
+    "key": [
+     "manipulated_object_scene",
+     "porcelain_mug_1",
+     "tomato_sauce_obstacle_1"
+    ],
+    "label": "porcelain_mug_1 vs tomato_sauce_obstacle_1",
+    "generic": "held object vs added obstacle",
+    "first_step": 97,
+    "last_step": 121,
+    "span_steps": 25,
+    "active_steps": 25,
+    "strict_runs": 1,
+    "samples": 1023,
+    "onset_phase": "close (grasp)",
+    "onset_kind": "gripper",
+    "onset_cmd": "close",
+    "onset_gap_mm": 15.8,
+    "onset_speed_mm_s": 7.9,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [
+     "porcelain_mug_1"
+    ],
+    "onset_touch": [
+     "porcelain_mug_1"
+    ],
+    "onset_segment": {
+     "index": 3,
+     "skill": "set_gripper",
+     "profile": "contact",
+     "object": "white mug",
+     "status": "failed",
+     "reason": "segment_budget_exhausted",
+     "steps": [
+      88,
+      107
+     ]
+    },
+    "phase_samples": {
+     "close (grasp)": 1008,
+     "lift": 15
+    },
+    "kind_samples": {
+     "gripper": 1008,
+     "transit": 15
+    },
+    "cmd_samples": {
+     "close": 1023
+    },
+    "boxes_samples": {
+     "boxes>0": 1023
+    },
+    "held_samples": {
+     "porcelain_mug_1": 1023
+    },
+    "segments": [
+     3,
+     4,
+     5
+    ],
+    "gap_range_mm": [
+     8.2,
+     13.1
+    ],
+    "top_geoms": [
+     [
+      [
+       "porcelain_mug_1:porcelain_mug_1_g4",
+       "tomato_sauce_obstacle_1:tomato_sauce_obstacle_1_g8"
+      ],
+      563
+     ],
+     [
+      [
+       "porcelain_mug_1:porcelain_mug_1_g8",
+       "tomato_sauce_obstacle_1:tomato_sauce_obstacle_1_g11"
+      ],
+      380
+     ],
+     [
+      [
+       "porcelain_mug_1:porcelain_mug_1_g7",
+       "tomato_sauce_obstacle_1:tomato_sauce_obstacle_1_g11"
+      ],
+      52
+     ],
+     [
+      [
+       "porcelain_mug_1:porcelain_mug_1_g8",
+       "tomato_sauce_obstacle_1:tomato_sauce_obstacle_1_g12"
+      ],
+      17
+     ]
+    ]
+   }
+  ],
+  "samples_by_kind": {
+   "gripper": 1008,
+   "transit": 15
+  },
+  "samples_by_phase": {
+   "close (grasp)": 1008,
+   "lift": 15
+  },
+  "transit_samples_by_boxes": {
+   "transit, boxes>0": 15
+  },
+  "forbidden_total": 1023
+ },
+ "t04_007": {
+  "run": "t04_007",
+  "rev": "r3",
+  "task": "T04",
+  "episodes": [],
+  "samples_by_kind": {},
+  "samples_by_phase": {},
+  "transit_samples_by_boxes": {},
+  "forbidden_total": 0
+ },
+ "t08_002": {
+  "run": "t08_002",
+  "rev": "r3",
+  "task": "T08",
+  "episodes": [
+   {
+    "run": "t08_002",
+    "rev": "r3",
+    "task": "T08",
+    "key": [
+     "manipulated_object_scene",
+     "moka_pot_1",
+     "flat_stove_1"
+    ],
+    "label": "moka_pot_1 vs flat_stove_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 329,
+    "last_step": 384,
+    "span_steps": 56,
+    "active_steps": 56,
+    "strict_runs": 1,
+    "samples": 2415,
+    "onset_phase": "placement descent",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "close",
+    "onset_gap_mm": 14.1,
+    "onset_speed_mm_s": 27.2,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [
+     "moka_pot_1"
+    ],
+    "onset_touch": [
+     "moka_pot_1"
+    ],
+    "onset_segment": {
+     "index": 10,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "rear moka pot",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      313,
+      344
+     ]
+    },
+    "phase_samples": {
+     "placement descent": 453,
+     "release": 667,
+     "retreat": 1295
+    },
+    "kind_samples": {
+     "contact_motion": 1748,
+     "gripper": 667
+    },
+    "cmd_samples": {
+     "close": 453,
+     "open": 1962
+    },
+    "boxes_samples": {
+     "boxes>0": 2415
+    },
+    "held_samples": {
+     "moka_pot_1": 505,
+     "-": 1910
+    },
+    "segments": [
+     10,
+     11,
+     12
+    ],
+    "gap_range_mm": [
+     14.1,
+     79.4
+    ],
+    "top_geoms": [
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g8"
+      ],
+      4361
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g4"
+      ],
+      4063
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_g19",
+       "moka_pot_1:moka_pot_1_g3"
+      ],
+      1432
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g6"
+      ],
+      762
+     ]
+    ]
+   },
+   {
+    "run": "t08_002",
+    "rev": "r3",
+    "task": "T08",
+    "key": [
+     "manipulated_object_scene",
+     "moka_pot_1",
+     "flat_stove_1"
+    ],
+    "label": "moka_pot_1 vs flat_stove_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 514,
+    "last_step": 563,
+    "span_steps": 50,
+    "active_steps": 50,
+    "strict_runs": 1,
+    "samples": 2041,
+    "onset_phase": "descent to grasp",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "open",
+    "onset_gap_mm": 80.0,
+    "onset_speed_mm_s": 23.4,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [
+     "moka_pot_1"
+    ],
+    "onset_segment": {
+     "index": 16,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "rear moka pot",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      512,
+      554
+     ]
+    },
+    "phase_samples": {
+     "descent to grasp": 1842,
+     "approach": 199
+    },
+    "kind_samples": {
+     "contact_motion": 1989,
+     "hold": 52
+    },
+    "cmd_samples": {
+     "open": 2041
+    },
+    "boxes_samples": {
+     "boxes>0": 1989,
+     "no boxes": 52
+    },
+    "held_samples": {
+     "-": 2041
+    },
+    "segments": [
+     16,
+     17
+    ],
+    "gap_range_mm": [
+     79.1,
+     80.1
+    ],
+    "top_geoms": [
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g8"
+      ],
+      4361
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g4"
+      ],
+      4063
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_g19",
+       "moka_pot_1:moka_pot_1_g3"
+      ],
+      1432
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g6"
+      ],
+      762
+     ]
+    ]
+   },
+   {
+    "run": "t08_002",
+    "rev": "r3",
+    "task": "T08",
+    "key": [
+     "manipulated_object_scene",
+     "moka_pot_1",
+     "flat_stove_1"
+    ],
+    "label": "moka_pot_1 vs flat_stove_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 691,
+    "last_step": 744,
+    "span_steps": 54,
+    "active_steps": 45,
+    "strict_runs": 3,
+    "samples": 2287,
+    "onset_phase": "descent to grasp",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "open",
+    "onset_gap_mm": 80.0,
+    "onset_speed_mm_s": 20.4,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [
+     "moka_pot_1"
+    ],
+    "onset_segment": {
+     "index": 21,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "rear moka pot",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      686,
+      741
+     ]
+    },
+    "phase_samples": {
+     "descent to grasp": 2204,
+     "approach": 83
+    },
+    "kind_samples": {
+     "contact_motion": 2204,
+     "transit": 83
+    },
+    "cmd_samples": {
+     "open": 2287
+    },
+    "boxes_samples": {
+     "boxes>0": 2287
+    },
+    "held_samples": {
+     "-": 2287
+    },
+    "segments": [
+     21,
+     22
+    ],
+    "gap_range_mm": [
+     80.0,
+     80.1
+    ],
+    "top_geoms": [
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g8"
+      ],
+      4361
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g4"
+      ],
+      4063
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_g19",
+       "moka_pot_1:moka_pot_1_g3"
+      ],
+      1432
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g6"
+      ],
+      762
+     ]
+    ]
+   },
+   {
+    "run": "t08_002",
+    "rev": "r3",
+    "task": "T08",
+    "key": [
+     "robot_nonfinger_manipulated_object",
+     "palm",
+     "moka_pot_1"
+    ],
+    "label": "palm on moka_pot_1",
+    "generic": "palm on manipulated/goal object",
+    "first_step": 727,
+    "last_step": 742,
+    "span_steps": 16,
+    "active_steps": 16,
+    "strict_runs": 1,
+    "samples": 375,
+    "onset_phase": "descent to grasp",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "open",
+    "onset_gap_mm": 80.0,
+    "onset_speed_mm_s": 11.8,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [
+     "moka_pot_1"
+    ],
+    "onset_segment": {
+     "index": 21,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "rear moka pot",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      686,
+      741
+     ]
+    },
+    "phase_samples": {
+     "descent to grasp": 368,
+     "approach": 7
+    },
+    "kind_samples": {
+     "contact_motion": 368,
+     "transit": 7
+    },
+    "cmd_samples": {
+     "open": 375
+    },
+    "boxes_samples": {
+     "boxes>0": 375
+    },
+    "held_samples": {
+     "-": 375
+    },
+    "segments": [
+     21,
+     22
+    ],
+    "gap_range_mm": [
+     80.0,
+     80.1
+    ],
+    "top_geoms": [
+     [
+      [
+       "moka_pot_1:moka_pot_1_g5",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      1300
+     ],
+     [
+      [
+       "moka_pot_1:moka_pot_1_g7",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      294
+     ],
+     [
+      [
+       "moka_pot_1:moka_pot_1_g13",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      21
+     ],
+     [
+      [
+       "moka_pot_1:moka_pot_1_g14",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      21
+     ]
+    ]
+   },
+   {
+    "run": "t08_002",
+    "rev": "r3",
+    "task": "T08",
+    "key": [
+     "manipulated_object_scene",
+     "moka_pot_1",
+     "flat_stove_1"
+    ],
+    "label": "moka_pot_1 vs flat_stove_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 805,
+    "last_step": 820,
+    "span_steps": 16,
+    "active_steps": 16,
+    "strict_runs": 1,
+    "samples": 841,
+    "onset_phase": "descent to grasp",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "open",
+    "onset_gap_mm": 80.0,
+    "onset_speed_mm_s": 25.2,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [
+     "moka_pot_1"
+    ],
+    "onset_segment": {
+     "index": 24,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "rear moka pot",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      776,
+      851
+     ]
+    },
+    "phase_samples": {
+     "descent to grasp": 841
+    },
+    "kind_samples": {
+     "contact_motion": 841
+    },
+    "cmd_samples": {
+     "open": 841
+    },
+    "boxes_samples": {
+     "boxes>0": 841
+    },
+    "held_samples": {
+     "-": 841
+    },
+    "segments": [
+     24
+    ],
+    "gap_range_mm": [
+     80.0,
+     80.0
+    ],
+    "top_geoms": [
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g8"
+      ],
+      4361
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g4"
+      ],
+      4063
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_g19",
+       "moka_pot_1:moka_pot_1_g3"
+      ],
+      1432
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g6"
+      ],
+      762
+     ]
+    ]
+   },
+   {
+    "run": "t08_002",
+    "rev": "r3",
+    "task": "T08",
+    "key": [
+     "robot_nonfinger_manipulated_object",
+     "palm",
+     "moka_pot_1"
+    ],
+    "label": "palm on moka_pot_1",
+    "generic": "palm on manipulated/goal object",
+    "first_step": 818,
+    "last_step": 856,
+    "span_steps": 39,
+    "active_steps": 39,
+    "strict_runs": 1,
+    "samples": 925,
+    "onset_phase": "descent to grasp",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "open",
+    "onset_gap_mm": 80.0,
+    "onset_speed_mm_s": 21.2,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [
+     "moka_pot_1"
+    ],
+    "onset_segment": {
+     "index": 24,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "rear moka pot",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      776,
+      851
+     ]
+    },
+    "phase_samples": {
+     "descent to grasp": 874,
+     "close (grasp)": 51
+    },
+    "kind_samples": {
+     "contact_motion": 874,
+     "gripper": 51
+    },
+    "cmd_samples": {
+     "open": 874,
+     "close": 51
+    },
+    "boxes_samples": {
+     "boxes>0": 925
+    },
+    "held_samples": {
+     "-": 925
+    },
+    "segments": [
+     24,
+     25
+    ],
+    "gap_range_mm": [
+     52.1,
+     80.0
+    ],
+    "top_geoms": [
+     [
+      [
+       "moka_pot_1:moka_pot_1_g5",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      1300
+     ],
+     [
+      [
+       "moka_pot_1:moka_pot_1_g7",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      294
+     ],
+     [
+      [
+       "moka_pot_1:moka_pot_1_g13",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      21
+     ],
+     [
+      [
+       "moka_pot_1:moka_pot_1_g14",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      21
+     ]
+    ]
+   },
+   {
+    "run": "t08_002",
+    "rev": "r3",
+    "task": "T08",
+    "key": [
+     "manipulated_object_scene",
+     "moka_pot_1",
+     "flat_stove_1"
+    ],
+    "label": "moka_pot_1 vs flat_stove_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 845,
+    "last_step": 888,
+    "span_steps": 44,
+    "active_steps": 44,
+    "strict_runs": 1,
+    "samples": 1941,
+    "onset_phase": "descent to grasp",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "open",
+    "onset_gap_mm": 80.0,
+    "onset_speed_mm_s": 2.7,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [
+     "moka_pot_1"
+    ],
+    "onset_segment": {
+     "index": 24,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "rear moka pot",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      776,
+      851
+     ]
+    },
+    "phase_samples": {
+     "descent to grasp": 165,
+     "close (grasp)": 888,
+     "lift": 888
+    },
+    "kind_samples": {
+     "contact_motion": 1053,
+     "gripper": 836,
+     "hold": 52
+    },
+    "cmd_samples": {
+     "open": 165,
+     "close": 1776
+    },
+    "boxes_samples": {
+     "boxes>0": 1889,
+     "no boxes": 52
+    },
+    "held_samples": {
+     "-": 1941
+    },
+    "segments": [
+     24,
+     25,
+     27
+    ],
+    "gap_range_mm": [
+     1.0,
+     80.0
+    ],
+    "top_geoms": [
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g8"
+      ],
+      4361
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g4"
+      ],
+      4063
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_g19",
+       "moka_pot_1:moka_pot_1_g3"
+      ],
+      1432
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g6"
+      ],
+      762
+     ]
+    ]
+   },
+   {
+    "run": "t08_002",
+    "rev": "r3",
+    "task": "T08",
+    "key": [
+     "manipulated_object_scene",
+     "moka_pot_1",
+     "flat_stove_1"
+    ],
+    "label": "moka_pot_1 vs flat_stove_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 1022,
+    "last_step": 1054,
+    "span_steps": 33,
+    "active_steps": 33,
+    "strict_runs": 1,
+    "samples": 2076,
+    "onset_phase": "approach",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "open",
+    "onset_gap_mm": 79.9,
+    "onset_speed_mm_s": 24.5,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [],
+    "onset_segment": {
+     "index": 32,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "rear moka pot",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      1021,
+      1054
+     ]
+    },
+    "phase_samples": {
+     "approach": 2076
+    },
+    "kind_samples": {
+     "contact_motion": 2076
+    },
+    "cmd_samples": {
+     "open": 2076
+    },
+    "boxes_samples": {
+     "boxes>0": 2076
+    },
+    "held_samples": {
+     "-": 2076
+    },
+    "segments": [
+     32
+    ],
+    "gap_range_mm": [
+     77.9,
+     79.8
+    ],
+    "top_geoms": [
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g8"
+      ],
+      4361
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g4"
+      ],
+      4063
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_g19",
+       "moka_pot_1:moka_pot_1_g3"
+      ],
+      1432
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_1:moka_pot_1_g6"
+      ],
+      762
+     ]
+    ]
+   },
+   {
+    "run": "t08_002",
+    "rev": "r3",
+    "task": "T08",
+    "key": [
+     "robot_nonfinger_manipulated_object",
+     "palm",
+     "moka_pot_1"
+    ],
+    "label": "palm on moka_pot_1",
+    "generic": "palm on manipulated/goal object",
+    "first_step": 1045,
+    "last_step": 1056,
+    "span_steps": 12,
+    "active_steps": 12,
+    "strict_runs": 1,
+    "samples": 294,
+    "onset_phase": "approach",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "open",
+    "onset_gap_mm": 77.9,
+    "onset_speed_mm_s": 12.7,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [
+     "moka_pot_1"
+    ],
+    "onset_segment": {
+     "index": 32,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "rear moka pot",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      1021,
+      1054
+     ]
+    },
+    "phase_samples": {
+     "approach": 294
+    },
+    "kind_samples": {
+     "contact_motion": 294
+    },
+    "cmd_samples": {
+     "open": 294
+    },
+    "boxes_samples": {
+     "boxes>0": 294
+    },
+    "held_samples": {
+     "-": 294
+    },
+    "segments": [
+     32,
+     33
+    ],
+    "gap_range_mm": [
+     77.9,
+     79.0
+    ],
+    "top_geoms": [
+     [
+      [
+       "moka_pot_1:moka_pot_1_g5",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      1300
+     ],
+     [
+      [
+       "moka_pot_1:moka_pot_1_g7",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      294
+     ],
+     [
+      [
+       "moka_pot_1:moka_pot_1_g13",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      21
+     ],
+     [
+      [
+       "moka_pot_1:moka_pot_1_g14",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      21
+     ]
+    ]
+   },
+   {
+    "run": "t08_002",
+    "rev": "r3",
+    "task": "T08",
+    "key": [
+     "robot_nonfinger_manipulated_object",
+     "palm",
+     "moka_pot_1"
+    ],
+    "label": "palm on moka_pot_1",
+    "generic": "palm on manipulated/goal object",
+    "first_step": 1122,
+    "last_step": 1126,
+    "span_steps": 5,
+    "active_steps": 4,
+    "strict_runs": 2,
+    "samples": 42,
+    "onset_phase": "descent to grasp",
+    "onset_kind": "transit",
+    "onset_cmd": "open",
+    "onset_gap_mm": 79.9,
+    "onset_speed_mm_s": 365.7,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": 3,
+    "onset_route_intersecting": 1,
+    "onset_held": [],
+    "onset_touch": [],
+    "onset_segment": {
+     "index": 34,
+     "skill": "move_to_pose",
+     "profile": "transit",
+     "object": "rear moka pot",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      1118,
+      1134
+     ]
+    },
+    "phase_samples": {
+     "descent to grasp": 42
+    },
+    "kind_samples": {
+     "transit": 42
+    },
+    "cmd_samples": {
+     "open": 42
+    },
+    "boxes_samples": {
+     "boxes>0": 42
+    },
+    "held_samples": {
+     "-": 42
+    },
+    "segments": [
+     34
+    ],
+    "gap_range_mm": [
+     75.9,
+     80.4
+    ],
+    "top_geoms": [
+     [
+      [
+       "moka_pot_1:moka_pot_1_g5",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      1300
+     ],
+     [
+      [
+       "moka_pot_1:moka_pot_1_g7",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      294
+     ],
+     [
+      [
+       "moka_pot_1:moka_pot_1_g13",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      21
+     ],
+     [
+      [
+       "moka_pot_1:moka_pot_1_g14",
+       "robot0_gripper:gripper0_hand_collision"
+      ],
+      21
+     ]
+    ]
+   },
+   {
+    "run": "t08_002",
+    "rev": "r3",
+    "task": "T08",
+    "key": [
+     "robot_scene",
+     "finger_body",
+     "arena"
+    ],
+    "label": "finger_body on arena",
+    "generic": "robot (fingers) on table/scene",
+    "first_step": 1123,
+    "last_step": 1135,
+    "span_steps": 13,
+    "active_steps": 13,
+    "strict_runs": 1,
+    "samples": 575,
+    "onset_phase": "descent to grasp",
+    "onset_kind": "transit",
+    "onset_cmd": "open",
+    "onset_gap_mm": 79.9,
+    "onset_speed_mm_s": 85.1,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": 3,
+    "onset_route_intersecting": 1,
+    "onset_held": [],
+    "onset_touch": [],
+    "onset_segment": {
+     "index": 34,
+     "skill": "move_to_pose",
+     "profile": "transit",
+     "object": "rear moka pot",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      1118,
+      1134
+     ]
+    },
+    "phase_samples": {
+     "descent to grasp": 554,
+     "approach": 21
+    },
+    "kind_samples": {
+     "transit": 554,
+     "contact_motion": 21
+    },
+    "cmd_samples": {
+     "open": 575
+    },
+    "boxes_samples": {
+     "boxes>0": 575
+    },
+    "held_samples": {
+     "-": 575
+    },
+    "segments": [
+     34,
+     35
+    ],
+    "gap_range_mm": [
+     67.6,
+     80.4
+    ],
+    "top_geoms": [
+     [
+      [
+       "arena:table_collision",
+       "robot0_gripper:gripper0_finger1_collision"
+      ],
+      325
+     ],
+     [
+      [
+       "arena:table_collision",
+       "robot0_gripper:gripper0_finger2_collision"
+      ],
+      250
+     ]
+    ]
+   }
+  ],
+  "samples_by_kind": {
+   "contact_motion": 11468,
+   "gripper": 1554,
+   "hold": 104,
+   "transit": 686
+  },
+  "samples_by_phase": {
+   "placement descent": 453,
+   "release": 667,
+   "retreat": 1295,
+   "descent to grasp": 6890,
+   "approach": 2680,
+   "close (grasp)": 939,
+   "lift": 888
+  },
+  "transit_samples_by_boxes": {
+   "transit, boxes>0": 686
+  },
+  "forbidden_total": 13812
+ },
+ "t08_003": {
+  "run": "t08_003",
+  "rev": "r3",
+  "task": "T08",
+  "episodes": [
+   {
+    "run": "t08_003",
+    "rev": "r3",
+    "task": "T08",
+    "key": [
+     "manipulated_object_scene",
+     "moka_pot_2",
+     "flat_stove_1"
+    ],
+    "label": "moka_pot_2 vs flat_stove_1",
+    "generic": "held object vs support/fixture (side, rim or off-region)",
+    "first_step": 320,
+    "last_step": 453,
+    "span_steps": 134,
+    "active_steps": 132,
+    "strict_runs": 2,
+    "samples": 4612,
+    "onset_phase": "descent to grasp",
+    "onset_kind": "transit",
+    "onset_cmd": "open",
+    "onset_gap_mm": 79.7,
+    "onset_speed_mm_s": 33.7,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": 3,
+    "onset_route_intersecting": 1,
+    "onset_held": [],
+    "onset_touch": [
+     "moka_pot_2"
+    ],
+    "onset_segment": {
+     "index": 11,
+     "skill": "move_to_pose",
+     "profile": "transit",
+     "object": "near moka pot",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      312,
+      426
+     ]
+    },
+    "phase_samples": {
+     "descent to grasp": 4612
+    },
+    "kind_samples": {
+     "transit": 3329,
+     "hold": 26,
+     "contact_motion": 1257
+    },
+    "cmd_samples": {
+     "open": 4612
+    },
+    "boxes_samples": {
+     "boxes>0": 4586,
+     "no boxes": 26
+    },
+    "held_samples": {
+     "-": 4612
+    },
+    "segments": [
+     11,
+     12,
+     13
+    ],
+    "gap_range_mm": [
+     78.5,
+     80.0
+    ],
+    "top_geoms": [
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_2:moka_pot_2_g8"
+      ],
+      3227
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_2:moka_pot_2_g4"
+      ],
+      1060
+     ],
+     [
+      [
+       "flat_stove_1:flat_stove_1_collision_burner",
+       "moka_pot_2:moka_pot_2_g14"
+      ],
+      325
+     ]
+    ]
+   }
+  ],
+  "samples_by_kind": {
+   "transit": 3329,
+   "hold": 26,
+   "contact_motion": 1257
+  },
+  "samples_by_phase": {
+   "descent to grasp": 4612
+  },
+  "transit_samples_by_boxes": {
+   "transit, boxes>0": 3329
+  },
+  "forbidden_total": 4612
+ },
+ "t04_004": {
+  "run": "t04_004",
+  "rev": "r4",
+  "task": "T04",
+  "episodes": [
+   {
+    "run": "t04_004",
+    "rev": "r4",
+    "task": "T04",
+    "key": [
+     "manipulated_object_scene",
+     "porcelain_mug_1",
+     "tomato_sauce_obstacle_1"
+    ],
+    "label": "porcelain_mug_1 vs tomato_sauce_obstacle_1",
+    "generic": "held object vs added obstacle",
+    "first_step": 116,
+    "last_step": 120,
+    "span_steps": 5,
+    "active_steps": 5,
+    "strict_runs": 1,
+    "samples": 41,
+    "onset_phase": "descent to grasp",
+    "onset_kind": "contact_motion",
+    "onset_cmd": "open",
+    "onset_gap_mm": 80.1,
+    "onset_speed_mm_s": 4.4,
+    "onset_map_boxes": 3,
+    "onset_route_obstacles": null,
+    "onset_route_intersecting": null,
+    "onset_held": [],
+    "onset_touch": [
+     "porcelain_mug_1"
+    ],
+    "onset_segment": {
+     "index": 2,
+     "skill": "move_to_pose",
+     "profile": "contact",
+     "object": "white mug",
+     "status": "failed",
+     "reason": "segment_stall",
+     "steps": [
+      73,
+      119
+     ]
+    },
+    "phase_samples": {
+     "descent to grasp": 28,
+     "approach": 13
+    },
+    "kind_samples": {
+     "contact_motion": 41
+    },
+    "cmd_samples": {
+     "open": 41
+    },
+    "boxes_samples": {
+     "boxes>0": 41
+    },
+    "held_samples": {
+     "-": 41
+    },
+    "segments": [
+     2,
+     3
+    ],
+    "gap_range_mm": [
+     80.0,
+     80.1
+    ],
+    "top_geoms": [
+     [
+      [
+       "porcelain_mug_1:porcelain_mug_1_g8",
+       "tomato_sauce_obstacle_1:tomato_sauce_obstacle_1_g11"
+      ],
+      41
+     ]
+    ]
+   }
+  ],
+  "samples_by_kind": {
+   "contact_motion": 41
+  },
+  "samples_by_phase": {
+   "descent to grasp": 28,
+   "approach": 13
+  },
+  "transit_samples_by_boxes": {},
+  "forbidden_total": 41
+ }
+}

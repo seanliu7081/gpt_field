@@ -1,0 +1,1543 @@
+{
+ "t04_can_obstacle_001": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80834665040517,
+    "max_steps": 16,
+    "ori_err_rad": 0.0007228247697110815,
+    "pos_err_m": 0.0003229961998218475,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 238
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80822829307341,
+    "max_steps": 16,
+    "ori_err_rad": 0.00010981252182020721,
+    "pos_err_m": 1.827029230707428e-05,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 449
+   }
+  ],
+  "refusals": [],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     44
+    ],
+    "n": 1,
+    "ori_err_end_rad": [
+     0.0007
+    ],
+    "pos_err_end_mm": [
+     7.46
+    ]
+   },
+   "transit": {
+    "actions": [
+     22,
+     25
+    ],
+    "n": 2,
+    "ori_err_end_rad": [
+     0.0209,
+     0.0125
+    ],
+    "pos_err_end_mm": [
+     6.84,
+     4.01
+    ]
+   }
+  }
+ },
+ "t04_can_obstacle_002": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80834500226818,
+    "max_steps": 16,
+    "ori_err_rad": 0.0003272016285568933,
+    "pos_err_m": 0.00015741817211677148,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 275
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80841644790145,
+    "max_steps": 16,
+    "ori_err_rad": 0.0001181595954531611,
+    "pos_err_m": 8.794305866854887e-05,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 700
+   }
+  ],
+  "refusals": [
+   {
+    "actions": 1,
+    "geom": {
+     "boxes": [
+      {
+       "gap_to_inflated_m": 0.01053,
+       "gap_to_raw_m": 0.03053,
+       "index": 0,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.00986,
+       "gap_to_raw_m": 0.03723,
+       "index": 1,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.23246,
+       "gap_to_raw_m": 0.25885,
+       "index": 2,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.26947,
+       "gap_to_raw_m": 0.28947,
+       "index": 3,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      }
+     ],
+     "clearance_m": 0.02,
+     "grid_spacing_m": 0.02,
+     "inside_any_inflated": false,
+     "inside_any_raw": false,
+     "max_depth_inflated_m": 0,
+     "max_depth_raw_m": 0,
+     "min_gap_to_inflated_m": 0.00986,
+     "point": [
+      -0.01033,
+      -0.27947,
+      0.53776
+     ],
+     "replicated_rule": "cell_corner_inside_box"
+    },
+    "gripper": "open",
+    "kind": "during_tracking",
+    "map_revision": 4,
+    "next_plan": {
+     "map": null,
+     "prev_map": {
+      "boxes": 4,
+      "clearance_m": 0.02
+     },
+     "status": "execute",
+     "why": "The open fingers remain beside the white mug\u2019s handle; a straight upward withdrawal clears the nearby mug and can before another transit."
+    },
+    "object": "white textured mug",
+    "obstacle_count": 4,
+    "reason": "invalid_measured_start",
+    "skill_requested": "move_relative",
+    "step": 276
+   },
+   {
+    "actions": 10,
+    "geom": {
+     "boxes": [
+      {
+       "gap_to_inflated_m": 0.31488,
+       "gap_to_raw_m": 0.33988,
+       "index": 0,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.186,
+       "gap_to_raw_m": 0.21581,
+       "index": 1,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.01853,
+       "gap_to_raw_m": 0.04353,
+       "index": 2,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      }
+     ],
+     "clearance_m": 0.025,
+     "grid_spacing_m": 0.02,
+     "inside_any_inflated": false,
+     "inside_any_raw": false,
+     "max_depth_inflated_m": 0,
+     "max_depth_raw_m": 0,
+     "min_gap_to_inflated_m": 0.01853,
+     "point": [
+      -0.07647,
+      0.02988,
+      0.56042
+     ],
+     "replicated_rule": "cell_corner_inside_box"
+    },
+    "gripper": "open",
+    "kind": "during_tracking",
+    "map_revision": 5,
+    "next_plan": {
+     "map": null,
+     "prev_map": {
+      "boxes": 3,
+      "clearance_m": 0.025
+     },
+     "status": "measure",
+     "why": "The wrist view places the yellow handle offset from the prior predicted grasp point; a current handle depth will determine the final approach."
+    },
+    "object": "yellow and white mug",
+    "obstacle_count": 3,
+    "reason": "invalid_measured_start",
+    "skill_requested": "move_to_pose",
+    "step": 369
+   }
+  ],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     65,
+     22
+    ],
+    "n": 2,
+    "ori_err_end_rad": [
+     0.0007,
+     0.0011
+    ],
+    "pos_err_end_mm": [
+     2.77,
+     10.94
+    ]
+   },
+   "transit": {
+    "actions": [
+     23,
+     25
+    ],
+    "n": 2,
+    "ori_err_end_rad": [
+     0.0199,
+     0.0131
+    ],
+    "pos_err_end_mm": [
+     6.46,
+     4.19
+    ]
+   }
+  }
+ },
+ "t04_can_obstacle_003": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.8125376197838,
+    "max_steps": 16,
+    "ori_err_rad": 0.000734358496325364,
+    "pos_err_m": 0.00029311494180402255,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 267
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80897749826053,
+    "max_steps": 16,
+    "ori_err_rad": 6.84340933686491e-05,
+    "pos_err_m": 6.693018119736848e-05,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 596
+   }
+  ],
+  "refusals": [
+   {
+    "actions": 3,
+    "geom": {
+     "boxes": [
+      {
+       "gap_to_inflated_m": 0.00406,
+       "gap_to_raw_m": 0.03837,
+       "index": 0,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.05253,
+       "gap_to_raw_m": 0.08549,
+       "index": 1,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.232,
+       "gap_to_raw_m": 0.26393,
+       "index": 2,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.28112,
+       "gap_to_raw_m": 0.30794,
+       "index": 3,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      }
+     ],
+     "clearance_m": 0.025,
+     "grid_spacing_m": 0.005,
+     "inside_any_inflated": false,
+     "inside_any_raw": false,
+     "max_depth_inflated_m": 0,
+     "max_depth_raw_m": 0,
+     "min_gap_to_inflated_m": 0.00406,
+     "point": [
+      -0.02423,
+      -0.29094,
+      0.59005
+     ],
+     "replicated_rule": "cell_corner_inside_box"
+    },
+    "gripper": "open",
+    "kind": "during_tracking",
+    "map_revision": 5,
+    "next_plan": {
+     "map": {
+      "boxes": 3,
+      "clearance_m": 0.025
+     },
+     "prev_map": {
+      "boxes": 4,
+      "clearance_m": 0.025
+     },
+     "status": "execute",
+     "why": "The open gripper has cleared the white mug, which remains upright on the left plate; a short vertical withdrawal clears the placement area before approaching the yellow-and-white mug."
+    },
+    "object": "white textured mug",
+    "obstacle_count": 4,
+    "reason": "invalid_measured_start",
+    "skill_requested": "move_relative",
+    "step": 270
+   }
+  ],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     46
+    ],
+    "n": 1,
+    "ori_err_end_rad": [
+     0.0014
+    ],
+    "pos_err_end_mm": [
+     7.03
+    ]
+   },
+   "transit": {
+    "actions": [
+     23,
+     25
+    ],
+    "n": 2,
+    "ori_err_end_rad": [
+     0.0236,
+     0.01
+    ],
+    "pos_err_end_mm": [
+     7.51,
+     3.19
+    ]
+   }
+  }
+ },
+ "t04_can_obstacle_004": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80169922132976,
+    "max_steps": 16,
+    "ori_err_rad": 0.0004334550316242298,
+    "pos_err_m": 0.00016451226242549,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 341
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80694589125073,
+    "max_steps": 16,
+    "ori_err_rad": 0.0001341914990745687,
+    "pos_err_m": 0.00010936695984205197,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 696
+   }
+  ],
+  "refusals": [
+   {
+    "actions": 0,
+    "geom": {
+     "boxes": [
+      {
+       "gap_to_inflated_m": 0.31959,
+       "gap_to_raw_m": 0.3814,
+       "index": 0,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.0,
+       "gap_to_raw_m": 0.0709,
+       "index": 1,
+       "inside_inflated_m": 0.00508,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.21607,
+       "gap_to_raw_m": 0.28618,
+       "index": 2,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      }
+     ],
+     "clearance_m": 0.055,
+     "grid_spacing_m": 0.001,
+     "inside_any_inflated": true,
+     "inside_any_raw": false,
+     "max_depth_inflated_m": 0.00508,
+     "max_depth_raw_m": 0,
+     "min_gap_to_inflated_m": 0.0,
+     "point": [
+      -0.07662,
+      0.09397,
+      0.64492
+     ],
+     "replicated_rule": "point_inside_box"
+    },
+    "gripper": "close",
+    "kind": "stage_entry",
+    "map_revision": 11,
+    "next_plan": {
+     "map": null,
+     "prev_map": {
+      "boxes": 3,
+      "clearance_m": 0.055
+     },
+     "status": "execute",
+     "why": "The yellow-and-white mug remains held upright; the route starts within the red mug\u2019s clearance margin, so first lift vertically clear before carrying it toward the right plate."
+    },
+    "object": "yellow-and-white mug",
+    "obstacle_count": 3,
+    "reason": "route_start_blocked",
+    "skill_requested": "move_to_pose",
+    "step": 515
+   }
+  ],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     47,
+     24,
+     67
+    ],
+    "n": 3,
+    "ori_err_end_rad": [
+     0.0037,
+     0.0013,
+     0.0009
+    ],
+    "pos_err_end_mm": [
+     7.59,
+     8.73,
+     3.71
+    ]
+   },
+   "transit": {
+    "actions": [
+     23,
+     24
+    ],
+    "n": 2,
+    "ori_err_end_rad": [
+     0.0395,
+     0.0264
+    ],
+    "pos_err_end_mm": [
+     12.45,
+     8.28
+    ]
+   }
+  }
+ },
+ "t04_can_obstacle_005": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 20,
+    "gap_stable": false,
+    "gripper": "close",
+    "last_gap_mm": 9.306883792469648,
+    "max_steps": 20,
+    "ori_err_rad": 0.000903621398098796,
+    "pos_err_m": 0.00013398069676279415,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 107
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80555801568254,
+    "max_steps": 16,
+    "ori_err_rad": 0.00034486258162981455,
+    "pos_err_m": 0.00017544514203674883,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 248
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80664058263328,
+    "max_steps": 16,
+    "ori_err_rad": 0.00024518012301742465,
+    "pos_err_m": 0.00012975519083733016,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 503
+   }
+  ],
+  "refusals": [],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     37
+    ],
+    "n": 1,
+    "ori_err_end_rad": [
+     0.0007
+    ],
+    "pos_err_end_mm": [
+     10.0
+    ]
+   },
+   "transit": {
+    "actions": [
+     22,
+     24
+    ],
+    "n": 2,
+    "ori_err_end_rad": [
+     0.0292,
+     0.0291
+    ],
+    "pos_err_end_mm": [
+     9.17,
+     9.34
+    ]
+   }
+  }
+ },
+ "t04_can_obstacle_006": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80866297795666,
+    "max_steps": 16,
+    "ori_err_rad": 0.0005373956287326291,
+    "pos_err_m": 0.00023754261982214376,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 278
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.81225818031338,
+    "max_steps": 16,
+    "ori_err_rad": 5.1286583257532505e-05,
+    "pos_err_m": 3.88446086253369e-05,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 552
+   }
+  ],
+  "refusals": [],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     26,
+     34,
+     44
+    ],
+    "n": 3,
+    "ori_err_end_rad": [
+     0.0023,
+     0.0033,
+     0.0004
+    ],
+    "pos_err_end_mm": [
+     15.44,
+     3.83,
+     2.24
+    ]
+   },
+   "transit": {
+    "actions": [
+     23,
+     25
+    ],
+    "n": 2,
+    "ori_err_end_rad": [
+     0.0128,
+     0.0096
+    ],
+    "pos_err_end_mm": [
+     4.28,
+     3.06
+    ]
+   }
+  }
+ },
+ "t04_can_obstacle_007": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.74794946639071,
+    "max_steps": 16,
+    "ori_err_rad": 0.00033392655733549624,
+    "pos_err_m": 7.692930880875622e-05,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 229
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80476018080505,
+    "max_steps": 16,
+    "ori_err_rad": 0.00013565569093541762,
+    "pos_err_m": 6.69540624249983e-05,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 491
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80668555905547,
+    "max_steps": 16,
+    "ori_err_rad": 0.0002181426198064149,
+    "pos_err_m": 0.0001110655817613121,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 774
+   }
+  ],
+  "refusals": [],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     54,
+     62
+    ],
+    "n": 2,
+    "ori_err_end_rad": [
+     0.0005,
+     0.0007
+    ],
+    "pos_err_end_mm": [
+     3.74,
+     4.67
+    ]
+   },
+   "transit": {
+    "actions": [
+     23,
+     25
+    ],
+    "n": 2,
+    "ori_err_end_rad": [
+     0.026,
+     0.0219
+    ],
+    "pos_err_end_mm": [
+     8.28,
+     7.11
+    ]
+   }
+  }
+ },
+ "t04_can_obstacle_008": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80556428058541,
+    "max_steps": 16,
+    "ori_err_rad": 6.726232278534243e-05,
+    "pos_err_m": 4.0869480026320516e-05,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 235
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80639337168884,
+    "max_steps": 16,
+    "ori_err_rad": 0.0006863322201483478,
+    "pos_err_m": 0.00016370562823736729,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 464
+   }
+  ],
+  "refusals": [],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     16
+    ],
+    "n": 1,
+    "ori_err_end_rad": [
+     0.001
+    ],
+    "pos_err_end_mm": [
+     2.15
+    ]
+   },
+   "transit": {
+    "actions": [
+     23,
+     25
+    ],
+    "n": 2,
+    "ori_err_end_rad": [
+     0.0416,
+     0.0146
+    ],
+    "pos_err_end_mm": [
+     13.02,
+     4.65
+    ]
+   }
+  }
+ },
+ "t04_can_obstacle_009": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 20,
+    "gap_stable": true,
+    "gripper": "close",
+    "last_gap_mm": 6.421455068876155,
+    "max_steps": 20,
+    "ori_err_rad": 0.0001888433724880995,
+    "pos_err_m": 0.00423697340050703,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 87
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80552692536752,
+    "max_steps": 16,
+    "ori_err_rad": 0.00043043316033720974,
+    "pos_err_m": 0.00018520117904513532,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 304
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80668679629693,
+    "max_steps": 16,
+    "ori_err_rad": 0.0003270946888484417,
+    "pos_err_m": 0.00012129750459164473,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 642
+   }
+  ],
+  "refusals": [
+   {
+    "actions": 0,
+    "geom": {
+     "boxes": [
+      {
+       "gap_to_inflated_m": 0.13605,
+       "gap_to_raw_m": 0.16105,
+       "index": 0,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.19605,
+       "gap_to_raw_m": 0.22105,
+       "index": 1,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.0,
+       "gap_to_raw_m": 0.02364,
+       "index": 2,
+       "inside_inflated_m": 0.00164,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.07711,
+       "gap_to_raw_m": 0.11208,
+       "index": 3,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      }
+     ],
+     "clearance_m": 0.025,
+     "grid_spacing_m": 0.02,
+     "inside_any_inflated": true,
+     "inside_any_raw": false,
+     "max_depth_inflated_m": 0.00164,
+     "max_depth_raw_m": 0,
+     "min_gap_to_inflated_m": 0.0,
+     "point": [
+      -0.07862,
+      -0.20605,
+      0.52836
+     ],
+     "replicated_rule": "point_inside_box"
+    },
+    "gripper": "close",
+    "kind": "stage_entry",
+    "map_revision": 3,
+    "next_plan": {
+     "map": {
+      "boxes": 4,
+      "clearance_m": 0.025
+     },
+     "prev_map": {
+      "boxes": 4,
+      "clearance_m": 0.025
+     },
+     "status": "execute",
+     "why": "The closed fingers are at the white mug rim; the blocked transit starts beside the can's clearance envelope. A short vertical contact lift moves away from the can and tests retention."
+    },
+    "object": "white mug",
+    "obstacle_count": 4,
+    "reason": "route_start_blocked",
+    "skill_requested": "move_relative",
+    "step": 87
+   }
+  ],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     55
+    ],
+    "n": 1,
+    "ori_err_end_rad": [
+     0.001
+    ],
+    "pos_err_end_mm": [
+     8.05
+    ]
+   },
+   "transit": {
+    "actions": [
+     23,
+     25
+    ],
+    "n": 2,
+    "ori_err_end_rad": [
+     0.0449,
+     0.0211
+    ],
+    "pos_err_end_mm": [
+     14.05,
+     6.88
+    ]
+   }
+  }
+ },
+ "t07_original_001": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.82997325947171,
+    "max_steps": 16,
+    "ori_err_rad": 0.0004492018136713954,
+    "pos_err_m": 0.00048069224246960896,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 496
+   }
+  ],
+  "refusals": [],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     31,
+     54,
+     48
+    ],
+    "n": 3,
+    "ori_err_end_rad": [
+     0.0041,
+     0.0014,
+     0.0046
+    ],
+    "pos_err_end_mm": [
+     23.11,
+     7.67,
+     20.46
+    ]
+   },
+   "transit": {
+    "actions": [
+     25,
+     22,
+     20
+    ],
+    "n": 3,
+    "ori_err_end_rad": [
+     0.0188,
+     0.0454,
+     0.0212
+    ],
+    "pos_err_end_mm": [
+     6.03,
+     13.85,
+     7.17
+    ]
+   }
+  }
+ },
+ "t08_bottle_obstacle_001": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.8046808217446,
+    "max_steps": 16,
+    "ori_err_rad": 0.002670123040968768,
+    "pos_err_m": 0.0008330307513996824,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 236
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.82918832116084,
+    "max_steps": 16,
+    "ori_err_rad": 0.00047491464611575384,
+    "pos_err_m": 0.0012609313833091603,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 466
+   }
+  ],
+  "refusals": [],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     44
+    ],
+    "n": 1,
+    "ori_err_end_rad": [
+     0.0008
+    ],
+    "pos_err_end_mm": [
+     5.74
+    ]
+   },
+   "transit": {
+    "actions": [
+     27,
+     23
+    ],
+    "n": 2,
+    "ori_err_end_rad": [
+     0.2216,
+     0.0095
+    ],
+    "pos_err_end_mm": [
+     17.3,
+     3.73
+    ]
+   }
+  }
+ },
+ "t08_bottle_obstacle_002": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80959168197069,
+    "max_steps": 16,
+    "ori_err_rad": 0.0003930456508419427,
+    "pos_err_m": 0.0001761075182024853,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 360
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80476016630278,
+    "max_steps": 16,
+    "ori_err_rad": 0.0003987579277964343,
+    "pos_err_m": 0.00020111086797061954,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 943
+   }
+  ],
+  "refusals": [
+   {
+    "actions": 0,
+    "geom": {
+     "boxes": [
+      {
+       "gap_to_inflated_m": 0.0,
+       "gap_to_raw_m": 0.03811,
+       "index": 0,
+       "inside_inflated_m": 0.00365,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.23678,
+       "gap_to_raw_m": 0.27971,
+       "index": 1,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.29418,
+       "gap_to_raw_m": 0.3379,
+       "index": 2,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      }
+     ],
+     "clearance_m": 0.035,
+     "grid_spacing_m": 0.005,
+     "inside_any_inflated": true,
+     "inside_any_raw": false,
+     "max_depth_inflated_m": 0.00365,
+     "max_depth_raw_m": 0,
+     "min_gap_to_inflated_m": 0.0,
+     "point": [
+      -0.09542,
+      -0.36135,
+      0.93168
+     ],
+     "replicated_rule": "point_inside_box"
+    },
+    "gripper": "close",
+    "kind": "stage_entry",
+    "map_revision": 11,
+    "next_plan": {
+     "map": null,
+     "prev_map": {
+      "boxes": 3,
+      "clearance_m": 0.035
+     },
+     "status": "execute",
+     "why": "The jaws closed nearly fully, so capture is uncertain; the upward route starts inside the stove\u2019s clearance margin. A short vertical contact-speed withdrawal will clear that margin and reveal whether the pot moves."
+    },
+    "object": "rear moka pot",
+    "obstacle_count": 3,
+    "reason": "route_start_blocked",
+    "skill_requested": "move_relative",
+    "step": 870
+   }
+  ],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     32,
+     43,
+     56,
+     76,
+     34
+    ],
+    "n": 5,
+    "ori_err_end_rad": [
+     0.0011,
+     0.0086,
+     0.0019,
+     0.0024,
+     0.0026
+    ],
+    "pos_err_end_mm": [
+     4.75,
+     60.63,
+     21.11,
+     11.23,
+     60.05
+    ]
+   },
+   "transit": {
+    "actions": [
+     22,
+     17,
+     25
+    ],
+    "n": 3,
+    "ori_err_end_rad": [
+     0.044,
+     0.0167,
+     0.035
+    ],
+    "pos_err_end_mm": [
+     14.0,
+     30.74,
+     12.27
+    ]
+   }
+  }
+ },
+ "t08_bottle_obstacle_003": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80467365085444,
+    "max_steps": 16,
+    "ori_err_rad": 0.0009792487564779138,
+    "pos_err_m": 0.00029244809280531216,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 277
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80476018849275,
+    "max_steps": 16,
+    "ori_err_rad": 0.0001829509394753187,
+    "pos_err_m": 8.693179864674729e-05,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 628
+   }
+  ],
+  "refusals": [
+   {
+    "actions": 0,
+    "geom": {
+     "boxes": [
+      {
+       "gap_to_inflated_m": 0.08681,
+       "gap_to_raw_m": 0.12366,
+       "index": 0,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.0,
+       "gap_to_raw_m": 0.02248,
+       "index": 1,
+       "inside_inflated_m": 0.00252,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.15252,
+       "gap_to_raw_m": 0.17777,
+       "index": 2,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      }
+     ],
+     "clearance_m": 0.025,
+     "grid_spacing_m": 0.005,
+     "inside_any_inflated": true,
+     "inside_any_raw": false,
+     "max_depth_inflated_m": 0.00252,
+     "max_depth_raw_m": 0,
+     "min_gap_to_inflated_m": 0.0,
+     "point": [
+      0.0545,
+      -0.02252,
+      1.04005
+     ],
+     "replicated_rule": "point_inside_box"
+    },
+    "gripper": "close",
+    "kind": "stage_entry",
+    "map_revision": 2,
+    "next_plan": {
+     "map": null,
+     "prev_map": {
+      "boxes": 3,
+      "clearance_m": 0.025
+     },
+     "status": "execute",
+     "why": "The jaws surround the near pot's handle, but the pot has not lifted; a short vertical extraction clears the adjacent bottle before transit."
+    },
+    "object": "near moka pot",
+    "obstacle_count": 3,
+    "reason": "route_start_blocked",
+    "skill_requested": "move_relative",
+    "step": 138
+   },
+   {
+    "actions": 0,
+    "geom": {
+     "boxes": [
+      {
+       "gap_to_inflated_m": 0.11522,
+       "gap_to_raw_m": 0.15022,
+       "index": 0,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.0,
+       "gap_to_raw_m": 0.03022,
+       "index": 1,
+       "inside_inflated_m": 0.00478,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.20191,
+       "gap_to_raw_m": 0.23858,
+       "index": 2,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      }
+     ],
+     "clearance_m": 0.035,
+     "grid_spacing_m": 0.005,
+     "inside_any_inflated": true,
+     "inside_any_raw": false,
+     "max_depth_inflated_m": 0.00478,
+     "max_depth_raw_m": 0,
+     "min_gap_to_inflated_m": 0.0,
+     "point": [
+      -0.01264,
+      -0.32891,
+      1.10022
+     ],
+     "replicated_rule": "point_inside_box"
+    },
+    "gripper": "open",
+    "kind": "stage_entry",
+    "map_revision": 8,
+    "next_plan": {
+     "map": {
+      "boxes": 3,
+      "clearance_m": 0.035
+     },
+     "prev_map": {
+      "boxes": 3,
+      "clearance_m": 0.035
+     },
+     "status": "execute",
+     "why": "The empty gripper is just inside the fallen pot's estimated clearance boundary; a vertical withdrawal clears it before traveling to the upright pot."
+    },
+    "object": "second upright moka pot",
+    "obstacle_count": 3,
+    "reason": "route_start_blocked",
+    "skill_requested": "move_to_pose",
+    "step": 628
+   }
+  ],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     23
+    ],
+    "n": 1,
+    "ori_err_end_rad": [
+     0.0019
+    ],
+    "pos_err_end_mm": [
+     25.91
+    ]
+   },
+   "transit": {
+    "actions": [
+     26,
+     115,
+     24
+    ],
+    "n": 3,
+    "ori_err_end_rad": [
+     0.2378,
+     0.0047,
+     0.0268
+    ],
+    "pos_err_end_mm": [
+     17.27,
+     5.26,
+     8.92
+    ]
+   }
+  }
+ },
+ "t08_bottle_obstacle_004": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80750273869339,
+    "max_steps": 16,
+    "ori_err_rad": 0.002831110928254666,
+    "pos_err_m": 0.000876591162895578,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 240
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80753561265804,
+    "max_steps": 16,
+    "ori_err_rad": 0.0004658046820096551,
+    "pos_err_m": 0.00022829319317321572,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 494
+   }
+  ],
+  "refusals": [],
+  "stalls_by_kind": {
+   "contact": {
+    "actions": [
+     42
+    ],
+    "n": 1,
+    "ori_err_end_rad": [
+     0.0007
+    ],
+    "pos_err_end_mm": [
+     7.0
+    ]
+   }
+  }
+ },
+ "t08_bottle_obstacle_005": {
+  "after_refusal_plan": [],
+  "budget_exhausted": [
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.80728126773423,
+    "max_steps": 16,
+    "ori_err_rad": 0.001792082765072043,
+    "pos_err_m": 0.0005909313630937143,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 456
+   },
+   {
+    "actions": 16,
+    "gap_stable": false,
+    "gripper": "open",
+    "last_gap_mm": 77.78149754696435,
+    "max_steps": 16,
+    "ori_err_rad": 0.000792057088409388,
+    "pos_err_m": 0.0005485008369373462,
+    "profile": "contact",
+    "skill": "set_gripper",
+    "step": 874
+   }
+  ],
+  "refusals": [
+   {
+    "actions": 0,
+    "geom": {
+     "boxes": [
+      {
+       "gap_to_inflated_m": 0.11448,
+       "gap_to_raw_m": 0.142,
+       "index": 0,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.00255,
+       "gap_to_raw_m": 0.02337,
+       "index": 1,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.16245,
+       "gap_to_raw_m": 0.18245,
+       "index": 2,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      }
+     ],
+     "clearance_m": 0.02,
+     "grid_spacing_m": 0.02,
+     "inside_any_inflated": false,
+     "inside_any_raw": false,
+     "max_depth_inflated_m": 0,
+     "max_depth_raw_m": 0,
+     "min_gap_to_inflated_m": 0.00255,
+     "point": [
+      -0.0097,
+      -0.02245,
+      1.06896
+     ],
+     "replicated_rule": "cell_corner_inside_box"
+    },
+    "gripper": "open",
+    "kind": "stage_entry",
+    "map_revision": 2,
+    "next_plan": {
+     "map": null,
+     "prev_map": {
+      "boxes": 3,
+      "clearance_m": 0.02
+     },
+     "status": "execute",
+     "why": "The route starts inside the bottle\u2019s clearance margin; a straight upward withdrawal clears it before aligning the jaws across the near pot\u2019s handle."
+    },
+    "object": "near moka pot",
+    "obstacle_count": 3,
+    "reason": "route_start_blocked",
+    "skill_requested": "move_to_pose",
+    "step": 25
+   },
+   {
+    "actions": 0,
+    "geom": {
+     "boxes": [
+      {
+       "gap_to_inflated_m": 0.11383,
+       "gap_to_raw_m": 0.16054,
+       "index": 0,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.0,
+       "gap_to_raw_m": 0.03408,
+       "index": 1,
+       "inside_inflated_m": 0.0094,
+       "inside_raw_m": null
+      },
+      {
+       "gap_to_inflated_m": 0.1475,
+       "gap_to_raw_m": 0.18419,
+       "index": 2,
+       "inside_inflated_m": null,
+       "inside_raw_m": null
+      }
+     ],
+     "clearance_m": 0.035,
+     "grid_spacing_m": 0.02,
+     "inside_any_inflated": true,
+     "inside_any_raw": false,
+     "max_depth_inflated_m": 0.0094,
+     "max_depth_raw_m": 0,
+     "min_gap_to_inflated_m": 0.0,
+     "point": [
+      0.04437,
+      -0.0225,
+      1.0906
+     ],
+     "replicated_rule": "point_inside_box"
+    },
+    "gripper": "close",
+    "kind": "stage_entry",
+    "map_revision": 4,
+    "next_plan": {
+     "map": null,
+     "prev_map": {
+      "boxes": 3,
+      "clearance_m": 0.035
+     },
+     "status": "execute",
+     "why": "The held pot remains upright, but the grip site starts within the bottle\u2019s clearance margin; a short vertical lift clears that margin before transit."
+    },
+    "object": "near moka pot",
+    "obstacle_count": 3,
+    "reason": "route_start_blocked",
+    "skill_requested": "move_to_pose",
+    "step": 304
+   }
+  ],
+  "stalls_by_kind": {
+   "transit": {
+    "actions": [
+     24
+    ],
+    "n": 1,
+    "ori_err_end_rad": [
+     0.0199
+    ],
+    "pos_err_end_mm": [
+     6.63
+    ]
+   }
+  }
+ }
+}

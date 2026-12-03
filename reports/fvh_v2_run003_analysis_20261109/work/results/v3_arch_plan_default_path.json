@@ -1,0 +1,110 @@
+{
+ "case_kinds_in_H1": {
+  "action_issued": 339,
+  "done_at_entry": 7,
+  "validated_only": 29,
+  "validation_error": 5
+ },
+ "comparisons": {
+  "H1_standalone_vs_live": {
+   "constants_identical": true,
+   "different_cases": 0,
+   "diffs": [],
+   "identical_cases": 380
+  },
+  "H1_standalone_vs_r1": {
+   "constants_identical": true,
+   "different_cases": 0,
+   "diffs": [],
+   "identical_cases": 380
+  },
+  "H1_standalone_vs_r4": {
+   "constants_identical": true,
+   "different_cases": 0,
+   "diffs": [],
+   "identical_cases": 380
+  }
+ },
+ "constants_H1": {
+  "ARRIVAL_STABLE_SAMPLES": 2,
+  "DETOUR_MARGIN_M": 0.1,
+  "GAP_RISE_SAMPLES": 3,
+  "GAP_RISE_YIELD_MM": 6.0,
+  "GAP_STABLE_RANGE_MM": 0.6,
+  "GAP_STABLE_SAMPLES": 5,
+  "GRID_SPACING_M": 0.02,
+  "MAX_EXECUTION_STEPS": 240,
+  "MAX_PATH_PREFIXES": 20,
+  "MAX_SEGMENTS": 6,
+  "MAX_SEGMENT_STEPS": 120,
+  "MIN_GRIPPER_STEPS": {
+   "close": 12,
+   "open": 8
+  },
+  "PROFILES": {
+   "contact": {
+    "action_translation_m": 0.005,
+    "position_tolerance_m": 0.002,
+    "rotation_tolerance_rad": 0.04,
+    "target_rotation_rad": 0.5,
+    "target_translation_m": 0.08
+   },
+   "transit": {
+    "action_translation_m": 0.1,
+    "position_tolerance_m": 0.004,
+    "rotation_tolerance_rad": 0.06,
+    "target_rotation_rad": 1.2,
+    "target_translation_m": 0.5
+   }
+  },
+  "STALL_MIN_STEPS": 16,
+  "STALL_PROGRESS_M": 0.0008,
+  "STALL_WINDOW_STEPS": 12
+ },
+ "edge_cases": {
+  "H1_standalone": {
+   "edge:bool": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:contact_none": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:ok_1": "accepted",
+   "edge:ok_120": "accepted",
+   "edge:over_cap": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:uncapped_none": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:zero": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120"
+  },
+  "live": {
+   "edge:bool": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:contact_none": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:ok_1": "accepted",
+   "edge:ok_120": "accepted",
+   "edge:over_cap": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:uncapped_none": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:zero": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120"
+  },
+  "r1": {
+   "edge:bool": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:contact_none": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:ok_1": "accepted",
+   "edge:ok_120": "accepted",
+   "edge:over_cap": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:uncapped_none": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:zero": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120"
+  },
+  "r4": {
+   "edge:bool": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:contact_none": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:ok_1": "accepted",
+   "edge:ok_120": "accepted",
+   "edge:over_cap": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:uncapped_none": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120",
+   "edge:zero": "ValueError: execution.segments[0].max_steps: must be an integer from 1 through 120"
+  }
+ },
+ "n_cases": 380,
+ "n_with_state": 346,
+ "package_files": {
+  "H1_standalone": "/workspace/agent_speedup_v2_obstacle_harness_100mm/src/gpt_field/__init__.py",
+  "live": "/workspace/gpt_field/src/gpt_field/__init__.py",
+  "r1": "/workspace/gpt_field/runs/foundation_vision_harness_V3_t04_can_obstacle_001/source_at_launch/src/gpt_field/__init__.py",
+  "r4": "/workspace/gpt_field/runs/foundation_vision_harness_V3_t04_can_obstacle_004/source_at_launch/src/gpt_field/__init__.py"
+ }
+}

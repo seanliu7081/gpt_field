@@ -1,0 +1,83 @@
+# V3 outcome audit: fifteen runs, the comparison claims, and the H1 reference
+
+Auditor `v3_outcomes_audit`, 2026-11-11. Read-only on `/workspace/gpt_field`; no simulator, model call or GPU was used. Every number below comes from the scripts listed in section 10. Codex's `analysis.json` files were never opened, and its write-ups were read only to list the claims audited in section 6.
+
+**Names.** `t04_001` means `/workspace/gpt_field/runs/foundation_vision_harness_V3_t04_can_obstacle_001`; `t08_…` is the bottle-obstacle scene and `t07_001` the original scene. r1 to r4 are the four frozen source revisions. I confirmed the grouping by hashing the 370 frozen files in every run folder: there are exactly four distinct trees (r1 = t04_001/006/008, t08_001/004, t07_001; r2 = t04_002/009, t08_005; r3 = t04_003/005/007, t08_002/003; r4 = t04_004). r3 and r4 keep r2's prompt, so only "r1 against the rest" isolates the obstacle-map instructions, and only "r2 against r3" isolates the router grid.
+
+**Terms.** *Raw* is LIBERO's own success predicate. *Strict* is the harness's physical check (not held, at rest, supported only by the target, orientation kept). *Combined* is the runner's pass rule, quoted in section 2. *Predicted* always means something a harness or model estimated; *recorded* means the evaluator measured it in the simulator.
+
+## 1. What the evidence supports
+
+1. **Seven of fifteen runs pass the runner's own rule; nine end with raw success.** Thirteen runs ended with a finish claim, two were stopped by the user, none ended blocked. Four of the thirteen finish claims were made while raw success was false, all on T04.
+2. **No revision changed the success rate in a way these runs can show.** T04 raw success is 2/3 (r1), 1/2 (r2), 1/3 (r3), 1/1 (r4). The "r1 pass, r2 fail" contrast in Codex's matched pair flips inside each revision: r1 failed in t04_006 and r2 passed in t04_002.
+3. **r2 is slower than r1 by more than the run-to-run spread; r2, r3 and r4 cannot be told apart.** T04 mean online time is 281 s for r1 (n=3) and 386 s for r2 (n=2), with ranges that do not overlap. T08 is 250 s for r1 (n=2) and 450 s for r2 (n=1).
+4. **The slowdown has two recorded sources, each present in all nine r2 to r4 runs and absent from all six r1 runs.** Lifts and withdrawals were executed in the slow contact profile (116 to 424 actions per run, against none in r1), and each call carried about 50 percent more visible output (the obstacle map) plus more reasoning tokens. Service speed is not the cause in the matched pairs: it accounts for +6 s and -2 s of the +66 s and +150 s of extra model time.
+5. **T04 fails on placement accuracy, and the largest error is shared by every revision.** Across 18 placements the mug ends on average 21 mm towards the robot from the true plate centre. The plate position the measure tool returns at the model's pixel is off by 30 mm on average in the same direction (16 measurements, every one flagged uncertain and single-view). LIBERO's limit is 30 mm, so about half of the runs fall on the wrong side of it whatever the revision.
+6. **Codex's numbers are accurate.** I re-derived 42 groups of quantitative statements from its two comparison documents and three batch reports and found no wrong number. The corrections in section 6 concern what the numbers are taken to mean, and replicate runs that the write-ups leave out.
+7. **Against H1, the only like-for-like clock is "reset to first raw success".** On it H1 took 304.7 s and the two r1 runs that reached raw success took 229.9 s and 257.5 s; the third r1 run never reached it. That is suggestive of a 15 to 25 percent advantage when V3 r1 succeeds, on one H1 run and with a third of the r1 runs failing. It is not an established speed-up.
+8. **A single pair of runs cannot detect a 20 percent time difference.** The within-revision spread of online time is about 16 percent, so roughly 11 pairs are needed (7 to 23 depending on which spread is used). One pair resolves differences of about 65 percent or more.
+9. **Half of the model calls after the first are forced by interruptions rather than chosen by the model.** Of 200 handoffs, 98 were unplanned. The causes are the same in every revision: releases cut off by a 16-step budget (30 of 32), stalls at the end of loaded sideways carries (two in every T04 run), and descents that stop on the support.
+
+## 2. How the runner scores a run
+
+The rule is the same in all fifteen runs (`runner.py` is byte-identical across the four trees). From `<run>/source_at_launch/src/gpt_field/foundation_vision_harness_V3/runner.py:319-324`:
+
+```
+strict_terminal = isinstance(truth_at_terminal, dict) and truth_at_terminal.get("strict_conjunction") is True
+strict_hold = isinstance(truth_after_hold, dict) and truth_after_hold.get("strict_conjunction") is True
+raw_hold = isinstance(truth_after_hold, dict) and truth_after_hold.get("check_success") is True
+# A visible finish claim is not an evaluator pass. Require the independent
+# conjunction at the claimed finish AND after the unchanged-gripper hold.
+strict_success = status == "finish" and raw_at_terminal and strict_terminal and raw_hold and strict_hold
+```
+
+So a run passes only if the policy claimed finish, raw and strict both hold at the finish instant, and both still hold after ten more steps with the gripper command unchanged (`runner.py:260-278`). Raw success never ends control (`runner.py:162-195`). The online clock starts after reset and stops at the terminal event; model waits, tool waits, simulator steps and logging are all inside it and video is rendered off the control thread (`runner.py:156, 250-253, 325`; `result.json` pointer `/video_time_subtracted` is false).
+
+I recomputed the five flags from `trial/terminal_evaluator_status.json` (`/libero_success`), `trial/truth_terminal.json` and `trial/truth_after_same_gripper_hold.json` (`/strict_conjunction`, `/check_success`) and they match `result.json` in all fifteen runs. Twelve cross-checks between stored summaries and my own recomputation from `trial/trace.jsonl`, the harness `events.jsonl` and the request files passed for every run (actions, end time, first raw success, flags, model seconds, token sums, call counts, contact totals, gripper closures, action attribution).
+
+## 3. Outcome tables
+
+### 3.1 Outcome, time and model calls
+
+Grouped by task, then revision. "First raw" is the online time and action count at which the evaluator first recorded raw success. Calls are split execute / measure / finish / other.
+
+@@TABLE_A@@
+
+Reading the flags:
+
+- **t04_001 and t08_001 (r1)** have raw success but fail the combined rule, because the object released last was still moving in the ten steps before the finish claim (2.46 mm and 10.90 mm of travel in that window; the rest tolerance is 1 mm, `agent_speedup_v2_truth.py:55`). Both pass after the hold. In t08_001 the pot was disturbed during the retreat itself: 53 pot-on-burner samples were recorded at steps 468 to 469.
+- **t04_009, t04_005, t04_007** are "raw false, strict true": both mugs released, at rest and supported by their plates, with one or both more than 30 mm off-centre.
+- **t04_006 (r1)** is raw false and strict false at both instants. The yellow mug sits 54.29 mm off-centre, tilted 23 degrees and partly supported by the table.
+- **t08_002 and t08_003 (r3)** were stopped by the user with no pot correctly placed (one pot lying on its side on the stove in each; the other still on the table in 002 and in the gripper in 003).
+
+Figure: `/tmp/claude-0/-workspace/ba83318d-1178-4524-a098-31607ddcba01/scratchpad/v2_run003/figures/v3_outcomes_audit_time_outcome.png`.
+
+### 3.2 Goal atoms
+
+The xy distance is the evaluator's recorded value (`trial/truth_terminal.json` pointer `/atoms/i/libero/xy_dist_mm` for T04; for T08 the distance of the pot origin from the cook-region centre, computed from `/atoms/i/libero/d_site`). T08's third atom, `turnon flat_stove_1`, is true from reset in every run and is omitted. As an independent check I solved for one fixed centre per plate from the 36 T04 distances and origins: the result agrees with the plate positions decoded from the frozen initial state to within 1 mm, with residuals of 0.7 mm and 1.7 mm RMS (the plates shift a few millimetres when loaded).
+
+@@TABLE_ATOMS@@
+
+### 3.3 Execution: profiles, interruptions, obstacle boxes, measurements, contacts
+
+Gripper closures are open-to-close edges of the commanded gripper value in `trial/trace.jsonl` (`/action/6`); they equal `result.json` `/agent_stats/grasp_attempts` in every run. "Hold" actions are the stationary actions issued while a measure call or a refusal is handled. Boxes are the model-written obstacle boxes in force when each transit was routed (`events.jsonl`, `segment_result` and `candidate_failed`, pointer `/outcome/evidence/segments/0/routing/obstacle_count`).
+
+@@TABLE_B@@
+
+Three things stand out. All three r1 T04 runs routed every transit with zero boxes, so the obstacle router did nothing in them. In r2 to r4 every transit carried three or four boxes. And the measure tool was used sparingly everywhere: 44 calls and 118 results in total, of which all 82 point results and 23 of 24 surface results came back with status "uncertain".
+
+### 3.4 Forbidden-contact samples by pair
+
+Counts are physics-substep samples from `trial/terminal_evaluator_status.json` (`/collision/counts`, `/collision/pairs_by_class`), which is written before the hold. Episodes are my own grouping: consecutive actions that add forbidden samples, merged when separated by five or fewer quiet actions.
+
+@@TABLE_CONTACT@@
+
+The pair matters more than the total. The classifier files a carried object touching non-robot geometry under the forbidden class `manipulated_object_scene` whenever the contact normal is more than 35 degrees from vertical (`agent_speedup_v2_contacts.py:66-69, 227-239`). So the mug-on-plate samples (t04_006, t04_009) and all pot-on-burner samples in T08 are the carried object meeting its own goal support at an angle during the final descent or the release. Only the mug-on-can samples are obstacle strikes, and they occurred in four T04 runs: t04_008 (r1, 4 samples), t04_003 (r3, 13), t04_005 (r3, 1,023) and t04_004 (r4, 41). No bottle contact was recorded in any T08 run. The three strikes in r3 and r4 happened with three boxes in force or in the contact profile, during the grasp closure and the first lift; the router checks the path of the grip point only (`agent_speedup_v2_user_check_routing.py:1-5`), so the map could not have prevented them.
+
+### 3.5 Tokens, service speed and per-action cost
+
+Tokens are summed from each response's `/usage` block and equal `result.json` `/client_stats/budget_snapshot` in every run. Visible tokens are output minus reasoning tokens. "Visible tok/s" divides them by the time between the first and last visible stream event; "output tok/s" divides all output tokens by the time from first stream event to completion. The prediction column is explained in section 5. "Other" is online time minus model, vision tools, simulator and guard, per action.
+
+@@TABLE_C@@
+
+The simulator step cost 0.10 to 0.14 s per action depending on scene and session, the robot guard 0.020 to 0.025 s, and everything else about 0.01 s. Model waiting is 62.5 to 80.9 percent of online time.

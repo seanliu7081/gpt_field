@@ -1,0 +1,173 @@
+{
+ "reason": "local_observation_needed",
+ "evidence": {
+  "scope": "actual_next_OSC_command",
+  "reason": "local_observation_needed",
+  "continuous_collision_certified": false,
+  "unknown_space_is_free": false,
+  "scene_identity_counts": {
+   "external": 43585,
+   "self": 21,
+   "unresolved": 2120,
+   "disputed": 18559
+  },
+  "disputed_measurements": 18559,
+  "disputed_measurements_are_occupancy": false,
+  "rejected_options": [
+   {
+    "option": "translation_first",
+    "reason": "external_or_robot_constraint",
+    "detail": {
+     "safe": false,
+     "reason": "observed_collision_risk",
+     "conflicts": {
+      "link5_collision|cell:-9,2,41": 0.0058837049137203876,
+      "link5_collision|cell:-9,2,40": 0.0009101808774029316,
+      "link5_collision|cell:-10,3,41": 0.0018628757960580805,
+      "link5_collision|cell:-9,3,41": 0.005293283038804719
+     },
+     "examples": [
+      {
+       "part": "link5_collision",
+       "kind": "arm",
+       "point_object_id": "",
+       "point_world_m": [
+        -0.17377348407073537,
+        0.041007302654036626,
+        0.8232649643956316
+       ],
+       "overlap_m": 0.0058837049137203876,
+       "motion_band_m": 0.007177607653470675,
+       "sigma_m": 0.03174505221343471,
+       "reason": "observed_surface_intersection"
+      }
+     ],
+     "continuous_collision_certified": false
+    }
+   },
+   {
+    "option": "local_tangent",
+    "reason": "unresolved_swept_region",
+    "detail": {
+     "nearby": 689,
+     "entered": [
+      {
+       "part": "link6_collision",
+       "reason": "unlabelled_robot_projection",
+       "owner": "",
+       "point_world_m": [
+        -0.11283339603119104,
+        -0.013655158318223807,
+        0.8380563191631402
+       ],
+       "surface_residual_before_m": 0.00694515955153132,
+       "surface_residual_after_m": 0.006782034802737313
+      },
+      {
+       "part": "link6_collision",
+       "reason": "unlabelled_robot_projection",
+       "owner": "",
+       "point_world_m": [
+        -0.11153099568780886,
+        -0.011449768342075313,
+        0.8382770827641882
+       ],
+       "surface_residual_before_m": 0.006574378469728595,
+       "surface_residual_after_m": 0.00641109759957513
+      },
+      {
+       "part": "link6_collision",
+       "reason": "unlabelled_robot_projection",
+       "owner": "",
+       "point_world_m": [
+        -0.11149373602105747,
+        -0.006002602897925058,
+        0.837259466470592
+       ],
+       "surface_residual_before_m": 0.0075928819763475056,
+       "surface_residual_after_m": 0.007429127977500061
+      }
+     ],
+     "existing": 7
+    }
+   },
+   {
+    "option": "local_tangent",
+    "reason": "external_or_robot_constraint",
+    "detail": {
+     "safe": false,
+     "reason": "observed_collision_risk",
+     "conflicts": {
+      "link5_collision|cell:-9,2,41": 0.005839450968016982,
+      "link5_collision|cell:-9,2,40": 0.0008682830835902572,
+      "link5_collision|cell:-10,3,41": 0.001833828701881264,
+      "link5_collision|cell:-9,3,41": 0.005263637680992611
+     },
+     "examples": [
+      {
+       "part": "link5_collision",
+       "kind": "arm",
+       "point_object_id": "",
+       "point_world_m": [
+        -0.17377348407073537,
+        0.041007302654036626,
+        0.8232649643956316
+       ],
+       "overlap_m": 0.005839450968016982,
+       "motion_band_m": 0.007177495557773093,
+       "sigma_m": 0.03174505221343471,
+       "reason": "observed_surface_intersection"
+      }
+     ],
+     "continuous_collision_certified": false
+    }
+   }
+  ],
+  "filter_wall_s": 0.46087018912658095,
+  "filter_status": "reobserve"
+ },
+ "segment": {
+  "object": null,
+  "anchor": "white_handle",
+  "contact_mode": "free",
+  "keep_upright": false,
+  "checkpoint": "observe",
+  "grounding": null,
+  "candidates": [
+   {
+    "skill": "move_to_pose",
+    "xyz_m": [
+     -0.1,
+     -0.11,
+     0.65
+    ],
+    "quaternion_wxyz": [
+     0.0,
+     0.923880814493685,
+     0.3826803373711341,
+     0.0
+    ],
+    "profile": "transit",
+    "gripper": "keep",
+    "max_steps": 120
+   }
+  ],
+  "id": "segment_01",
+  "checkpoint_object": null,
+  "contact_parts": []
+ },
+ "remaining_segments": [],
+ "payload": {
+  "held": null,
+  "feedback": {
+   "state": "free"
+  }
+ },
+ "blocker_fingerprints": [
+  "9634635a6ec10473b1352f0be2b14b1032e1f0f38b3e4bff8dfac4d20f78c245",
+  "979a5a3394ac8b7910e9188ea5a21383d4fca505274b3d6ea2f669106f5754eb"
+ ],
+ "interaction": {
+  "state": "free"
+ }
+}

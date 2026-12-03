@@ -1,0 +1,113 @@
+{
+  "attempted_model_calls": 189,
+  "call_comparison": "strictly_greater_than",
+  "cap_trigger": {
+    "attempted_model_calls": 189,
+    "call_comparison": "strictly_greater_than",
+    "control_elapsed_s": 2000.0349505571648,
+    "launch_elapsed_s": 2025.8257979871705,
+    "max_calls": 200,
+    "max_control_seconds": 2000.0,
+    "max_wall_seconds": 3000.0,
+    "reason": "control_seconds_exceeded",
+    "reasons": [
+      "control_seconds_exceeded"
+    ],
+    "requested_at_unix_s": 1795438004.0126483,
+    "runner_pid": 571367,
+    "runner_starttime": 310972635,
+    "source": "external_cap_watchdog",
+    "time_comparison": "greater_than_or_equal"
+  },
+  "control_clock": "from the trace reset event (runner control_started) minus run_state video_render_s",
+  "control_elapsed_s": 2001.711873719003,
+  "launch_anchor": {
+    "launched_at_unix_s": 1795435978.1834025,
+    "launched_monotonic": 3109726.395522007,
+    "source": "process.json"
+  },
+  "launch_elapsed_s": 2027.502720959019,
+  "max_calls": 200,
+  "max_control_seconds": 2000.0,
+  "max_wall_seconds": 3000.0,
+  "model_request_in_flight": true,
+  "poll_seconds": 0.05,
+  "runner": {
+    "pgid": 571367,
+    "pid": 571367,
+    "session_id": 571264,
+    "starttime": 310972635,
+    "state": "R"
+  },
+  "signals": [
+    {
+      "at_unix_s": 1795438004.0139062,
+      "sent": true,
+      "signal": "SIGINT",
+      "target": 571367,
+      "target_kind": "runner_pid",
+      "verified_starttime": 310972635
+    }
+  ],
+  "status": "result_complete",
+  "terminal_observed": {
+    "event": "user_stop",
+    "online_wall_s": null,
+    "step": 439
+  },
+  "time_comparison": "greater_than_or_equal",
+  "tracked_descendants": [
+    {
+      "pgid": 571367,
+      "pid": 571369,
+      "session_id": 571264,
+      "starttime": 310972636,
+      "state": "S"
+    },
+    {
+      "pgid": 571379,
+      "pid": 571379,
+      "session_id": 571379,
+      "starttime": 310972668,
+      "state": "R"
+    },
+    {
+      "pgid": 571367,
+      "pid": 571723,
+      "session_id": 571264,
+      "starttime": 310973345,
+      "state": "R"
+    },
+    {
+      "pgid": 571728,
+      "pid": 571728,
+      "session_id": 571728,
+      "starttime": 310973369,
+      "state": "S"
+    },
+    {
+      "pgid": 571728,
+      "pid": 571737,
+      "session_id": 571728,
+      "starttime": 310973372,
+      "state": "S"
+    },
+    {
+      "pgid": 608705,
+      "pid": 608705,
+      "session_id": 608705,
+      "starttime": 311110411,
+      "state": "Z"
+    },
+    {
+      "pgid": 608705,
+      "pid": 608714,
+      "session_id": 608705,
+      "starttime": 311110414,
+      "state": "S"
+    }
+  ],
+  "updated_at_unix_s": 1795438005.6894958,
+  "version": "astranomy-external-caps-v2-control-time",
+  "watchdog_elapsed_s": 2028.6180058410391
+}

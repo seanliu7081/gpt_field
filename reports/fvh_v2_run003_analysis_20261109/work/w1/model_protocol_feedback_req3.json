@@ -1,0 +1,20 @@
+{
+ "reason": "protocol_repair_required",
+ "error": "candidate queue: only held/released checkpoints have an object reference",
+ "repair": {
+  "reason": "candidate queue: only held/released checkpoints have an object reference",
+  "source": "rejected_model_proposal",
+  "draft_json": "{\"status\": \"plan\", \"why\": \"The handle depth estimate conflicted across views, and no motion executed. Move the open gripper above the white mug’s handle to obtain a clearer wrist view before choosing a new contact point.\", \"targets\": [{\"id\": \"white_handle\", \"query\": \"solid curved handle on right side of white mug\", \"role\": \"region\", \"parent_id\": \"white_mug\", \"region_pixels\": {\"external\": [157, 253, 190, 304], \"wrist\": [344, 322, 406, 365]}}], \"segments\": [{\"object\": null, \"anchor\": \"white_handle\", \"contact_mode\": \"free\", \"keep_upright\": false, \"checkpoint\": {\"state\": \"observe\", \"object\": \"white_mug\"}, \"grounding\": null, \"candidates\": [{\"skill\": \"move_to_pose\", \"xyz_m\": [-0.1, -0.11, 0.65], \"quaternion_wxyz\": [0, 0.92388, 0.38268, 0], \"profile\": \"transit\"}]}], \"completion_conditions\": [\"White mug rests on the left plate and is released.\", \"Yellow and white mug rests on the right plate and is released.\"]}",
+  "draft_truncated": false,
+  "no_candidate_executed": true
+ },
+ "payload": {
+  "held": null,
+  "feedback": {
+   "state": "free"
+  }
+ },
+ "interaction": {
+  "state": "free"
+ }
+}

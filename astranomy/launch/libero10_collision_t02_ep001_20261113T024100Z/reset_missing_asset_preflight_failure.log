@@ -1,0 +1,18 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /workspace/astra_harness_v3_r1/.venv-sim/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Traceback (most recent call last):
+  File "/workspace/gpt_field/astranomy/launch/libero10_collision_t02_ep001_20261113T024100Z/capture_reset.py", line 13, in <module>
+    obs = sim.reset(2, 1)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/gpt_field/astranomy/launch/libero10_collision_t02_ep001_20261113T024100Z/runtime/src/gpt_field/libero.py", line 650, in reset
+    result = self._request({"op": "reset", "task_id": task_id, "episode_index": episode_index})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/gpt_field/astranomy/launch/libero10_collision_t02_ep001_20261113T024100Z/runtime/src/gpt_field/libero.py", line 633, in _request
+    raise SimulatorError(f"simulator worker: {error}")
+gpt_field.libero.SimulatorError: simulator worker: FileNotFoundError: [Errno 2] No such file or directory: '/workspace/astra_harness_v3_r1/third_party/LIBERO/libero/libero/assets/stable_hope_objects/bbq_sauce/bbq_sauce.xml'

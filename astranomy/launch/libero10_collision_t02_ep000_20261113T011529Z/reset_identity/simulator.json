@@ -1,0 +1,156 @@
+{
+  "protocol": "gpt-field-libero-jsonl-v1",
+  "benchmark_variant": "LIBERO task with custom scene and initial layout (explicit checkout)",
+  "libero_source": {
+    "root": "/workspace/astra_harness_v3_r1/third_party/LIBERO",
+    "git_commit": null,
+    "python_tree_sha256": "ddd318ab2a023ea09d68bdd7c581d22a064d7204471fb26a736c6f91ed9d014d",
+    "python_files": 100
+  },
+  "packages": {
+    "robosuite": "1.4.1",
+    "mujoco": "3.2.6",
+    "torch": "2.10.0+cpu",
+    "numpy": "1.26.4",
+    "Pillow": "12.3.0"
+  },
+  "python_executable": "/workspace/astra_harness_v3_r1/.venv-sim/bin/python",
+  "suite": "libero_10",
+  "task_order_index": 0,
+  "task_count": 10,
+  "seed": 7,
+  "initial_states_per_task": 50,
+  "max_policy_steps": null,
+  "settle_steps": 10,
+  "image_size": 512,
+  "render_size": 512,
+  "image_protocol": "render RGB -> rotate 180 degrees -> bilinear resize with centered black padding",
+  "mujoco_gl": "egl",
+  "controller": {
+    "type": "OSC_POSE",
+    "input_max": 1,
+    "input_min": -1,
+    "output_max": [
+      0.05,
+      0.05,
+      0.05,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "output_min": [
+      -0.05,
+      -0.05,
+      -0.05,
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    "kp": 150,
+    "damping_ratio": 1,
+    "impedance_mode": "fixed",
+    "kp_limits": [
+      0,
+      300
+    ],
+    "damping_ratio_limits": [
+      0,
+      10
+    ],
+    "position_limits": null,
+    "orientation_limits": null,
+    "uncouple_pos_ori": true,
+    "control_delta": true,
+    "interpolation": null,
+    "ramp_ratio": 0.2
+  },
+  "controller_sources": {
+    "osc": {
+      "path": "/workspace/astra_harness_v3_r1/.venv-sim/lib/python3.10/site-packages/robosuite/controllers/osc.py",
+      "sha256": "cfa62a0e719bc53ef0c701efa66f7b3e2272d4fca2150ec73c05bb145eba85cb"
+    },
+    "control_utils": {
+      "path": "/workspace/astra_harness_v3_r1/.venv-sim/lib/python3.10/site-packages/robosuite/utils/control_utils.py",
+      "sha256": "1d0f1a063894b1e8289339e223665e14e8aec492c31e9e00f42edea8dc735f43"
+    },
+    "panda_gripper": {
+      "path": "/workspace/astra_harness_v3_r1/.venv-sim/lib/python3.10/site-packages/robosuite/models/grippers/panda_gripper.py",
+      "sha256": "a3760a8fc4599fa6f79914304b82466f3c1bda1a945943ca693bb57f00dc59eb"
+    },
+    "osc_pose_config": {
+      "path": "/workspace/astra_harness_v3_r1/.venv-sim/lib/python3.10/site-packages/robosuite/controllers/config/osc_pose.json",
+      "sha256": "07f3a8b41d3eecc8a36700a85bd8207ee3fbc36eb73f6a2248340c96770d1e45"
+    }
+  },
+  "action_order": [
+    "dx/0.05",
+    "dy/0.05",
+    "dz/0.05",
+    "world_rotvec_x/0.5",
+    "world_rotvec_y/0.5",
+    "world_rotvec_z/0.5",
+    "gripper_minus1_open_plus1_close"
+  ],
+  "success_source": "OffScreenRenderEnv.check_success()",
+  "control_freq_hz": 20,
+  "initial_state_override": {
+    "path": "/workspace/gpt_field/astranomy/launch/libero10_collision_t02_ep000_20261113T011529Z/benchmark/tasks/t02/episodes/ep000/initial_state.npy",
+    "sha256": "c67e68fc6b860db6ece1a46363e1286d6109cab45d5c9453bc39c3abd87d3d01",
+    "shape": [
+      60
+    ],
+    "dtype": "float64"
+  },
+  "task_bddl_override": {
+    "path": "/workspace/gpt_field/astranomy/launch/libero10_collision_t02_ep000_20261113T011529Z/benchmark/tasks/t02/episodes/ep000/task.bddl",
+    "sha256": "b3a758a4e522b527f9a4da8d28b7fdaa06298bcb418b0664a7afd1160ac328f2",
+    "byte_count": 1762
+  },
+  "arm_joint_observation": {
+    "enabled": true,
+    "position_key": "observation/joint_position",
+    "velocity_key": "observation/joint_velocity",
+    "count": 7,
+    "order": [
+      "Panda arm joint 1",
+      "Panda arm joint 2",
+      "Panda arm joint 3",
+      "Panda arm joint 4",
+      "Panda arm joint 5",
+      "Panda arm joint 6",
+      "Panda arm joint 7"
+    ],
+    "position_unit": "rad",
+    "velocity_unit": "rad/s",
+    "source": "measured robot0_joint_pos and robot0_joint_vel observables; gripper joints remain in observation/state"
+  },
+  "v2_sim_version": "agent-speedup-v2-sim-v2",
+  "base_collision_check_mode": "none",
+  "collision_check_mode": "generic_contact_v2",
+  "stop_on_collision": false,
+  "collision_policy": "record_only",
+  "success_qualification": "raw_libero_goal",
+  "collision_monitoring": {
+    "mode": "generic_contact_v2",
+    "version": "agent-speedup-v2-generic-contact-v2",
+    "rule_table": null,
+    "goal_aware": true,
+    "sampling": "every actual physics substep and final control endpoint",
+    "chained_v1_monitor": null
+  },
+  "evaluator_ops": [],
+  "monitor_options": {
+    "goal_aware": true,
+    "truth_window": false
+  },
+  "oracle_enabled": false,
+  "agentic_geometry_extension": true,
+  "worker_protocol_ops": [
+    "metadata",
+    "tasks",
+    "reset",
+    "step",
+    "geometry"
+  ],
+  "geometry_contract": "astranomy_synchronized_camera_and_fixed_robot"
+}

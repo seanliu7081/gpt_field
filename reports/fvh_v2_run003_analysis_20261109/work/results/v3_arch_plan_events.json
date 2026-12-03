@@ -1,0 +1,3610 @@
+{
+ "t04_can_obstacle_001": {
+  "actions_by_profile": {
+   "contact": 180,
+   "transit": 218
+  },
+  "activated": 20,
+  "activated_alt_index": {
+   "0": 20
+  },
+  "batch_max": 5,
+  "batch_mean": 2.3636363636363638,
+  "batch_n": 11,
+  "batch_sizes": [
+   5,
+   3,
+   2,
+   2,
+   1,
+   1,
+   4,
+   3,
+   2,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "120": 12,
+   "16": 2,
+   "20": 2,
+   "80": 4
+  },
+  "cand_per_segment": {
+   "1": 26
+  },
+  "candidate_failed": 0,
+  "candidate_failed_reason": {},
+  "checkpoints": {
+   "held": 2,
+   "none": 15,
+   "observe": 5,
+   "released": 4
+  },
+  "contact_total": 4,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 20,
+   "handoff": 11,
+   "model_plan": 15,
+   "model_request": 15,
+   "segment_result": 20,
+   "terminal": 1,
+   "tool_result": 3
+  },
+  "first_execute_map": {
+   "boxes": 0,
+   "clearance_m": 0.01
+  },
+  "grid_size_max": 27,
+  "grid_spacing": {
+   "0.02": 12
+  },
+  "handoff_reason": {
+   "segment_budget_exhausted": 2,
+   "segment_stall": 3,
+   "visual_checkpoint": 6
+  },
+  "inner_reason": {
+   "gap_stable": 2,
+   "pose_arrived": 13,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 3
+  },
+  "map_boxes_hist": {
+   "0": 1
+  },
+  "map_clearances": [
+   0.01
+  ],
+  "map_null_in_execute": 10,
+  "map_updates": 1,
+  "max_actions_contact": 52,
+  "max_actions_transit": 35,
+  "measure_age_s": [
+   17.775685924803838,
+   17.250296822050586,
+   6.743553712964058
+  ],
+  "measure_crossview": {
+   "conflicting": 3,
+   "consistent": 2,
+   "single_view_unverified": 4
+  },
+  "measure_depth_only": 9,
+  "measure_elapsed_s": [
+   9.377850950928405,
+   0.4528087528888136,
+   0.25102320103906095
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "uncertain": 9
+  },
+  "measure_kinds": {
+   "point": 9
+  },
+  "measure_report_status": {
+   "ok": 3
+  },
+  "measure_views": {
+   "external": 9
+  },
+  "measure_with_query": 0,
+  "path_len_ratio_max": 1.0,
+  "plan_status": {
+   "execute": 11,
+   "finish": 1,
+   "measure": 3
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.001849503954872489,
+  "planning_s_n": 12,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.013968330575153232,
+  "profiles": {
+   "contact": 10,
+   "transit": 16
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 22.54484174097888,
+  "request_latency_s": [
+   8.397186242975295,
+   16.79485743283294,
+   14.26789987902157,
+   15.53769078408368,
+   7.194462732877582,
+   6.488030749838799,
+   6.178300580941141,
+   6.484644653042778,
+   7.434669641079381,
+   22.54484174097888,
+   18.94120556395501,
+   6.473058453993872,
+   6.154971148818731,
+   5.272898780182004,
+   4.1988210619892925
+  ],
+  "request_latency_sum_s": 152.36353944661096,
+  "request_status": {
+   "accepted": 15
+  },
+  "revision": "r1",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 12
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 12
+  },
+  "segment_reason": {
+   "fragment_complete": 15,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 3
+  },
+  "segment_status": {
+   "failed": 5,
+   "succeeded": 15
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "approach": 6,
+   "move_relative": 6,
+   "move_to_pose": 10,
+   "set_gripper:close": 2,
+   "set_gripper:open": 2
+  },
+  "stall_segments": [
+   {
+    "actions": 22,
+    "improvement_m": -0.0032588830633212013,
+    "pos_err_end_m": 0.006835551471067619,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 169
+   },
+   {
+    "actions": 25,
+    "improvement_m": -0.0007021027605538296,
+    "pos_err_end_m": 0.004009337760592042,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 381
+   },
+   {
+    "actions": 44,
+    "improvement_m": 0.0005499227739233425,
+    "pos_err_end_m": 0.007463634455807973,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 433
+   }
+  ],
+  "straight_valid": {
+   "True": 12
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 459
+  },
+  "tracking_status_final": {
+   "path_complete": 10,
+   "tracking": 2
+  },
+  "transit_intersecting": 0,
+  "transit_total": 12,
+  "transit_with_boxes": 0
+ },
+ "t04_can_obstacle_002": {
+  "actions_by_profile": {
+   "contact": 507,
+   "transit": 188
+  },
+  "activated": 24,
+  "activated_alt_index": {
+   "0": 24
+  },
+  "batch_max": 5,
+  "batch_mean": 2.6923076923076925,
+  "batch_n": 13,
+  "batch_sizes": [
+   5,
+   5,
+   4,
+   2,
+   1,
+   2,
+   2,
+   3,
+   3,
+   2,
+   3,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "120": 10,
+   "16": 2,
+   "20": 2,
+   "80": 10
+  },
+  "cand_per_segment": {
+   "1": 35
+  },
+  "candidate_failed": 0,
+  "candidate_failed_reason": {},
+  "checkpoints": {
+   "held": 2,
+   "none": 22,
+   "observe": 3,
+   "released": 8
+  },
+  "contact_total": 10,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 24,
+   "handoff": 13,
+   "model_plan": 18,
+   "model_request": 18,
+   "segment_result": 24,
+   "terminal": 1,
+   "tool_result": 4
+  },
+  "first_execute_map": {
+   "boxes": 3,
+   "clearance_m": 0.025
+  },
+  "grid_size_max": 27,
+  "grid_spacing": {
+   "0.02": 10
+  },
+  "handoff_reason": {
+   "route_unavailable": 2,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 4,
+   "visual_checkpoint": 5
+  },
+  "inner_reason": {
+   "gap_stable": 2,
+   "pose_arrived": 14,
+   "route_unavailable": 2,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 4
+  },
+  "map_boxes_hist": {
+   "3": 8,
+   "4": 2
+  },
+  "map_clearances": [
+   0.025,
+   0.025,
+   0.025,
+   0.02,
+   0.025,
+   0.025,
+   0.035,
+   0.035,
+   0.035,
+   0.035
+  ],
+  "map_null_in_execute": 3,
+  "map_updates": 10,
+  "max_actions_contact": 65,
+  "max_actions_transit": 35,
+  "measure_age_s": [
+   30.63783957902342,
+   18.419247519923374,
+   5.868180824909359,
+   17.878256503958255
+  ],
+  "measure_crossview": {
+   "conflicting": 1,
+   "consistent": 4,
+   "not_evaluated_for_surface_extent": 2,
+   "single_view_unverified": 3
+  },
+  "measure_depth_only": 8,
+  "measure_elapsed_s": [
+   22.915549897123128,
+   0.374057857086882,
+   0.23693152400664985,
+   0.23215432092547417
+  ],
+  "measure_item_reason": {
+   "requested_mask_unobserved": 1
+  },
+  "measure_item_status": {
+   "unavailable": 1,
+   "uncertain": 10
+  },
+  "measure_kinds": {
+   "point": 8,
+   "surface": 3
+  },
+  "measure_report_status": {
+   "ok": 3,
+   "partial": 1
+  },
+  "measure_views": {
+   "external": 10,
+   "wrist": 1
+  },
+  "measure_with_query": 3,
+  "path_len_ratio_max": 1.0002583134720744,
+  "plan_status": {
+   "execute": 13,
+   "finish": 1,
+   "measure": 4
+  },
+  "planner_calls_max": 2,
+  "planning_s_max": 0.03292105998843908,
+  "planning_s_n": 10,
+  "planning_s_nonstraight": [
+   0.0257
+  ],
+  "planning_s_sum": 0.12239073403179646,
+  "profiles": {
+   "contact": 20,
+   "transit": 15
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 42.6651366839651,
+  "request_latency_s": [
+   7.721625640057027,
+   18.041930864099413,
+   18.610192336142063,
+   23.41377813788131,
+   11.59095635288395,
+   7.438859329093248,
+   10.22567217797041,
+   9.488440629094839,
+   5.623835231177509,
+   18.4847156109754,
+   17.636711568105966,
+   42.6651366839651,
+   29.191459978930652,
+   11.501032355008647,
+   9.052233737893403,
+   9.20673283492215,
+   8.746365475002676,
+   4.760248244041577
+  ],
+  "request_latency_sum_s": 263.39992718724534,
+  "request_status": {
+   "accepted": 18
+  },
+  "revision": "r2",
+  "route_unavailable": [
+   {
+    "actions": 1,
+    "grid": 0.02,
+    "routing_reason": null,
+    "step": 276,
+    "tracking": "invalid_measured_start"
+   },
+   {
+    "actions": 10,
+    "grid": 0.02,
+    "routing_reason": null,
+    "step": 369,
+    "tracking": "invalid_measured_start"
+   }
+  ],
+  "routing_methods": {
+   "analytic_uniform_goal_distance": 1,
+   "direct_segment": 9,
+   "lazy_fine_grid_astar": 1
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 10
+  },
+  "segment_reason": {
+   "fragment_complete": 16,
+   "route_unavailable": 2,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 4
+  },
+  "segment_status": {
+   "failed": 8,
+   "succeeded": 16
+  },
+  "settled_vertices_max": 5,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "approach": 3,
+   "move_relative": 14,
+   "move_to_pose": 11,
+   "set_gripper:close": 2,
+   "set_gripper:open": 5
+  },
+  "stall_segments": [
+   {
+    "actions": 23,
+    "improvement_m": -0.0017847913192326273,
+    "pos_err_end_m": 0.006462869723949207,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 181
+   },
+   {
+    "actions": 65,
+    "improvement_m": 0.0004988527987848184,
+    "pos_err_end_m": 0.002770895002157965,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 259
+   },
+   {
+    "actions": 25,
+    "improvement_m": -0.001297819264412118,
+    "pos_err_end_m": 0.004191506420929609,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 574
+   },
+   {
+    "actions": 22,
+    "improvement_m": 0.000721609370426219,
+    "pos_err_end_m": 0.010938599522362724,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 684
+   }
+  ],
+  "straight_valid": {
+   "False": 1,
+   "True": 9
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 757
+  },
+  "tracking_status_final": {
+   "invalid_measured_start": 2,
+   "path_complete": 6,
+   "tracking": 2
+  },
+  "transit_intersecting": 10,
+  "transit_total": 10,
+  "transit_with_boxes": 10
+ },
+ "t04_can_obstacle_003": {
+  "actions_by_profile": {
+   "contact": 397,
+   "transit": 191
+  },
+  "activated": 22,
+  "activated_alt_index": {
+   "0": 22
+  },
+  "batch_max": 6,
+  "batch_mean": 2.5454545454545454,
+  "batch_n": 11,
+  "batch_sizes": [
+   5,
+   6,
+   2,
+   2,
+   1,
+   2,
+   4,
+   1,
+   2,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "120": 10,
+   "16": 2,
+   "20": 2,
+   "80": 8
+  },
+  "cand_per_segment": {
+   "1": 28
+  },
+  "candidate_failed": 0,
+  "candidate_failed_reason": {},
+  "checkpoints": {
+   "held": 2,
+   "none": 17,
+   "observe": 4,
+   "released": 5
+  },
+  "contact_total": 8,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 22,
+   "handoff": 11,
+   "model_plan": 15,
+   "model_request": 15,
+   "segment_result": 22,
+   "terminal": 1,
+   "tool_result": 3
+  },
+  "first_execute_map": {
+   "boxes": 3,
+   "clearance_m": 0.025
+  },
+  "grid_size_max": 105,
+  "grid_spacing": {
+   "0.005": 10
+  },
+  "handoff_reason": {
+   "route_unavailable": 1,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 3,
+   "visual_checkpoint": 5
+  },
+  "inner_reason": {
+   "gap_stable": 2,
+   "pose_arrived": 14,
+   "route_unavailable": 1,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 3
+  },
+  "map_boxes_hist": {
+   "3": 9,
+   "4": 2
+  },
+  "map_clearances": [
+   0.025,
+   0.04,
+   0.04,
+   0.04,
+   0.025,
+   0.025,
+   0.025,
+   0.04,
+   0.04,
+   0.04,
+   0.04
+  ],
+  "map_null_in_execute": 0,
+  "map_updates": 11,
+  "max_actions_contact": 58,
+  "max_actions_transit": 35,
+  "measure_age_s": [
+   31.230824798112735,
+   22.22399892983958,
+   16.44130759104155
+  ],
+  "measure_crossview": {
+   "consistent": 5,
+   "single_view_unverified": 2
+  },
+  "measure_depth_only": 7,
+  "measure_elapsed_s": [
+   22.34732438903302,
+   0.3786038600374013,
+   0.24400126095861197
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "ok": 2,
+   "uncertain": 7
+  },
+  "measure_kinds": {
+   "point": 7,
+   "segment": 2
+  },
+  "measure_report_status": {
+   "ok": 3
+  },
+  "measure_views": {
+   "external": 8,
+   "wrist": 1
+  },
+  "measure_with_query": 2,
+  "path_len_ratio_max": 1.0000000000000002,
+  "plan_status": {
+   "execute": 11,
+   "finish": 1,
+   "measure": 3
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.05166450818069279,
+  "planning_s_n": 10,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.2660938089247793,
+  "profiles": {
+   "contact": 15,
+   "transit": 13
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 27.08034177799709,
+  "request_latency_s": [
+   8.88316907803528,
+   21.842414466198534,
+   22.282875266158953,
+   19.40679427795112,
+   20.701300991000608,
+   10.235576700884849,
+   11.516119705978781,
+   26.84141167695634,
+   16.189991515828297,
+   22.67421710398048,
+   27.08034177799709,
+   13.09122066013515,
+   13.503203883999959,
+   10.783831530017778,
+   4.547836186829954
+  ],
+  "request_latency_sum_s": 249.58030482195318,
+  "request_status": {
+   "accepted": 15
+  },
+  "revision": "r3",
+  "route_unavailable": [
+   {
+    "actions": 3,
+    "grid": 0.005,
+    "routing_reason": null,
+    "step": 270,
+    "tracking": "invalid_measured_start"
+   }
+  ],
+  "routing_methods": {
+   "direct_segment": 10
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 10
+  },
+  "segment_reason": {
+   "fragment_complete": 16,
+   "route_unavailable": 1,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 3
+  },
+  "segment_status": {
+   "failed": 6,
+   "succeeded": 16
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "move_relative": 8,
+   "move_to_pose": 15,
+   "set_gripper:close": 2,
+   "set_gripper:open": 3
+  },
+  "stall_segments": [
+   {
+    "actions": 23,
+    "improvement_m": -0.00457780789122837,
+    "pos_err_end_m": 0.00750771241496022,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 183
+   },
+   {
+    "actions": 25,
+    "improvement_m": 6.693430753821521e-05,
+    "pos_err_end_m": 0.0031869801461975687,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 495
+   },
+   {
+    "actions": 46,
+    "improvement_m": 0.0004840636097184735,
+    "pos_err_end_m": 0.007031154738483591,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 580
+   }
+  ],
+  "straight_valid": {
+   "True": 10
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 649
+  },
+  "tracking_status_final": {
+   "invalid_measured_start": 1,
+   "path_complete": 8,
+   "tracking": 1
+  },
+  "transit_intersecting": 10,
+  "transit_total": 10,
+  "transit_with_boxes": 10
+ },
+ "t04_can_obstacle_004": {
+  "actions_by_profile": {
+   "contact": 452,
+   "transit": 242
+  },
+  "activated": 27,
+  "activated_alt_index": {
+   "0": 27
+  },
+  "batch_max": 4,
+  "batch_mean": 2.1176470588235294,
+  "batch_n": 17,
+  "batch_sizes": [
+   2,
+   1,
+   3,
+   2,
+   3,
+   1,
+   3,
+   2,
+   1,
+   2,
+   4,
+   2,
+   3,
+   1,
+   3,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "16": 2,
+   "20": 2,
+   "80": 9,
+   "None": 13
+  },
+  "cand_per_segment": {
+   "1": 36
+  },
+  "candidate_failed": 1,
+  "candidate_failed_reason": {
+   "route_unavailable": 1
+  },
+  "checkpoints": {
+   "held": 2,
+   "none": 19,
+   "observe": 9,
+   "released": 6
+  },
+  "contact_total": 9,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 27,
+   "candidate_failed": 1,
+   "handoff": 17,
+   "model_plan": 21,
+   "model_request": 21,
+   "segment_result": 26,
+   "terminal": 1,
+   "tool_result": 3
+  },
+  "first_execute_map": {
+   "boxes": 3,
+   "clearance_m": 0.025
+  },
+  "grid_size_max": 647,
+  "grid_spacing": {
+   "0.001": 13
+  },
+  "handoff_reason": {
+   "route_unavailable": 1,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 5,
+   "visual_checkpoint": 9
+  },
+  "inner_reason": {
+   "gap_stable": 2,
+   "pose_arrived": 17,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 5
+  },
+  "map_boxes_hist": {
+   "3": 12,
+   "4": 2
+  },
+  "map_clearances": [
+   0.025,
+   0.025,
+   0.025,
+   0.025,
+   0.045,
+   0.045,
+   0.045,
+   0.045,
+   0.045,
+   0.045,
+   0.055,
+   0.055,
+   0.055,
+   0.055
+  ],
+  "map_null_in_execute": 3,
+  "map_updates": 14,
+  "max_actions_contact": 67,
+  "max_actions_transit": 35,
+  "measure_age_s": [
+   34.825804985826835,
+   12.630353057058528,
+   48.433529161149636
+  ],
+  "measure_crossview": {
+   "conflicting": 3,
+   "consistent": 4,
+   "single_view_unverified": 2
+  },
+  "measure_depth_only": 9,
+  "measure_elapsed_s": [
+   25.908506056992337,
+   0.3665467891842127,
+   0.22475279518403113
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "ok": 4,
+   "uncertain": 9
+  },
+  "measure_kinds": {
+   "point": 9,
+   "segment": 4
+  },
+  "measure_report_status": {
+   "ok": 3
+  },
+  "measure_views": {
+   "external": 12,
+   "wrist": 1
+  },
+  "measure_with_query": 4,
+  "path_len_ratio_max": 1.0000000000000002,
+  "plan_status": {
+   "execute": 17,
+   "finish": 1,
+   "measure": 3
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.43111124890856445,
+  "planning_s_n": 13,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 1.1533188305329531,
+  "profiles": {
+   "contact": 15,
+   "transit": 21
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 48.20328665478155,
+  "request_latency_s": [
+   8.916605037869886,
+   12.260449131019413,
+   24.475487823132426,
+   48.20328665478155,
+   46.56044013611972,
+   34.17644796404056,
+   13.805283540859818,
+   25.333626182982698,
+   12.74957655603066,
+   12.23513089097105,
+   7.283463960979134,
+   12.778624859871343,
+   17.844626471865922,
+   27.72859235992655,
+   20.15195950982161,
+   12.17799761891365,
+   13.67328391992487,
+   21.441843749955297,
+   9.303316076984629,
+   14.671713785966858,
+   11.317852917825803
+  ],
+  "request_latency_sum_s": 407.08960914984345,
+  "request_status": {
+   "accepted": 21
+  },
+  "revision": "r4",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 13
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 13
+  },
+  "segment_reason": {
+   "fragment_complete": 19,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 5
+  },
+  "segment_status": {
+   "failed": 7,
+   "succeeded": 19
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "approach": 6,
+   "move_relative": 6,
+   "move_to_pose": 18,
+   "set_gripper:close": 2,
+   "set_gripper:open": 4
+  },
+  "stall_segments": [
+   {
+    "actions": 47,
+    "improvement_m": 0.0007529960009833667,
+    "pos_err_end_m": 0.007594896753217011,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 119
+   },
+   {
+    "actions": 23,
+    "improvement_m": -0.0061696623605074176,
+    "pos_err_end_m": 0.012454140966266899,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 283
+   },
+   {
+    "actions": 24,
+    "improvement_m": 0.0003877016516188672,
+    "pos_err_end_m": 0.008726637101173346,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 325
+   },
+   {
+    "actions": 24,
+    "improvement_m": -0.0020417055935720695,
+    "pos_err_end_m": 0.008281460380750309,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 595
+   },
+   {
+    "actions": 67,
+    "improvement_m": 0.0007495951337765584,
+    "pos_err_end_m": 0.0037117124886780393,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 680
+   }
+  ],
+  "straight_valid": {
+   "True": 13
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 757
+  },
+  "tracking_status_final": {
+   "path_complete": 11,
+   "tracking": 2
+  },
+  "transit_intersecting": 12,
+  "transit_total": 13,
+  "transit_with_boxes": 13
+ },
+ "t04_can_obstacle_005": {
+  "actions_by_profile": {
+   "contact": 307,
+   "transit": 174
+  },
+  "activated": 23,
+  "activated_alt_index": {
+   "0": 23
+  },
+  "batch_max": 4,
+  "batch_mean": 2.3076923076923075,
+  "batch_n": 13,
+  "batch_sizes": [
+   2,
+   3,
+   2,
+   4,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   2,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "120": 11,
+   "16": 2,
+   "20": 3,
+   "80": 7
+  },
+  "cand_per_segment": {
+   "1": 30
+  },
+  "candidate_failed": 0,
+  "candidate_failed_reason": {},
+  "checkpoints": {
+   "held": 3,
+   "none": 17,
+   "observe": 6,
+   "released": 4
+  },
+  "contact_total": 7,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 23,
+   "handoff": 13,
+   "model_plan": 16,
+   "model_request": 16,
+   "segment_result": 23,
+   "terminal": 1,
+   "tool_result": 2
+  },
+  "first_execute_map": {
+   "boxes": 3,
+   "clearance_m": 0.025
+  },
+  "grid_size_max": 129,
+  "grid_spacing": {
+   "0.005": 11
+  },
+  "handoff_reason": {
+   "segment_budget_exhausted": 3,
+   "segment_stall": 3,
+   "visual_checkpoint": 7
+  },
+  "inner_reason": {
+   "gap_stable": 2,
+   "pose_arrived": 15,
+   "segment_budget_exhausted": 3,
+   "segment_stall": 3
+  },
+  "map_boxes_hist": {
+   "3": 9,
+   "4": 2
+  },
+  "map_clearances": [
+   0.025,
+   0.025,
+   0.025,
+   0.06,
+   0.06,
+   0.04,
+   0.04,
+   0.04,
+   0.04,
+   0.04,
+   0.04
+  ],
+  "map_null_in_execute": 2,
+  "map_updates": 11,
+  "max_actions_contact": 58,
+  "max_actions_transit": 25,
+  "measure_age_s": [
+   18.778293658979237,
+   20.86827234411612
+  ],
+  "measure_crossview": {
+   "conflicting": 1,
+   "consistent": 3,
+   "not_evaluated_for_surface_extent": 2,
+   "single_view_unverified": 2
+  },
+  "measure_depth_only": 8,
+  "measure_elapsed_s": [
+   8.859497505938634,
+   0.4147439659573138
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "uncertain": 8
+  },
+  "measure_kinds": {
+   "point": 6,
+   "surface": 2
+  },
+  "measure_report_status": {
+   "ok": 2
+  },
+  "measure_views": {
+   "external": 8
+  },
+  "measure_with_query": 0,
+  "path_len_ratio_max": 1.0,
+  "plan_status": {
+   "execute": 13,
+   "finish": 1,
+   "measure": 2
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.08980428706854582,
+  "planning_s_n": 11,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.25242468737997115,
+  "profiles": {
+   "contact": 14,
+   "transit": 16
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 26.264514622977003,
+  "request_latency_s": [
+   9.918123621027917,
+   20.45044253813103,
+   26.264514622977003,
+   11.53362793289125,
+   9.892878748010844,
+   24.46430005109869,
+   13.440967987990007,
+   7.801805641036481,
+   14.680505924159661,
+   16.64625574601814,
+   18.861851998139173,
+   14.991221420932561,
+   13.036463498836383,
+   10.50416552904062,
+   10.127766560064629,
+   5.05586913600564
+  ],
+  "request_latency_sum_s": 227.67076095636003,
+  "request_status": {
+   "accepted": 16
+  },
+  "revision": "r3",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 11
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 11
+  },
+  "segment_reason": {
+   "fragment_complete": 17,
+   "segment_budget_exhausted": 3,
+   "segment_stall": 3
+  },
+  "segment_status": {
+   "failed": 6,
+   "succeeded": 17
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "approach": 9,
+   "move_relative": 7,
+   "move_to_pose": 9,
+   "set_gripper:close": 3,
+   "set_gripper:open": 2
+  },
+  "stall_segments": [
+   {
+    "actions": 22,
+    "improvement_m": -0.0013092279723859934,
+    "pos_err_end_m": 0.009167730697339912,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 163
+   },
+   {
+    "actions": 24,
+    "improvement_m": -0.0004408781239263176,
+    "pos_err_end_m": 0.009343208381769304,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 433
+   },
+   {
+    "actions": 37,
+    "improvement_m": 0.0006627891445120382,
+    "pos_err_end_m": 0.009998748870988092,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 487
+   }
+  ],
+  "straight_valid": {
+   "True": 11
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 561
+  },
+  "tracking_status_final": {
+   "path_complete": 9,
+   "tracking": 2
+  },
+  "transit_intersecting": 10,
+  "transit_total": 11,
+  "transit_with_boxes": 11
+ },
+ "t04_can_obstacle_006": {
+  "actions_by_profile": {
+   "contact": 317,
+   "transit": 184
+  },
+  "activated": 21,
+  "activated_alt_index": {
+   "0": 21
+  },
+  "batch_max": 4,
+  "batch_mean": 2.25,
+  "batch_n": 12,
+  "batch_sizes": [
+   2,
+   4,
+   3,
+   2,
+   2,
+   1,
+   3,
+   2,
+   3,
+   2,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "120": 9,
+   "16": 2,
+   "20": 2,
+   "80": 8
+  },
+  "cand_per_segment": {
+   "1": 27
+  },
+  "candidate_failed": 0,
+  "candidate_failed_reason": {},
+  "checkpoints": {
+   "held": 2,
+   "none": 15,
+   "observe": 6,
+   "released": 4
+  },
+  "contact_total": 8,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 21,
+   "handoff": 12,
+   "model_plan": 18,
+   "model_request": 18,
+   "segment_result": 21,
+   "terminal": 1,
+   "tool_result": 5
+  },
+  "first_execute_map": {
+   "boxes": 0,
+   "clearance_m": 0.01
+  },
+  "grid_size_max": 27,
+  "grid_spacing": {
+   "0.02": 9
+  },
+  "handoff_reason": {
+   "segment_budget_exhausted": 2,
+   "segment_stall": 5,
+   "visual_checkpoint": 5
+  },
+  "inner_reason": {
+   "gap_stable": 2,
+   "pose_arrived": 12,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 5
+  },
+  "map_boxes_hist": {
+   "0": 1
+  },
+  "map_clearances": [
+   0.01
+  ],
+  "map_null_in_execute": 11,
+  "map_updates": 1,
+  "max_actions_contact": 50,
+  "max_actions_transit": 35,
+  "measure_age_s": [
+   31.28760086512193,
+   14.85089194495231,
+   18.723751372890547,
+   8.171218211995438,
+   7.804259012918919
+  ],
+  "measure_crossview": {
+   "conflicting": 3,
+   "consistent": 1,
+   "not_evaluated_for_surface_extent": 2,
+   "single_view_unverified": 3
+  },
+  "measure_depth_only": 9,
+  "measure_elapsed_s": [
+   22.719322100048885,
+   0.362013892037794,
+   0.2215531610418111,
+   0.24857857101596892,
+   0.24450219492428005
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "ok": 2,
+   "uncertain": 9
+  },
+  "measure_kinds": {
+   "point": 7,
+   "segment": 2,
+   "surface": 2
+  },
+  "measure_report_status": {
+   "ok": 5
+  },
+  "measure_views": {
+   "external": 10,
+   "wrist": 1
+  },
+  "measure_with_query": 2,
+  "path_len_ratio_max": 1.0,
+  "plan_status": {
+   "execute": 12,
+   "finish": 1,
+   "measure": 5
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.0018773849587887526,
+  "planning_s_n": 9,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.010627404786646366,
+  "profiles": {
+   "contact": 16,
+   "transit": 11
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 22.813187290914357,
+  "request_latency_s": [
+   8.567624913994223,
+   14.48584798607044,
+   15.29283222113736,
+   18.497245881007984,
+   13.530870531918481,
+   7.916369426064193,
+   22.813187290914357,
+   10.929020374082029,
+   7.491643545916304,
+   5.380833319853991,
+   7.55297702178359,
+   14.988069329876453,
+   6.073498468147591,
+   15.399841769132763,
+   9.198980343993753,
+   10.443130294093862,
+   7.56659318995662,
+   13.670189803931862
+  ],
+  "request_latency_sum_s": 209.79875571187586,
+  "request_status": {
+   "accepted": 18
+  },
+  "revision": "r1",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 9
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 9
+  },
+  "segment_reason": {
+   "fragment_complete": 14,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 5
+  },
+  "segment_status": {
+   "failed": 7,
+   "succeeded": 14
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "move_relative": 6,
+   "move_to_pose": 17,
+   "set_gripper:close": 2,
+   "set_gripper:open": 2
+  },
+  "stall_segments": [
+   {
+    "actions": 23,
+    "improvement_m": 1.665324621467467e-05,
+    "pos_err_end_m": 0.004278994072588206,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 189
+   },
+   {
+    "actions": 26,
+    "improvement_m": 0.0003566702350232768,
+    "pos_err_end_m": 0.015442497799051096,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 262
+   },
+   {
+    "actions": 34,
+    "improvement_m": 0.0006697551191270053,
+    "pos_err_end_m": 0.003834338005312275,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 396
+   },
+   {
+    "actions": 25,
+    "improvement_m": 0.0004170044770812195,
+    "pos_err_end_m": 0.003059815512728225,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 445
+   },
+   {
+    "actions": 44,
+    "improvement_m": 0.00022945424938188496,
+    "pos_err_end_m": 0.002238871902980866,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 536
+   }
+  ],
+  "straight_valid": {
+   "True": 9
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 563
+  },
+  "tracking_status_final": {
+   "path_complete": 8,
+   "tracking": 1
+  },
+  "transit_intersecting": 0,
+  "transit_total": 9,
+  "transit_with_boxes": 0
+ },
+ "t04_can_obstacle_007": {
+  "actions_by_profile": {
+   "contact": 583,
+   "transit": 147
+  },
+  "activated": 25,
+  "activated_alt_index": {
+   "0": 25
+  },
+  "batch_max": 6,
+  "batch_mean": 3.0833333333333335,
+  "batch_n": 12,
+  "batch_sizes": [
+   4,
+   6,
+   4,
+   2,
+   2,
+   4,
+   5,
+   4,
+   1,
+   2,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "120": 9,
+   "16": 3,
+   "20": 3,
+   "80": 10
+  },
+  "cand_per_segment": {
+   "1": 37
+  },
+  "candidate_failed": 0,
+  "candidate_failed_reason": {},
+  "checkpoints": {
+   "held": 4,
+   "none": 25,
+   "observe": 2,
+   "released": 6
+  },
+  "contact_total": 10,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 25,
+   "handoff": 12,
+   "model_plan": 18,
+   "model_request": 18,
+   "segment_result": 25,
+   "terminal": 1,
+   "tool_result": 5
+  },
+  "first_execute_map": {
+   "boxes": 3,
+   "clearance_m": 0.025
+  },
+  "grid_size_max": 131,
+  "grid_spacing": {
+   "0.005": 9
+  },
+  "handoff_reason": {
+   "segment_budget_exhausted": 3,
+   "segment_stall": 4,
+   "visual_checkpoint": 5
+  },
+  "inner_reason": {
+   "gap_stable": 3,
+   "pose_arrived": 15,
+   "segment_budget_exhausted": 3,
+   "segment_stall": 4
+  },
+  "map_boxes_hist": {
+   "3": 9,
+   "4": 2
+  },
+  "map_clearances": [
+   0.025,
+   0.055,
+   0.055,
+   0.045,
+   0.045,
+   0.045,
+   0.045,
+   0.045,
+   0.045,
+   0.045,
+   0.045
+  ],
+  "map_null_in_execute": 1,
+  "map_updates": 11,
+  "max_actions_contact": 67,
+  "max_actions_transit": 25,
+  "measure_age_s": [
+   32.94616702012718,
+   46.280835737939924,
+   10.531018809881061,
+   17.70533215510659,
+   20.10515753692016
+  ],
+  "measure_crossview": {
+   "consistent": 3,
+   "not_evaluated_for_surface_extent": 6,
+   "single_view_unverified": 2
+  },
+  "measure_depth_only": 5,
+  "measure_elapsed_s": [
+   22.709254176123068,
+   0.7070305058732629,
+   0.27169347391463816,
+   0.23774929903447628,
+   0.23060749494470656
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "uncertain": 11
+  },
+  "measure_kinds": {
+   "point": 5,
+   "surface": 6
+  },
+  "measure_report_status": {
+   "ok": 5
+  },
+  "measure_views": {
+   "external": 9,
+   "wrist": 2
+  },
+  "measure_with_query": 6,
+  "path_len_ratio_max": 1.0000000000000002,
+  "plan_status": {
+   "execute": 12,
+   "finish": 1,
+   "measure": 5
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.10124906501732767,
+  "planning_s_n": 9,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.28982733911834657,
+  "profiles": {
+   "contact": 23,
+   "transit": 14
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 50.743688304908574,
+  "request_latency_s": [
+   10.236245193053037,
+   45.570368675049394,
+   21.052149867173284,
+   20.84647746104747,
+   11.895959563087672,
+   12.18560176412575,
+   12.394229025114328,
+   10.251023780088872,
+   17.193127072183415,
+   17.45769749698229,
+   19.865882355021313,
+   50.743688304908574,
+   16.548348234035075,
+   32.28374699293636,
+   32.10024153185077,
+   8.956475781043991,
+   9.288358574965969,
+   5.791434817016125
+  ],
+  "request_latency_sum_s": 354.6610564896837,
+  "request_status": {
+   "accepted": 18
+  },
+  "revision": "r3",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 9
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 9
+  },
+  "segment_reason": {
+   "fragment_complete": 18,
+   "segment_budget_exhausted": 3,
+   "segment_stall": 4
+  },
+  "segment_status": {
+   "failed": 7,
+   "succeeded": 18
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "approach": 4,
+   "move_relative": 13,
+   "move_to_pose": 11,
+   "set_gripper:close": 4,
+   "set_gripper:open": 5
+  },
+  "stall_segments": [
+   {
+    "actions": 23,
+    "improvement_m": -0.005343518270166584,
+    "pos_err_end_m": 0.008281391954394535,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 142
+   },
+   {
+    "actions": 54,
+    "improvement_m": 0.00039477672842129583,
+    "pos_err_end_m": 0.0037400040032161924,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 213
+   },
+   {
+    "actions": 25,
+    "improvement_m": -0.0014790208136051695,
+    "pos_err_end_m": 0.0071135483722862,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 656
+   },
+   {
+    "actions": 62,
+    "improvement_m": 0.0005778670365430639,
+    "pos_err_end_m": 0.004672779637649861,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 758
+   }
+  ],
+  "straight_valid": {
+   "True": 9
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 832
+  },
+  "tracking_status_final": {
+   "path_complete": 7,
+   "tracking": 2
+  },
+  "transit_intersecting": 9,
+  "transit_total": 9,
+  "transit_with_boxes": 9
+ },
+ "t04_can_obstacle_008": {
+  "actions_by_profile": {
+   "contact": 218,
+   "transit": 193
+  },
+  "activated": 23,
+  "activated_alt_index": {
+   "0": 23
+  },
+  "batch_max": 5,
+  "batch_mean": 2.3846153846153846,
+  "batch_n": 13,
+  "batch_sizes": [
+   5,
+   4,
+   2,
+   3,
+   2,
+   1,
+   2,
+   2,
+   2,
+   3,
+   2,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "120": 13,
+   "16": 2,
+   "20": 2,
+   "80": 6
+  },
+  "cand_per_segment": {
+   "1": 31
+  },
+  "candidate_failed": 0,
+  "candidate_failed_reason": {},
+  "checkpoints": {
+   "held": 2,
+   "none": 18,
+   "observe": 6,
+   "released": 5
+  },
+  "contact_total": 6,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 23,
+   "handoff": 13,
+   "model_plan": 16,
+   "model_request": 16,
+   "segment_result": 23,
+   "terminal": 1,
+   "tool_result": 2
+  },
+  "first_execute_map": {
+   "boxes": 0,
+   "clearance_m": 0.02
+  },
+  "grid_size_max": 25,
+  "grid_spacing": {
+   "0.02": 13
+  },
+  "handoff_reason": {
+   "segment_budget_exhausted": 2,
+   "segment_stall": 3,
+   "visual_checkpoint": 8
+  },
+  "inner_reason": {
+   "gap_stable": 2,
+   "pose_arrived": 16,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 3
+  },
+  "map_boxes_hist": {
+   "0": 1
+  },
+  "map_clearances": [
+   0.02
+  ],
+  "map_null_in_execute": 12,
+  "map_updates": 1,
+  "max_actions_contact": 59,
+  "max_actions_transit": 26,
+  "measure_age_s": [
+   25.860007946845144,
+   11.49578352086246
+  ],
+  "measure_crossview": {
+   "conflicting": 1,
+   "consistent": 1,
+   "single_view_unverified": 2
+  },
+  "measure_depth_only": 4,
+  "measure_elapsed_s": [
+   18.293090549996123,
+   4.723034117836505
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "ok": 4,
+   "uncertain": 4
+  },
+  "measure_kinds": {
+   "point": 4,
+   "segment": 4
+  },
+  "measure_report_status": {
+   "ok": 2
+  },
+  "measure_views": {
+   "external": 8
+  },
+  "measure_with_query": 4,
+  "path_len_ratio_max": 1.0000000000000002,
+  "plan_status": {
+   "execute": 13,
+   "finish": 1,
+   "measure": 2
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.0015873122029006481,
+  "planning_s_n": 13,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.0178561108186841,
+  "profiles": {
+   "contact": 13,
+   "transit": 18
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 27.986159675987437,
+  "request_latency_s": [
+   7.566271036863327,
+   6.769692279864103,
+   22.55565636791289,
+   27.986159675987437,
+   16.07288201386109,
+   9.025058365892619,
+   5.482190134935081,
+   5.546262728050351,
+   14.911219306988642,
+   20.534537235973403,
+   5.909538952168077,
+   15.355736989993602,
+   7.301698715891689,
+   7.508143049897626,
+   5.065628453157842,
+   4.258844000985846
+  ],
+  "request_latency_sum_s": 181.84951930842362,
+  "request_status": {
+   "accepted": 16
+  },
+  "revision": "r1",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 13
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 13
+  },
+  "segment_reason": {
+   "fragment_complete": 18,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 3
+  },
+  "segment_status": {
+   "failed": 5,
+   "succeeded": 18
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "approach": 1,
+   "move_relative": 9,
+   "move_to_pose": 16,
+   "set_gripper:close": 2,
+   "set_gripper:open": 3
+  },
+  "stall_segments": [
+   {
+    "actions": 23,
+    "improvement_m": -0.005618753548649456,
+    "pos_err_end_m": 0.013023582843076314,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 153
+   },
+   {
+    "actions": 16,
+    "improvement_m": 0.00030272716581851824,
+    "pos_err_end_m": 0.002147158117638801,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 219
+   },
+   {
+    "actions": 25,
+    "improvement_m": -0.0016457871228250337,
+    "pos_err_end_m": 0.004645334287661329,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 397
+   }
+  ],
+  "straight_valid": {
+   "True": 13
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 474
+  },
+  "tracking_status_final": {
+   "path_complete": 11,
+   "tracking": 2
+  },
+  "transit_intersecting": 0,
+  "transit_total": 13,
+  "transit_with_boxes": 0
+ },
+ "t04_can_obstacle_009": {
+  "actions_by_profile": {
+   "contact": 481,
+   "transit": 151
+  },
+  "activated": 22,
+  "activated_alt_index": {
+   "0": 22
+  },
+  "batch_max": 4,
+  "batch_mean": 1.8666666666666667,
+  "batch_n": 15,
+  "batch_sizes": [
+   3,
+   2,
+   1,
+   1,
+   4,
+   2,
+   2,
+   1,
+   2,
+   2,
+   2,
+   2,
+   1,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "120": 8,
+   "16": 2,
+   "20": 2,
+   "80": 9
+  },
+  "cand_per_segment": {
+   "1": 28
+  },
+  "candidate_failed": 1,
+  "candidate_failed_reason": {
+   "route_unavailable": 1
+  },
+  "checkpoints": {
+   "held": 4,
+   "none": 13,
+   "observe": 7,
+   "released": 4
+  },
+  "contact_total": 9,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 22,
+   "candidate_failed": 1,
+   "handoff": 15,
+   "model_plan": 17,
+   "model_request": 17,
+   "segment_result": 21,
+   "terminal": 1,
+   "tool_result": 1
+  },
+  "first_execute_map": {
+   "boxes": 4,
+   "clearance_m": 0.025
+  },
+  "grid_size_max": 35,
+  "grid_spacing": {
+   "0.02": 8
+  },
+  "handoff_reason": {
+   "route_unavailable": 1,
+   "segment_budget_exhausted": 3,
+   "segment_stall": 3,
+   "visual_checkpoint": 8
+  },
+  "inner_reason": {
+   "gap_stable": 1,
+   "pose_arrived": 14,
+   "segment_budget_exhausted": 3,
+   "segment_stall": 3
+  },
+  "map_boxes_hist": {
+   "3": 4,
+   "4": 8
+  },
+  "map_clearances": [
+   0.025,
+   0.025,
+   0.025,
+   0.025,
+   0.035,
+   0.035,
+   0.035,
+   0.04,
+   0.04,
+   0.04,
+   0.04,
+   0.04
+  ],
+  "map_null_in_execute": 3,
+  "map_updates": 12,
+  "max_actions_contact": 58,
+  "max_actions_transit": 27,
+  "measure_age_s": [
+   16.738848041044548
+  ],
+  "measure_crossview": {
+   "not_evaluated_for_surface_extent": 2,
+   "single_view_unverified": 2
+  },
+  "measure_depth_only": 4,
+  "measure_elapsed_s": [
+   9.171375500969589
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "uncertain": 4
+  },
+  "measure_kinds": {
+   "point": 2,
+   "surface": 2
+  },
+  "measure_report_status": {
+   "ok": 1
+  },
+  "measure_views": {
+   "external": 4
+  },
+  "measure_with_query": 0,
+  "path_len_ratio_max": 1.0,
+  "plan_status": {
+   "execute": 15,
+   "finish": 1,
+   "measure": 1
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.029964361106976867,
+  "planning_s_n": 8,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.11322179203853011,
+  "profiles": {
+   "contact": 17,
+   "transit": 11
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 41.6436483100988,
+  "request_latency_s": [
+   7.566825137939304,
+   41.6436483100988,
+   9.623932666843757,
+   8.50927805993706,
+   10.627554706996307,
+   29.85055702109821,
+   8.622854972956702,
+   9.054123182082549,
+   8.47207298502326,
+   18.14793704613112,
+   33.843814266845584,
+   8.342786957044154,
+   17.418915580958128,
+   10.945853327168152,
+   10.978053058963269,
+   9.204667652025819,
+   4.618084469810128
+  ],
+  "request_latency_sum_s": 247.4709594019223,
+  "request_status": {
+   "accepted": 17
+  },
+  "revision": "r2",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 8
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 8
+  },
+  "segment_reason": {
+   "fragment_complete": 15,
+   "segment_budget_exhausted": 3,
+   "segment_stall": 3
+  },
+  "segment_status": {
+   "failed": 6,
+   "succeeded": 15
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "move_relative": 9,
+   "move_to_pose": 15,
+   "set_gripper:close": 2,
+   "set_gripper:open": 2
+  },
+  "stall_segments": [
+   {
+    "actions": 23,
+    "improvement_m": -0.005658789453994013,
+    "pos_err_end_m": 0.014053956356407361,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 227
+   },
+   {
+    "actions": 25,
+    "improvement_m": -0.000947463847810844,
+    "pos_err_end_m": 0.006876356319707863,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 571
+   },
+   {
+    "actions": 55,
+    "improvement_m": 0.0005906021063951817,
+    "pos_err_end_m": 0.008045266046922697,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 626
+   }
+  ],
+  "straight_valid": {
+   "True": 8
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 700
+  },
+  "tracking_status_final": {
+   "path_complete": 6,
+   "tracking": 2
+  },
+  "transit_intersecting": 8,
+  "transit_total": 8,
+  "transit_with_boxes": 8
+ },
+ "t07_original_001": {
+  "actions_by_profile": {
+   "contact": 183,
+   "transit": 270
+  },
+  "activated": 24,
+  "activated_alt_index": {
+   "0": 24
+  },
+  "batch_max": 5,
+  "batch_mean": 2.1333333333333333,
+  "batch_n": 15,
+  "batch_sizes": [
+   1,
+   4,
+   1,
+   5,
+   2,
+   1,
+   4,
+   2,
+   2,
+   2,
+   2,
+   1,
+   2,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "120": 16,
+   "16": 2,
+   "20": 2,
+   "80": 4
+  },
+  "cand_per_segment": {
+   "1": 32
+  },
+  "candidate_failed": 0,
+  "candidate_failed_reason": {},
+  "checkpoints": {
+   "held": 3,
+   "none": 17,
+   "observe": 8,
+   "released": 4
+  },
+  "contact_total": 4,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 24,
+   "handoff": 15,
+   "model_plan": 17,
+   "model_request": 17,
+   "segment_result": 24,
+   "terminal": 1,
+   "tool_result": 1
+  },
+  "first_execute_map": {
+   "boxes": 0,
+   "clearance_m": 0.02
+  },
+  "grid_size_max": 35,
+  "grid_spacing": {
+   "0.02": 16
+  },
+  "handoff_reason": {
+   "segment_budget_exhausted": 1,
+   "segment_stall": 6,
+   "visual_checkpoint": 8
+  },
+  "inner_reason": {
+   "gap_stable": 3,
+   "pose_arrived": 14,
+   "segment_budget_exhausted": 1,
+   "segment_stall": 6
+  },
+  "map_boxes_hist": {
+   "0": 1
+  },
+  "map_clearances": [
+   0.02
+  ],
+  "map_null_in_execute": 14,
+  "map_updates": 1,
+  "max_actions_contact": 54,
+  "max_actions_transit": 27,
+  "measure_age_s": [
+   16.407460497925058
+  ],
+  "measure_crossview": {
+   "conflicting": 2,
+   "not_evaluated_for_surface_extent": 1
+  },
+  "measure_depth_only": 3,
+  "measure_elapsed_s": [
+   9.029932248871773
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "uncertain": 3
+  },
+  "measure_kinds": {
+   "point": 2,
+   "surface": 1
+  },
+  "measure_report_status": {
+   "ok": 1
+  },
+  "measure_views": {
+   "external": 3
+  },
+  "measure_with_query": 0,
+  "path_len_ratio_max": 1.0000000000000002,
+  "plan_status": {
+   "execute": 15,
+   "finish": 1,
+   "measure": 1
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.001835034927353263,
+  "planning_s_n": 16,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.017793755047023296,
+  "profiles": {
+   "contact": 11,
+   "transit": 21
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 35.208101589931175,
+  "request_latency_s": [
+   7.377129117958248,
+   35.208101589931175,
+   15.600892368936911,
+   9.84175231307745,
+   32.72568789101206,
+   5.157006710069254,
+   10.117529039038345,
+   23.450619392096996,
+   6.9184180200099945,
+   12.31792619288899,
+   25.009788263123482,
+   26.95559284905903,
+   11.66214961791411,
+   19.065215068869293,
+   7.069623631192371,
+   6.024140267865732,
+   14.496374031994492
+  ],
+  "request_latency_sum_s": 268.99794636503793,
+  "request_status": {
+   "accepted": 17
+  },
+  "revision": "r1",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 16
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 16
+  },
+  "segment_reason": {
+   "fragment_complete": 17,
+   "segment_budget_exhausted": 1,
+   "segment_stall": 6
+  },
+  "segment_status": {
+   "failed": 7,
+   "succeeded": 17
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "approach": 5,
+   "move_relative": 7,
+   "move_to_pose": 14,
+   "set_gripper:close": 3,
+   "set_gripper:open": 3
+  },
+  "stall_segments": [
+   {
+    "actions": 31,
+    "improvement_m": 0.0007373716538307297,
+    "pos_err_end_m": 0.023110665035382512,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 186
+   },
+   {
+    "actions": 54,
+    "improvement_m": 0.00027587153068898106,
+    "pos_err_end_m": 0.0076681105634123165,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 317
+   },
+   {
+    "actions": 25,
+    "improvement_m": -0.004553441666579115,
+    "pos_err_end_m": 0.006033467914611914,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 379
+   },
+   {
+    "actions": 22,
+    "improvement_m": -0.0060234214571172695,
+    "pos_err_end_m": 0.013849747503540002,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 401
+   },
+   {
+    "actions": 20,
+    "improvement_m": -0.0047395555510913925,
+    "pos_err_end_m": 0.00717430312494776,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 421
+   },
+   {
+    "actions": 48,
+    "improvement_m": 0.00016994965370709103,
+    "pos_err_end_m": 0.02046356049786957,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 480
+   }
+  ],
+  "straight_valid": {
+   "True": 16
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 510
+  },
+  "tracking_status_final": {
+   "path_complete": 13,
+   "tracking": 3
+  },
+  "transit_intersecting": 0,
+  "transit_total": 16,
+  "transit_with_boxes": 0
+ },
+ "t08_bottle_obstacle_001": {
+  "actions_by_profile": {
+   "contact": 154,
+   "transit": 260
+  },
+  "activated": 22,
+  "activated_alt_index": {
+   "0": 22
+  },
+  "batch_max": 4,
+  "batch_mean": 2.727272727272727,
+  "batch_n": 11,
+  "batch_sizes": [
+   3,
+   2,
+   3,
+   3,
+   4,
+   3,
+   3,
+   3,
+   3,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "120": 14,
+   "16": 2,
+   "20": 2,
+   "80": 4
+  },
+  "cand_per_segment": {
+   "1": 30
+  },
+  "candidate_failed": 0,
+  "candidate_failed_reason": {},
+  "checkpoints": {
+   "held": 2,
+   "none": 17,
+   "observe": 7,
+   "released": 4
+  },
+  "contact_total": 4,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 22,
+   "handoff": 11,
+   "model_plan": 13,
+   "model_request": 13,
+   "segment_result": 22,
+   "terminal": 1,
+   "tool_result": 1
+  },
+  "first_execute_map": {
+   "boxes": 0,
+   "clearance_m": 0.02
+  },
+  "grid_size_max": 35,
+  "grid_spacing": {
+   "0.02": 14
+  },
+  "handoff_reason": {
+   "segment_budget_exhausted": 2,
+   "segment_stall": 3,
+   "visual_checkpoint": 6
+  },
+  "inner_reason": {
+   "gap_stable": 2,
+   "pose_arrived": 15,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 3
+  },
+  "map_boxes_hist": {
+   "0": 2
+  },
+  "map_clearances": [
+   0.02,
+   0.02
+  ],
+  "map_null_in_execute": 9,
+  "map_updates": 2,
+  "max_actions_contact": 48,
+  "max_actions_transit": 42,
+  "measure_age_s": [
+   16.547893319046125
+  ],
+  "measure_crossview": {
+   "conflicting": 1,
+   "not_evaluated_for_surface_extent": 1,
+   "single_view_unverified": 1
+  },
+  "measure_depth_only": 3,
+  "measure_elapsed_s": [
+   9.842376788146794
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "uncertain": 3
+  },
+  "measure_kinds": {
+   "point": 2,
+   "surface": 1
+  },
+  "measure_report_status": {
+   "ok": 1
+  },
+  "measure_views": {
+   "external": 3
+  },
+  "measure_with_query": 0,
+  "path_len_ratio_max": 1.0000000000000002,
+  "plan_status": {
+   "execute": 11,
+   "finish": 1,
+   "measure": 1
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.0021772170439362526,
+  "planning_s_n": 14,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.020597909344360232,
+  "profiles": {
+   "contact": 10,
+   "transit": 20
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 34.612672212999314,
+  "request_latency_s": [
+   6.7051295100245625,
+   12.054638813948259,
+   8.398230178980157,
+   20.315782353980467,
+   34.612672212999314,
+   16.843597625149414,
+   7.410990247968584,
+   15.894856497878209,
+   25.437702218070626,
+   16.14903575112112,
+   5.542602909961715,
+   5.0381590919569135,
+   4.118606809061021
+  ],
+  "request_latency_sum_s": 178.52200422110036,
+  "request_status": {
+   "accepted": 13
+  },
+  "revision": "r1",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 14
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 14
+  },
+  "segment_reason": {
+   "fragment_complete": 17,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 3
+  },
+  "segment_status": {
+   "failed": 5,
+   "succeeded": 17
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "approach": 5,
+   "move_relative": 9,
+   "move_to_pose": 11,
+   "set_gripper:close": 2,
+   "set_gripper:open": 3
+  },
+  "stall_segments": [
+   {
+    "actions": 27,
+    "improvement_m": -0.00043304599112474473,
+    "pos_err_end_m": 0.017302075717847,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 28
+   },
+   {
+    "actions": 23,
+    "improvement_m": 0.0003557152167393022,
+    "pos_err_end_m": 0.0037299541027619757,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 406
+   },
+   {
+    "actions": 44,
+    "improvement_m": 0.0004331665635586776,
+    "pos_err_end_m": 0.0057420263213956695,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 450
+   }
+  ],
+  "straight_valid": {
+   "True": 14
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 476
+  },
+  "tracking_status_final": {
+   "path_complete": 13,
+   "tracking": 1
+  },
+  "transit_intersecting": 0,
+  "transit_total": 14,
+  "transit_with_boxes": 0
+ },
+ "t08_bottle_obstacle_002": {
+  "actions_by_profile": {
+   "contact": 743,
+   "transit": 454
+  },
+  "activated": 40,
+  "activated_alt_index": {
+   "0": 40
+  },
+  "batch_max": 5,
+  "batch_mean": 2.4,
+  "batch_n": 20,
+  "batch_sizes": [
+   3,
+   3,
+   3,
+   2,
+   2,
+   1,
+   2,
+   3,
+   3,
+   2,
+   1,
+   2,
+   2,
+   1,
+   5,
+   5,
+   2,
+   2,
+   2,
+   2
+  ],
+  "budget_steps_values": {
+   "120": 19,
+   "16": 3,
+   "20": 2,
+   "80": 14
+  },
+  "cand_per_segment": {
+   "1": 48
+  },
+  "candidate_failed": 1,
+  "candidate_failed_reason": {
+   "route_unavailable": 1
+  },
+  "checkpoints": {
+   "held": 3,
+   "none": 28,
+   "observe": 15,
+   "released": 2
+  },
+  "contact_total": 14,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 40,
+   "candidate_failed": 1,
+   "handoff": 19,
+   "model_plan": 28,
+   "model_request": 28,
+   "segment_result": 38,
+   "tool_result": 8
+  },
+  "first_execute_map": {
+   "boxes": 3,
+   "clearance_m": 0.025
+  },
+  "grid_size_max": 139,
+  "grid_spacing": {
+   "0.005": 19
+  },
+  "handoff_reason": {
+   "route_unavailable": 1,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 8,
+   "visual_checkpoint": 8
+  },
+  "inner_reason": {
+   "gap_stable": 3,
+   "pose_arrived": 25,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 8
+  },
+  "map_boxes_hist": {
+   "3": 16,
+   "4": 1
+  },
+  "map_clearances": [
+   0.025,
+   0.025,
+   0.04,
+   0.04,
+   0.04,
+   0.035,
+   0.035,
+   0.035,
+   0.035,
+   0.035,
+   0.035,
+   0.035,
+   0.035,
+   0.035,
+   0.035,
+   0.035,
+   0.035
+  ],
+  "map_null_in_execute": 3,
+  "map_updates": 17,
+  "max_actions_contact": 76,
+  "max_actions_transit": 35,
+  "measure_age_s": [
+   16.860494347056374,
+   58.870248021092266,
+   18.497948304051533,
+   14.830743529135361,
+   28.374743232969195,
+   17.733358287019655,
+   16.569128549890593,
+   22.273327890085056
+  ],
+  "measure_crossview": {
+   "conflicting": 2,
+   "consistent": 2,
+   "not_evaluated_for_surface_extent": 3,
+   "single_view_unverified": 6
+  },
+  "measure_depth_only": 12,
+  "measure_elapsed_s": [
+   8.66932970797643,
+   14.671999808168039,
+   0.2583497620653361,
+   0.24866078095510602,
+   0.23563778190873563,
+   0.24176785303279757,
+   0.2517900369130075,
+   0.22224799310788512
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "uncertain": 13
+  },
+  "measure_kinds": {
+   "point": 10,
+   "surface": 3
+  },
+  "measure_report_status": {
+   "ok": 8
+  },
+  "measure_views": {
+   "external": 5,
+   "wrist": 8
+  },
+  "measure_with_query": 1,
+  "path_len_ratio_max": 1.0,
+  "plan_status": {
+   "execute": 20,
+   "measure": 8
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.06621387205086648,
+  "planning_s_n": 19,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.3358545827213675,
+  "profiles": {
+   "contact": 26,
+   "transit": 22
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 78.56538165407255,
+  "request_latency_s": [
+   8.190544167999178,
+   44.195202897069976,
+   58.3573659718968,
+   60.368929950054735,
+   78.56538165407255,
+   69.77014712896198,
+   13.652350689051673,
+   13.705111717106774,
+   18.229707170976326,
+   39.28943604091182,
+   14.572144187055528,
+   30.1033295430243,
+   28.127785976976156,
+   35.77788247889839,
+   34.5237329909578,
+   41.57721486897208,
+   17.48103354102932,
+   33.38321891496889,
+   18.27180341212079,
+   14.200523183913901,
+   16.30709899496287,
+   27.942520893877372,
+   14.279214187059551,
+   35.50828243698925,
+   23.94463363988325,
+   22.04002714389935,
+   17.523836493026465,
+   12.745039875851944
+  ],
+  "request_latency_sum_s": 842.633500151569,
+  "request_status": {
+   "accepted": 28
+  },
+  "revision": "r3",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 19
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 19
+  },
+  "segment_reason": {
+   "fragment_complete": 28,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 8
+  },
+  "segment_status": {
+   "failed": 10,
+   "succeeded": 28
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "approach": 13,
+   "move_relative": 10,
+   "move_to_pose": 19,
+   "set_gripper:close": 3,
+   "set_gripper:open": 3
+  },
+  "stall_segments": [
+   {
+    "actions": 32,
+    "improvement_m": 0.0004790817724396315,
+    "pos_err_end_m": 0.004753020123079374,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 344
+   },
+   {
+    "actions": 22,
+    "improvement_m": -0.0032142613742750107,
+    "pos_err_end_m": 0.013996208121209825,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 441
+   },
+   {
+    "actions": 43,
+    "improvement_m": 0.0007912904724544229,
+    "pos_err_end_m": 0.06062761390812036,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 554
+   },
+   {
+    "actions": 56,
+    "improvement_m": 0.0007509313902392158,
+    "pos_err_end_m": 0.021105893167038346,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 741
+   },
+   {
+    "actions": 76,
+    "improvement_m": 0.0007980814686733961,
+    "pos_err_end_m": 0.011228428282520407,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 851
+   },
+   {
+    "actions": 34,
+    "improvement_m": 0.0007811438443162746,
+    "pos_err_end_m": 0.06004554560594618,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 1054
+   },
+   {
+    "actions": 17,
+    "improvement_m": 0.0006192425374057474,
+    "pos_err_end_m": 0.030736471809341002,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 1134
+   },
+   {
+    "actions": 25,
+    "improvement_m": -0.0037690158403765345,
+    "pos_err_end_m": 0.012266964488791414,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 1212
+   }
+  ],
+  "straight_valid": {
+   "True": 19
+  },
+  "terminal": null,
+  "tracking_status_final": {
+   "path_complete": 16,
+   "tracking": 3
+  },
+  "transit_intersecting": 18,
+  "transit_total": 19,
+  "transit_with_boxes": 19
+ },
+ "t08_bottle_obstacle_003": {
+  "actions_by_profile": {
+   "contact": 454,
+   "transit": 398
+  },
+  "activated": 29,
+  "activated_alt_index": {
+   "0": 29
+  },
+  "batch_max": 5,
+  "batch_mean": 2.5,
+  "batch_n": 16,
+  "batch_sizes": [
+   2,
+   1,
+   3,
+   1,
+   3,
+   3,
+   2,
+   3,
+   2,
+   3,
+   3,
+   2,
+   3,
+   1,
+   5,
+   3
+  ],
+  "budget_steps_values": {
+   "120": 12,
+   "16": 2,
+   "20": 3,
+   "80": 9
+  },
+  "cand_per_segment": {
+   "1": 40
+  },
+  "candidate_failed": 2,
+  "candidate_failed_reason": {
+   "route_unavailable": 2
+  },
+  "checkpoints": {
+   "held": 5,
+   "none": 24,
+   "observe": 11
+  },
+  "contact_total": 9,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 29,
+   "candidate_failed": 2,
+   "handoff": 15,
+   "model_plan": 20,
+   "model_request": 20,
+   "segment_result": 26,
+   "tool_result": 4
+  },
+  "first_execute_map": {
+   "boxes": 3,
+   "clearance_m": 0.025
+  },
+  "grid_size_max": 99,
+  "grid_spacing": {
+   "0.005": 12
+  },
+  "handoff_reason": {
+   "route_unavailable": 2,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 4,
+   "visual_checkpoint": 7
+  },
+  "inner_reason": {
+   "gap_stable": 3,
+   "pose_arrived": 17,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 4
+  },
+  "map_boxes_hist": {
+   "3": 12
+  },
+  "map_clearances": [
+   0.025,
+   0.025,
+   0.03,
+   0.025,
+   0.025,
+   0.025,
+   0.025,
+   0.035,
+   0.035,
+   0.035,
+   0.035,
+   0.055
+  ],
+  "map_null_in_execute": 4,
+  "map_updates": 12,
+  "max_actions_contact": 68,
+  "max_actions_transit": 115,
+  "measure_age_s": [
+   16.03671452216804,
+   8.341801980976015,
+   16.01913063111715,
+   22.067210745066404
+  ],
+  "measure_crossview": {
+   "conflicting": 2,
+   "consistent": 1,
+   "not_evaluated_for_surface_extent": 2,
+   "single_view_unverified": 3
+  },
+  "measure_depth_only": 8,
+  "measure_elapsed_s": [
+   8.368112977128476,
+   0.3961428990587592,
+   0.25346421799622476,
+   0.2253163221757859
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "uncertain": 8
+  },
+  "measure_kinds": {
+   "point": 6,
+   "surface": 2
+  },
+  "measure_report_status": {
+   "ok": 4
+  },
+  "measure_views": {
+   "external": 5,
+   "wrist": 3
+  },
+  "measure_with_query": 0,
+  "path_len_ratio_max": 1.0000000000000002,
+  "plan_status": {
+   "execute": 16,
+   "measure": 4
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.06646129209548235,
+  "planning_s_n": 12,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.2831045240163803,
+  "profiles": {
+   "contact": 16,
+   "transit": 24
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 42.85686003998853,
+  "request_latency_s": [
+   7.668295435141772,
+   25.225792910903692,
+   8.569398317951709,
+   19.182122831000015,
+   6.725846898974851,
+   21.921915056882426,
+   7.937623954145238,
+   23.199580744840205,
+   8.476399268954992,
+   15.754945032997057,
+   23.547343988902867,
+   19.723798780003563,
+   42.85686003998853,
+   21.83080057008192,
+   17.00185264693573,
+   7.300902083981782,
+   11.884357556933537,
+   10.152015298837796,
+   24.487993283895776,
+   30.789495821809396
+  ],
+  "request_latency_sum_s": 354.23734052316286,
+  "request_status": {
+   "accepted": 20
+  },
+  "revision": "r3",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 12
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 12
+  },
+  "segment_reason": {
+   "fragment_complete": 20,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 4
+  },
+  "segment_status": {
+   "failed": 6,
+   "succeeded": 20
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "approach": 2,
+   "move_relative": 9,
+   "move_to_pose": 23,
+   "set_gripper:close": 4,
+   "set_gripper:open": 2
+  },
+  "stall_segments": [
+   {
+    "actions": 26,
+    "improvement_m": -0.00029828224093163616,
+    "pos_err_end_m": 0.01727364003124248,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 27
+   },
+   {
+    "actions": 115,
+    "improvement_m": 0.0007964404362218397,
+    "pos_err_end_m": 0.005257774961253829,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 426
+   },
+   {
+    "actions": 23,
+    "improvement_m": 0.0005259344947215715,
+    "pos_err_end_m": 0.02590974187183177,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 450
+   },
+   {
+    "actions": 24,
+    "improvement_m": -0.0014581314391072363,
+    "pos_err_end_m": 0.008923559550264306,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 705
+   }
+  ],
+  "straight_valid": {
+   "True": 12
+  },
+  "terminal": null,
+  "tracking_status_final": {
+   "path_complete": 9,
+   "tracking": 3
+  },
+  "transit_intersecting": 8,
+  "transit_total": 12,
+  "transit_with_boxes": 12
+ },
+ "t08_bottle_obstacle_004": {
+  "actions_by_profile": {
+   "contact": 188,
+   "transit": 257
+  },
+  "activated": 23,
+  "activated_alt_index": {
+   "0": 23
+  },
+  "batch_max": 4,
+  "batch_mean": 2.5,
+  "batch_n": 10,
+  "batch_sizes": [
+   3,
+   2,
+   4,
+   2,
+   1,
+   3,
+   3,
+   4,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "120": 14,
+   "16": 2,
+   "20": 2,
+   "80": 5
+  },
+  "cand_per_segment": {
+   "1": 25
+  },
+  "candidate_failed": 0,
+  "candidate_failed_reason": {},
+  "checkpoints": {
+   "held": 2,
+   "none": 15,
+   "observe": 4,
+   "released": 4
+  },
+  "contact_total": 5,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 23,
+   "handoff": 10,
+   "model_plan": 12,
+   "model_request": 12,
+   "segment_result": 23,
+   "terminal": 1,
+   "tool_result": 1
+  },
+  "first_execute_map": {
+   "boxes": 1,
+   "clearance_m": 0.015
+  },
+  "grid_size_max": 35,
+  "grid_spacing": {
+   "0.02": 14
+  },
+  "handoff_reason": {
+   "segment_budget_exhausted": 2,
+   "segment_stall": 1,
+   "visual_checkpoint": 7
+  },
+  "inner_reason": {
+   "gap_stable": 2,
+   "pose_arrived": 18,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 1
+  },
+  "map_boxes_hist": {
+   "1": 2
+  },
+  "map_clearances": [
+   0.015,
+   0.02
+  ],
+  "map_null_in_execute": 8,
+  "map_updates": 2,
+  "max_actions_contact": 51,
+  "max_actions_transit": 40,
+  "measure_age_s": [
+   16.098424326162785
+  ],
+  "measure_crossview": {
+   "conflicting": 1,
+   "not_evaluated_for_surface_extent": 1,
+   "single_view_unverified": 1
+  },
+  "measure_depth_only": 3,
+  "measure_elapsed_s": [
+   8.818772230064496
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "uncertain": 3
+  },
+  "measure_kinds": {
+   "point": 2,
+   "surface": 1
+  },
+  "measure_report_status": {
+   "ok": 1
+  },
+  "measure_views": {
+   "external": 3
+  },
+  "measure_with_query": 0,
+  "path_len_ratio_max": 1.0,
+  "plan_status": {
+   "execute": 10,
+   "finish": 1,
+   "measure": 1
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.024710234021767974,
+  "planning_s_n": 14,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.08664071769453585,
+  "profiles": {
+   "contact": 9,
+   "transit": 16
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 44.162463197950274,
+  "request_latency_s": [
+   7.279005495132878,
+   14.18248010496609,
+   5.335549602052197,
+   20.723706383956596,
+   6.726646734168753,
+   8.520368077093735,
+   13.461405317066237,
+   23.839666793122888,
+   44.162463197950274,
+   8.037360724061728,
+   6.721863070037216,
+   4.323959514033049
+  ],
+  "request_latency_sum_s": 163.31447501364164,
+  "request_status": {
+   "accepted": 12
+  },
+  "revision": "r1",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 14
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 14
+  },
+  "segment_reason": {
+   "fragment_complete": 20,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 1
+  },
+  "segment_status": {
+   "failed": 3,
+   "succeeded": 20
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "approach": 5,
+   "move_relative": 8,
+   "move_to_pose": 8,
+   "set_gripper:close": 2,
+   "set_gripper:open": 2
+  },
+  "stall_segments": [
+   {
+    "actions": 42,
+    "improvement_m": 0.0005997846997515066,
+    "pos_err_end_m": 0.00699631766095378,
+    "profile": "contact",
+    "skill": "move_to_pose",
+    "step": 478
+   }
+  ],
+  "straight_valid": {
+   "True": 14
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 504
+  },
+  "tracking_status_final": {
+   "path_complete": 14
+  },
+  "transit_intersecting": 11,
+  "transit_total": 14,
+  "transit_with_boxes": 14
+ },
+ "t08_bottle_obstacle_005": {
+  "actions_by_profile": {
+   "contact": 645,
+   "transit": 230
+  },
+  "activated": 30,
+  "activated_alt_index": {
+   "0": 30
+  },
+  "batch_max": 5,
+  "batch_mean": 2.8461538461538463,
+  "batch_n": 13,
+  "batch_sizes": [
+   1,
+   3,
+   4,
+   3,
+   4,
+   5,
+   2,
+   3,
+   2,
+   3,
+   4,
+   2,
+   1
+  ],
+  "budget_steps_values": {
+   "120": 11,
+   "16": 2,
+   "20": 2,
+   "80": 13
+  },
+  "cand_per_segment": {
+   "1": 37
+  },
+  "candidate_failed": 2,
+  "candidate_failed_reason": {
+   "route_unavailable": 2
+  },
+  "checkpoints": {
+   "held": 2,
+   "none": 24,
+   "observe": 8,
+   "released": 3
+  },
+  "contact_total": 13,
+  "envelope_rejected": [],
+  "events": {
+   "candidate_activated": 30,
+   "candidate_failed": 2,
+   "handoff": 13,
+   "model_plan": 15,
+   "model_request": 15,
+   "segment_result": 28,
+   "terminal": 1,
+   "tool_result": 1
+  },
+  "first_execute_map": {
+   "boxes": 3,
+   "clearance_m": 0.025
+  },
+  "grid_size_max": 35,
+  "grid_spacing": {
+   "0.02": 11
+  },
+  "handoff_reason": {
+   "route_unavailable": 2,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 1,
+   "visual_checkpoint": 8
+  },
+  "inner_reason": {
+   "gap_stable": 2,
+   "pose_arrived": 23,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 1
+  },
+  "map_boxes_hist": {
+   "3": 9,
+   "4": 1
+  },
+  "map_clearances": [
+   0.025,
+   0.02,
+   0.02,
+   0.035,
+   0.035,
+   0.035,
+   0.035,
+   0.035,
+   0.035,
+   0.035
+  ],
+  "map_null_in_execute": 3,
+  "map_updates": 10,
+  "max_actions_contact": 66,
+  "max_actions_transit": 35,
+  "measure_age_s": [
+   17.94927975581959
+  ],
+  "measure_crossview": {
+   "conflicting": 1,
+   "not_evaluated_for_surface_extent": 1,
+   "single_view_unverified": 2
+  },
+  "measure_depth_only": 4,
+  "measure_elapsed_s": [
+   8.676248556934297
+  ],
+  "measure_item_reason": {},
+  "measure_item_status": {
+   "uncertain": 4
+  },
+  "measure_kinds": {
+   "point": 3,
+   "surface": 1
+  },
+  "measure_report_status": {
+   "ok": 1
+  },
+  "measure_views": {
+   "external": 4
+  },
+  "measure_with_query": 0,
+  "path_len_ratio_max": 1.0000000000000002,
+  "plan_status": {
+   "execute": 13,
+   "finish": 1,
+   "measure": 1
+  },
+  "planner_calls_max": 0,
+  "planning_s_max": 0.021227039163932204,
+  "planning_s_n": 11,
+  "planning_s_nonstraight": [],
+  "planning_s_sum": 0.10402037110179663,
+  "profiles": {
+   "contact": 21,
+   "transit": 16
+  },
+  "protocol_repairs": [],
+  "request_latency_max_s": 61.62220370396972,
+  "request_latency_s": [
+   9.272378167835996,
+   45.18077449104749,
+   61.62220370396972,
+   16.89303509518504,
+   16.425203756894916,
+   26.28941557998769,
+   17.95983723620884,
+   16.362204015953466,
+   20.861552360933274,
+   16.751390845049173,
+   13.33917620102875,
+   24.8495886400342,
+   17.884343603160232,
+   5.077815090073273,
+   4.507395031163469
+  ],
+  "request_latency_sum_s": 313.2763138185255,
+  "request_status": {
+   "accepted": 15
+  },
+  "revision": "r2",
+  "route_unavailable": [],
+  "routing_methods": {
+   "direct_segment": 11
+  },
+  "routing_reason": {},
+  "routing_status": {
+   "ok": 11
+  },
+  "segment_reason": {
+   "fragment_complete": 25,
+   "segment_budget_exhausted": 2,
+   "segment_stall": 1
+  },
+  "segment_status": {
+   "failed": 3,
+   "succeeded": 25
+  },
+  "settled_vertices_max": 0,
+  "shortened_for_validity_final": 0,
+  "skills_first_candidate": {
+   "move_relative": 11,
+   "move_to_pose": 22,
+   "set_gripper:close": 2,
+   "set_gripper:open": 2
+  },
+  "stall_segments": [
+   {
+    "actions": 24,
+    "improvement_m": -0.001484336192950064,
+    "pos_err_end_m": 0.00663289779809,
+    "profile": "transit",
+    "skill": "move_to_pose",
+    "step": 25
+   }
+  ],
+  "straight_valid": {
+   "True": 11
+  },
+  "terminal": {
+   "kind": "finish",
+   "step": 936
+  },
+  "tracking_status_final": {
+   "path_complete": 10,
+   "tracking": 1
+  },
+  "transit_intersecting": 10,
+  "transit_total": 11,
+  "transit_with_boxes": 11
+ }
+}
